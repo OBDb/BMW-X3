@@ -4,11 +4,11 @@ test_cases:
     X3_OIL_TEMP: 4
   response: 612F1056245060491
 - expected_values:
-    X3_OIL_TEMP: 39
-  response: 612F10562450627E2
+    X3_OIL_TEMP: 41
+  response: 612F10562450629FC
 - expected_values:
     X3_OIL_TEMP: 70
   response: 612F1056245064602
 - expected_values:
-    X3_OIL_TEMP: 110
-  response: 612F1056245066E0F
+    X3_OIL_TEMP: 112
+  response: 612F105624506700C
