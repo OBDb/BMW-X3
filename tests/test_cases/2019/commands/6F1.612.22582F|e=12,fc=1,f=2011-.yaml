@@ -1,0 +1,23 @@
+command_id: 6F1.612.22582F|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_CAT_T: 610.25
+  response: 612F10562582F2282
+- expected_values:
+    X3_CAT_T: 616.45
+  response: 612F10562582F22C0
+- expected_values:
+    X3_CAT_T: 625.05
+  response: 612F10562582F2316
+- expected_values:
+    X3_CAT_T: 633.85
+  response: 612F10562582F236E
+- expected_values:
+    X3_CAT_T: 644.85
+  response: 612F10562582F23DC
+- expected_values:
+    X3_CAT_T: 649.95
+  response: 612F10562582F240F
+- expected_values:
+    X3_CAT_T: 657.65
+  response: 612F10562582F245C

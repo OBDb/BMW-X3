@@ -1,0 +1,11 @@
+command_id: 6F1.612.224402|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_EOT_6F1: 98
+  response: 612F10562440200C4
+- expected_values:
+    X3_EOT_6F1: 98.5
+  response: 612F10562440200C5
+- expected_values:
+    X3_EOT_6F1: 99
+  response: 612F10562440200C6

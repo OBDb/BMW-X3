@@ -1,0 +1,23 @@
+command_id: 6F1.612.224201|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_BARO: 99.625
+  response: 612F10562420163A0
+- expected_values:
+    X3_BARO: 99.66016
+  response: 612F10562420163A9
+- expected_values:
+    X3_BARO: 99.72266
+  response: 612F10562420163B9
+- expected_values:
+    X3_BARO: 99.85938
+  response: 612F10562420163DC
+- expected_values:
+    X3_BARO: 99.86328
+  response: 612F10562420163DD
+- expected_values:
+    X3_BARO: 99.87891
+  response: 612F10562420163E1
+- expected_values:
+    X3_BARO: 99.89844
+  response: 612F10562420163E6

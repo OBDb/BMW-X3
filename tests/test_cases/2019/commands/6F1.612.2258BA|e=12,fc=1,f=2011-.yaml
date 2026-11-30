@@ -1,0 +1,23 @@
+command_id: 6F1.612.2258BA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_CRANK_TQ: 22.9
+  response: 612F1056258BA00E5
+- expected_values:
+    X3_CRANK_TQ: 23.3
+  response: 612F1056258BA00E9
+- expected_values:
+    X3_CRANK_TQ: 50.5
+  response: 612F1056258BA01F9
+- expected_values:
+    X3_CRANK_TQ: 53.8
+  response: 612F1056258BA021A
+- expected_values:
+    X3_CRANK_TQ: 58.4
+  response: 612F1056258BA0248
+- expected_values:
+    X3_CRANK_TQ: 62.9
+  response: 612F1056258BA0275
+- expected_values:
+    X3_CRANK_TQ: 90.9
+  response: 612F1056258BA038D

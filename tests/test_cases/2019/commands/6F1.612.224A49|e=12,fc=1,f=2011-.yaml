@@ -1,0 +1,23 @@
+command_id: 6F1.612.224A49|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_IGN_TIMING_1: 0.5
+  response: 612F105624A490005
+- expected_values:
+    X3_IGN_TIMING_1: 1.7
+  response: 612F105624A490011
+- expected_values:
+    X3_IGN_TIMING_1: 20
+  response: 612F105624A4900C8
+- expected_values:
+    X3_IGN_TIMING_1: 25.5
+  response: 612F105624A4900FF
+- expected_values:
+    X3_IGN_TIMING_1: -6.5
+  response: 612F105624A49FFBF
+- expected_values:
+    X3_IGN_TIMING_1: -4.9
+  response: 612F105624A49FFCF
+- expected_values:
+    X3_IGN_TIMING_1: -0.7
+  response: 612F105624A49FFF9

@@ -1,0 +1,23 @@
+command_id: 6F1.612.224AB1|e=12,fc=1,f=2007-
+test_cases:
+- expected_values:
+    X3_VSS2: 0
+  response: 612F105624AB10000
+- expected_values:
+    X3_VSS2: 5.5
+  response: 612F105624AB10226
+- expected_values:
+    X3_VSS2: 14.13
+  response: 612F105624AB10585
+- expected_values:
+    X3_VSS2: 19.56
+  response: 612F105624AB107A4
+- expected_values:
+    X3_VSS2: 23.73
+  response: 612F105624AB10945
+- expected_values:
+    X3_VSS2: 26.06
+  response: 612F105624AB10A2E
+- expected_values:
+    X3_VSS2: 27.09
+  response: 612F105624AB10A95

@@ -1,0 +1,20 @@
+command_id: 6F1.618.22442F|e=18,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_ENG_TQ_6F1: 12
+  response: 618F10562442F000C
+- expected_values:
+    X3_ENG_TQ_6F1: 15
+  response: 618F10562442F000F
+- expected_values:
+    X3_ENG_TQ_6F1: 34
+  response: 618F10562442F0022
+- expected_values:
+    X3_ENG_TQ_6F1: 65498
+  response: 618F10562442FFFDA
+- expected_values:
+    X3_ENG_TQ_6F1: 65522
+  response: 618F10562442FFFF2
+- expected_values:
+    X3_ENG_TQ_6F1: 65528
+  response: 618F10562442FFFF8

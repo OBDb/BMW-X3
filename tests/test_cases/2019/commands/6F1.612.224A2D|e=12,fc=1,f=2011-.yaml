@@ -1,0 +1,23 @@
+command_id: 6F1.612.224A2D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_MAP: 89.51562
+  response: 612F105624A2D2CC2
+- expected_values:
+    X3_MAP: 90.21875
+  response: 612F105624A2D2D1C
+- expected_values:
+    X3_MAP: 92.82812
+  response: 612F105624A2D2E6A
+- expected_values:
+    X3_MAP: 92.94531
+  response: 612F105624A2D2E79
+- expected_values:
+    X3_MAP: 92.99219
+  response: 612F105624A2D2E7F
+- expected_values:
+    X3_MAP: 93.16406
+  response: 612F105624A2D2E95
+- expected_values:
+    X3_MAP: 93.3125
+  response: 612F105624A2D2EA8

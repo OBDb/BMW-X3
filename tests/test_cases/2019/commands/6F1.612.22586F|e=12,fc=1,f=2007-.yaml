@@ -1,0 +1,23 @@
+command_id: 6F1.612.22586F|e=12,fc=1,f=2007-
+test_cases:
+- expected_values:
+    X3_EOP: 2.228
+  response: 612F10562586F08B4
+- expected_values:
+    X3_EOP: 2.289
+  response: 612F10562586F08F1
+- expected_values:
+    X3_EOP: 2.338
+  response: 612F10562586F0922
+- expected_values:
+    X3_EOP: 2.375
+  response: 612F10562586F0947
+- expected_values:
+    X3_EOP: 2.399
+  response: 612F10562586F095F
+- expected_values:
+    X3_EOP: 2.46
+  response: 612F10562586F099C
+- expected_values:
+    X3_EOP: 2.509
+  response: 612F10562586F09CD
