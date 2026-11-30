@@ -1,0 +1,32 @@
+command_id: 6F1.629.22DBE5|e=29,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_BRAKE_P: 4.5
+  response: |-
+    629F1100F62DBE5002D
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
+    X3_BRAKE_P: 13
+  response: |-
+    629F1100F62DBE50082
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
+    X3_BRAKE_P: 18
+  response: |-
+    629F1100F62DBE500B4
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
+    X3_BRAKE_P: -0.7
+  response: |-
+    629F1100F62DBE5FFF9
+    629F121000000000000
+    629F12200000000FFFF
+- expected_values:
+    X3_BRAKE_P: -0.6
+  response: |-
+    629F1100F62DBE5FFFA
+    629F121000000000000
+    629F12200000000FFFF

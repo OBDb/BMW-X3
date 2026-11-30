@@ -1,0 +1,23 @@
+command_id: 6F1.612.224300|e=12,fc=1,f=2017-
+test_cases:
+- expected_values:
+    X3_ET: 108.25
+  response: 612F1056243000EE6
+- expected_values:
+    X3_ET: 109.45
+  response: 612F1056243000EF2
+- expected_values:
+    X3_ET: 109.85
+  response: 612F1056243000EF6
+- expected_values:
+    X3_ET: 109.95
+  response: 612F1056243000EF7
+- expected_values:
+    X3_ET: 110.35
+  response: 612F1056243000EFB
+- expected_values:
+    X3_ET: 110.65
+  response: 612F1056243000EFE
+- expected_values:
+    X3_ET: 111.45
+  response: 612F1056243000F06
