@@ -2,7 +2,7 @@ command_id: 6F1.612.224506|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
     X3_OIL_TEMP: 4
-  response: 612F1056245060491
+  response: 612F105624506047C
 - expected_values:
     X3_OIL_TEMP: 6
   response: 612F10562450606FF

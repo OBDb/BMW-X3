@@ -4,8 +4,8 @@ test_cases:
     X3_VSS2: 0
   response: 612F105624AB10000
 - expected_values:
-    X3_VSS2: 76.5
-  response: 612F105624AB11DE2
-- expected_values:
     X3_VSS2: 82.77
   response: 612F105624AB12055
+- expected_values:
+    X3_VSS2: 84.42
+  response: 612F105624AB120FA
