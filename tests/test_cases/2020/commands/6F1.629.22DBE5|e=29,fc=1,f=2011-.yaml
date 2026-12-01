@@ -19,6 +19,12 @@ test_cases:
     629F121000000F50000
     629F12200FD0000FFFF
 - expected_values:
+    X3_BRAKE_P: -0.7
+  response: |-
+    629F1100F62DBE5FFF9
+    629F1210000FFFD0000
+    629F12200000000FFFF
+- expected_values:
     X3_BRAKE_P: -0.3
   response: |-
     629F1100F62DBE5FFFD

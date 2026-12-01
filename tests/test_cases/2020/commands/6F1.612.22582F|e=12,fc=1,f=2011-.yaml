@@ -7,8 +7,5 @@ test_cases:
     X3_CAT_T: 571.95
   response: 612F10562582F2103
 - expected_values:
-    X3_CAT_T: 606.55
-  response: 612F10562582F225D
-- expected_values:
-    X3_CAT_T: 620.75
-  response: 612F10562582F22EB
+    X3_CAT_T: 724.75
+  response: 612F10562582F26FB
