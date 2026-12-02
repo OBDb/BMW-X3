@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_LOW_SIDE_FUEL_P: 6
   response: 612F1056258F31770
+- expected_values:
+    X3_LOW_SIDE_FUEL_P: 6.039
+  response: 612F1056258F31797
