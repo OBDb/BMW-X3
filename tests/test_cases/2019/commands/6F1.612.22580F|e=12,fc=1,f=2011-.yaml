@@ -1,6 +1,9 @@
 command_id: 6F1.612.22580F|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_IAT_DME: 6.75
+  response: 612F10462580F49
+- expected_values:
     X3_IAT_DME: 25.5
   response: 612F10462580F62
 - expected_values:

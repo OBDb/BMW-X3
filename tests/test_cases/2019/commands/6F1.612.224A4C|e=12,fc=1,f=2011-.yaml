@@ -10,8 +10,17 @@ test_cases:
     X3_IGN_TIMING_3: 14
   response: 612F105624A4C008C
 - expected_values:
+    X3_IGN_TIMING_3: 18
+  response: 612F105624A4C00B4
+- expected_values:
+    X3_IGN_TIMING_3: 20.5
+  response: 612F105624A4C00CD
+- expected_values:
     X3_IGN_TIMING_3: 21.5
   response: 612F105624A4C00D7
+- expected_values:
+    X3_IGN_TIMING_3: 23.5
+  response: 612F105624A4C00EB
 - expected_values:
     X3_IGN_TIMING_3: 24
   response: 612F105624A4C00F0

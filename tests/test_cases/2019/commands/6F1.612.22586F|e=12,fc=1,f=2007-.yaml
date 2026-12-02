@@ -16,8 +16,17 @@ test_cases:
     X3_EOP: 2.399
   response: 612F10562586F095F
 - expected_values:
+    X3_EOP: 2.436
+  response: 612F10562586F0984
+- expected_values:
     X3_EOP: 2.46
   response: 612F10562586F099C
 - expected_values:
     X3_EOP: 2.509
   response: 612F10562586F09CD
+- expected_values:
+    X3_EOP: 2.533
+  response: 612F10562586F09E5
+- expected_values:
+    X3_EOP: 2.802
+  response: 612F10562586F0AF2

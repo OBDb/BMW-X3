@@ -7,11 +7,20 @@ test_cases:
     X3_STEER_TQ: 0.26562
   response: 630F10662DB99002200
 - expected_values:
+    X3_STEER_TQ: 0.45312
+  response: 630F10662DB99003A00
+- expected_values:
+    X3_STEER_TQ: 0.5
+  response: 630F10662DB99004000
+- expected_values:
     X3_STEER_TQ: 0.64062
   response: 630F10662DB99005200
 - expected_values:
     X3_STEER_TQ: 1.03906
   response: 630F10662DB99008500
+- expected_values:
+    X3_STEER_TQ: -2.15625
+  response: 630F10662DB99FEEC00
 - expected_values:
     X3_STEER_TQ: -0.80469
   response: 630F10662DB99FF9900

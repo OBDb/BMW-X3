@@ -10,11 +10,20 @@ test_cases:
     X3_LAMBDA_6F1: 0.9817
   response: 612F1056258890FB5
 - expected_values:
+    X3_LAMBDA_6F1: 0.98244
+  response: 612F1056258890FB8
+- expected_values:
     X3_LAMBDA_6F1: 1.00465
   response: 612F1056258891013
 - expected_values:
+    X3_LAMBDA_6F1: 1.00587
+  response: 612F1056258891018
+- expected_values:
     X3_LAMBDA_6F1: 1.00636
   response: 612F105625889101A
+- expected_values:
+    X3_LAMBDA_6F1: 1.01173
+  response: 612F1056258891030
 - expected_values:
     X3_LAMBDA_6F1: 1.01222
   response: 612F1056258891032

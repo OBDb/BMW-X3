@@ -10,8 +10,17 @@ test_cases:
     X3_ENG_TQ_6F1: 34
   response: 618F10562442F0022
 - expected_values:
+    X3_ENG_TQ_6F1: 101
+  response: 618F10562442F0065
+- expected_values:
     X3_ENG_TQ_6F1: 65498
   response: 618F10562442FFFDA
+- expected_values:
+    X3_ENG_TQ_6F1: 65511
+  response: 618F10562442FFFE7
+- expected_values:
+    X3_ENG_TQ_6F1: 65514
+  response: 618F10562442FFFEA
 - expected_values:
     X3_ENG_TQ_6F1: 65522
   response: 618F10562442FFFF2
