@@ -7,6 +7,9 @@ test_cases:
     X3_CRANK_TQ: 23.3
   response: 612F1056258BA00E9
 - expected_values:
+    X3_CRANK_TQ: 29.7
+  response: 612F1056258BA0129
+- expected_values:
     X3_CRANK_TQ: 50.5
   response: 612F1056258BA01F9
 - expected_values:
@@ -18,6 +21,12 @@ test_cases:
 - expected_values:
     X3_CRANK_TQ: 62.9
   response: 612F1056258BA0275
+- expected_values:
+    X3_CRANK_TQ: 69.8
+  response: 612F1056258BA02BA
+- expected_values:
+    X3_CRANK_TQ: 78
+  response: 612F1056258BA030C
 - expected_values:
     X3_CRANK_TQ: 90.9
   response: 612F1056258BA038D

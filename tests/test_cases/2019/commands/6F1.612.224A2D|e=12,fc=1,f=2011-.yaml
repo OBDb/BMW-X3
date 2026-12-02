@@ -21,3 +21,12 @@ test_cases:
 - expected_values:
     X3_MAP: 93.3125
   response: 612F105624A2D2EA8
+- expected_values:
+    X3_MAP: 93.91406
+  response: 612F105624A2D2EF5
+- expected_values:
+    X3_MAP: 94.07812
+  response: 612F105624A2D2F0A
+- expected_values:
+    X3_MAP: 94.36719
+  response: 612F105624A2D2F2F

@@ -1,6 +1,15 @@
 command_id: 6F1.612.22582F|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_CAT_T: 328.65
+  response: 612F10562582F1782
+- expected_values:
+    X3_CAT_T: 352.45
+  response: 612F10562582F1870
+- expected_values:
+    X3_CAT_T: 417.05
+  response: 612F10562582F1AF6
+- expected_values:
     X3_CAT_T: 610.25
   response: 612F10562582F2282
 - expected_values:

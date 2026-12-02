@@ -7,8 +7,17 @@ test_cases:
     X3_IGN_TIMING_1: 1.7
   response: 612F105624A490011
 - expected_values:
+    X3_IGN_TIMING_1: 18
+  response: 612F105624A4900B4
+- expected_values:
+    X3_IGN_TIMING_1: 18.5
+  response: 612F105624A4900B9
+- expected_values:
     X3_IGN_TIMING_1: 20
   response: 612F105624A4900C8
+- expected_values:
+    X3_IGN_TIMING_1: 23.5
+  response: 612F105624A4900EB
 - expected_values:
     X3_IGN_TIMING_1: 25.5
   response: 612F105624A4900FF
