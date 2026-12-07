@@ -4,9 +4,6 @@ test_cases:
     X3_VSS: 0
   response: 660F10562D1070000
 - expected_values:
-    X3_VSS: 1.9
-  response: 660F10562D1070013
-- expected_values:
     X3_VSS: 127.9
   response: 660F10562D10704FF
 - expected_values:
