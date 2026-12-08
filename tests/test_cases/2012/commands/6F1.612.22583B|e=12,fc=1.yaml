@@ -1,0 +1,11 @@
+command_id: 6F1.612.22583B|e=12,fc=1
+test_cases:
+- expected_values:
+    X3_FUEL_TANK2: 56
+  response: 612F10462583B38
+- expected_values:
+    X3_FUEL_TANK2: 57
+  response: 612F10462583B39
+- expected_values:
+    X3_FUEL_TANK2: 58
+  response: 612F10462583B3A
