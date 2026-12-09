@@ -6,17 +6,32 @@ test_cases:
     630F1100A62DB570000
     630F1210022000003FF
 - expected_values:
-    X3_B_MODE: 0
+    X3_B_MODE: 1
   response: |-
     630F1100A62DB570000
-    630F121002D000003FF
+    630F12100BFFFEE03FF
 - expected_values:
     X3_B_MODE: 0
   response: |-
     630F1100A62DB570000
-    630F1210141000303FF
+    630F12100C1000003FF
+- expected_values:
+    X3_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F1210144FFFB03FF
 - expected_values:
     X3_B_MODE: 0
   response: |-
     630F1100A62DB570000
     630F1210A16006F03FF
+- expected_values:
+    X3_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121F811000003FF
+- expected_values:
+    X3_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FF25000003FF
