@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X3_FUEL_TANK2: 58
   response: 612F10462583B3A
+- expected_values:
+    X3_FUEL_TANK2: 60
+  response: 612F10462583B3C
