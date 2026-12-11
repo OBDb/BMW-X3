@@ -1,0 +1,8 @@
+command_id: 6F1.663.22D107|e=63,fc=1
+test_cases:
+- expected_values:
+    X3_VSS_63: 34.6
+  response: 663F10562D107015A
+- expected_values:
+    X3_VSS_63: 42.9
+  response: 663F10562D10701AD
