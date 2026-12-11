@@ -7,6 +7,12 @@ test_cases:
     660F1100B62D10D0001
     660F1218DAC00018DAC
 - expected_values:
+    X3_ODO: 103379
+    X3_ODO_ALT: 103379
+  response: |-
+    660F1100B62D10D0001
+    660F12193D3000193D3
+- expected_values:
     X3_ODO: 154691
     X3_ODO_ALT: 154691
   response: |-
