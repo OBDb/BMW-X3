@@ -4,5 +4,11 @@ test_cases:
     X3_4436: 1196
   response: 612F10562443604AC
 - expected_values:
-    X3_4436: 2494
-  response: 612F10562443609BE
+    X3_4436: 2554
+  response: 612F10562443609FA
+- expected_values:
+    X3_4436: 2562
+  response: 612F1056244360A02
+- expected_values:
+    X3_4436: 4827
+  response: 612F10562443612DB

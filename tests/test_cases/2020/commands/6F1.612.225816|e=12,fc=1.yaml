@@ -1,8 +1,23 @@
 command_id: 6F1.612.225816|e=12,fc=1
 test_cases:
 - expected_values:
+    X3_LAMBDA_SETPOINT: 0.90698
+  response: 612F1056258160E83
+- expected_values:
+    X3_LAMBDA_SETPOINT: 0.92725
+  response: 612F1056258160ED6
+- expected_values:
+    X3_LAMBDA_SETPOINT: 0.99951
+  response: 612F1056258160FFE
+- expected_values:
+    X3_LAMBDA_SETPOINT: 0.99976
+  response: 612F1056258160FFF
+- expected_values:
     X3_LAMBDA_SETPOINT: 1
   response: 612F1056258161000
+- expected_values:
+    X3_LAMBDA_SETPOINT: 2
+  response: 612F105625816FF00
 - expected_values:
     X3_LAMBDA_SETPOINT: 2
   response: 612F105625816FFFF

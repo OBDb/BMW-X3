@@ -1,8 +1,14 @@
 command_id: 6F1.612.2259D4|e=12,fc=1
 test_cases:
 - expected_values:
-    X3_IAT_PRE_THROTTLE: 56.20312
-  response: 612F1056259D436DE
+    X3_IAT_PRE_THROTTLE: 54.39844
+  response: 612F1056259D43691
 - expected_values:
-    X3_IAT_PRE_THROTTLE: 56.39062
-  response: 612F1056259D436E6
+    X3_IAT_PRE_THROTTLE: 68.60156
+  response: 612F1056259D438EF
+- expected_values:
+    X3_IAT_PRE_THROTTLE: 75.60938
+  response: 612F1056259D43A1A
+- expected_values:
+    X3_IAT_PRE_THROTTLE: 88.59375
+  response: 612F1056259D43C44
