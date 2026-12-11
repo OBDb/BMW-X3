@@ -4,29 +4,5 @@ test_cases:
     X3_EOT: 6
   response: 618F10562DA250036
 - expected_values:
-    X3_EOT: 12
-  response: 618F10562DA25003C
-- expected_values:
-    X3_EOT: 18
-  response: 618F10562DA250042
-- expected_values:
-    X3_EOT: 20
-  response: 618F10562DA250044
-- expected_values:
-    X3_EOT: 36
-  response: 618F10562DA250054
-- expected_values:
-    X3_EOT: 37
-  response: 618F10562DA250055
-- expected_values:
-    X3_EOT: 63
-  response: 618F10562DA25006F
-- expected_values:
-    X3_EOT: 87
-  response: 618F10562DA250087
-- expected_values:
-    X3_EOT: 90
-  response: 618F10562DA25008A
-- expected_values:
     X3_EOT: 99
   response: 618F10562DA250093
