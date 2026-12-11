@@ -1,0 +1,32 @@
+command_id: 6F1.630.22DB57|e=30,fc=1
+test_cases:
+- expected_values:
+    X3_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F121000C000003FF
+- expected_values:
+    X3_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F121007BFFFF03FF
+- expected_values:
+    X3_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121519F000003FF
+- expected_values:
+    X3_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FEDD000103FF
+- expected_values:
+    X3_B_MODE: 0
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FF60000103FF
+- expected_values:
+    X3_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121FFF3FFFF03FF
