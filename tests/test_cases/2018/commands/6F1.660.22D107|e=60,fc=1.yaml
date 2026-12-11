@@ -7,5 +7,5 @@ test_cases:
     X3_VSS: 21.6
   response: 660F10562D10700D8
 - expected_values:
-    X3_VSS: 134.8
-  response: 660F10562D1070544
+    X3_VSS: 134
+  response: 660F10562D107053C
