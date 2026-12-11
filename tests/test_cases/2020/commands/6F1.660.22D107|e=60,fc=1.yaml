@@ -2,6 +2,15 @@ command_id: 6F1.660.22D107|e=60,fc=1
 test_cases:
 - expected_values:
     X3_VSS: 0
+  response: '660 F1 05 62 D1 07 00 00 '
+- expected_values:
+    X3_VSS: 26
+  response: '660 F1 05 62 D1 07 01 04 '
+- expected_values:
+    X3_VSS: 50.9
+  response: '660 F1 05 62 D1 07 01 FD '
+- expected_values:
+    X3_VSS: 0
   response: 660F10562D1070000
 - expected_values:
     X3_VSS: 127.9

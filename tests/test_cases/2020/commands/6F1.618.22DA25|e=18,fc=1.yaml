@@ -1,6 +1,12 @@
 command_id: 6F1.618.22DA25|e=18,fc=1
 test_cases:
 - expected_values:
+    X3_EOT: 99
+  response: '618 F1 05 62 DA 25 00 93 '
+- expected_values:
+    X3_EOT: 103
+  response: '618 F1 05 62 DA 25 00 97 '
+- expected_values:
     X3_EOT: 0
   response: 618F10562DA250030
 - expected_values:

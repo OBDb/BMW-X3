@@ -1,8 +1,20 @@
 command_id: 6F1.612.225813|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_LOAD: 7.5
+  response: '612 F1 04 62 58 13 0A '
+- expected_values:
+    X3_LOAD: 11.25
+  response: '612 F1 04 62 58 13 0F '
+- expected_values:
+    X3_LOAD: 28.5
+  response: '612 F1 04 62 58 13 26 '
+- expected_values:
+    X3_LOAD: 47.25
+  response: '612 F1 04 62 58 13 3F '
+- expected_values:
     X3_LOAD: 8.25
   response: 612F1046258130B
 - expected_values:
-    X3_LOAD: 128.25
-  response: 612F104625813AB
+    X3_LOAD: 147
+  response: 612F104625813C4
