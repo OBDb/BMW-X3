@@ -1,6 +1,14 @@
 command_id: 6F1.660.22D10D|e=60,fc=1
 test_cases:
 - expected_values:
+    X3_ODO: 61183
+    X3_ODO_ALT: 61183
+  response: "660 F1 10 0B 62 D1 0D 00 00 \n660 F1 21 EE FF 00 00 EE FF "
+- expected_values:
+    X3_ODO: 61184
+    X3_ODO_ALT: 61184
+  response: "660 F1 10 0B 62 D1 0D 00 00 \n660 F1 21 EF 00 00 00 EF 00 "
+- expected_values:
     X3_ODO: 61103
     X3_ODO_ALT: 61103
   response: |-
