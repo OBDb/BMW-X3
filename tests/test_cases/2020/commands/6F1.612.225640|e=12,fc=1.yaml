@@ -1,0 +1,8 @@
+command_id: 6F1.612.225640|e=12,fc=1
+test_cases:
+- expected_values:
+    X3_LAMBDA_PROBE: 1.01538
+  response: 612F105625640103F
+- expected_values:
+    X3_LAMBDA_PROBE: 2
+  response: 612F1056256402A4E
