@@ -4,5 +4,8 @@ test_cases:
     X3_RPM: 0
   response: 612F1056248070000
 - expected_values:
-    X3_RPM: 772
-  response: 612F1056248070608
+    X3_RPM: 2281
+  response: 612F10562480711D2
+- expected_values:
+    X3_RPM: 2334.5
+  response: 612F105624807123D

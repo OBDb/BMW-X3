@@ -1,8 +1,8 @@
 command_id: 6F1.612.225890|e=12,fc=1
 test_cases:
 - expected_values:
-    X3_COOLANT_OUTLET: 47.25
-  response: 612F1046258907F
+    X3_COOLANT_OUTLET: 45
+  response: 612F1046258907C
 - expected_values:
-    X3_COOLANT_OUTLET: 48
-  response: 612F10462589080
+    X3_COOLANT_OUTLET: 78
+  response: 612F104625890A8

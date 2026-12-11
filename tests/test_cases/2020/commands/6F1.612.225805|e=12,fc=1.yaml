@@ -1,8 +1,11 @@
 command_id: 6F1.612.225805|e=12,fc=1
 test_cases:
 - expected_values:
-    X3_ECT_DME: 104.85
-  response: 612F1056258050EC4
+    X3_ECT_DME: 76.35
+  response: 612F1056258050DA7
 - expected_values:
-    X3_ECT_DME: 105.25
-  response: 612F1056258050EC8
+    X3_ECT_DME: 82.65
+  response: 612F1056258050DE6
+- expected_values:
+    X3_ECT_DME: 86.95
+  response: 612F1056258050E11
