@@ -1,0 +1,29 @@
+command_id: 6F1.612.224650|e=12,fc=1
+test_cases:
+- expected_values:
+    X3_4650: 30.75
+  response: 612F10462465069
+- expected_values:
+    X3_4650: 33
+  response: 612F1046246506C
+- expected_values:
+    X3_4650: 33.75
+  response: 612F1046246506D
+- expected_values:
+    X3_4650: 49.5
+  response: 612F10462465082
+- expected_values:
+    X3_4650: 51
+  response: 612F10462465084
+- expected_values:
+    X3_4650: 66
+  response: 612F10462465098
+- expected_values:
+    X3_4650: 66.75
+  response: 612F10462465099
+- expected_values:
+    X3_4650: 67.5
+  response: 612F1046246509A
+- expected_values:
+    X3_4650: 70.5
+  response: 612F1046246509E

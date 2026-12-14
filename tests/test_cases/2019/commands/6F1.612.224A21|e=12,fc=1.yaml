@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A21|e=12,fc=1
+test_cases:
+- expected_values:
+    X3_COOLANT_FILT: 37.95
+  response: 612F105624A210C27
+- expected_values:
+    X3_COOLANT_FILT: 110.25
+  response: 612F105624A210EFA
+- expected_values:
+    X3_COOLANT_FILT: 111.15
+  response: 612F105624A210F03
