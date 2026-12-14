@@ -1,8 +1,8 @@
 command_id: 6F1.618.22DA25|e=18,fc=1
 test_cases:
 - expected_values:
-    X3_EOT: 62
-  response: 618F10562DA25006E
+    X3_EOT: 44
+  response: 618F10562DA25005C
 - expected_values:
     X3_EOT: 100
   response: 618F10562DA250094
