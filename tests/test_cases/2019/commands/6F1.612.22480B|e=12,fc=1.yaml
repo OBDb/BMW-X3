@@ -1,0 +1,17 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    X3_PEDAL_POS: 0
+  response: 612F10562480B0000
+- expected_values:
+    X3_PEDAL_POS: 13.40332
+  response: 612F10562480B044A
+- expected_values:
+    X3_PEDAL_POS: 21.19141
+  response: 612F10562480B06C8
+- expected_values:
+    X3_PEDAL_POS: 27.64893
+  response: 612F10562480B08D9
+- expected_values:
+    X3_PEDAL_POS: 38.40332
+  response: 612F10562480B0C4A
