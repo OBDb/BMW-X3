@@ -1,0 +1,23 @@
+command_id: 6F1.612.224A32|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_UNEVEN_RUNNING_CYL_3: 0
+  response: 612F105624A320000
+- expected_values:
+    X3_UNEVEN_RUNNING_CYL_3: 0.04422
+  response: 612F105624A320007
+- expected_values:
+    X3_UNEVEN_RUNNING_CYL_3: 2.07834
+  response: 612F105624A320149
+- expected_values:
+    X3_UNEVEN_RUNNING_CYL_3: 5.19901
+  response: 612F105624A320337
+- expected_values:
+    X3_UNEVEN_RUNNING_CYL_3: 6.95517
+  response: 612F105624A32044D
+- expected_values:
+    X3_UNEVEN_RUNNING_CYL_3: -0.17056
+  response: 612F105624A32FFE5
+- expected_values:
+    X3_UNEVEN_RUNNING_CYL_3: -0.14529
+  response: 612F105624A32FFE9

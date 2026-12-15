@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_ENG_T_REFERENCE: -48
+  response: 612F10462587E00

@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258EC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_ELECTRONICS_T_ELEC: 30
+  response: 612F1046258EC50
+- expected_values:
+    X3_ELECTRONICS_T_ELEC: 52
+  response: 612F1046258EC66
+- expected_values:
+    X3_ELECTRONICS_T_ELEC: 66
+  response: 612F1046258EC74
+- expected_values:
+    X3_ELECTRONICS_T_ELEC: 78
+  response: 612F1046258EC80
+- expected_values:
+    X3_ELECTRONICS_T_ELEC: 86
+  response: 612F1046258EC88
+- expected_values:
+    X3_ELECTRONICS_T_ELEC: 89
+  response: 612F1046258EC8B

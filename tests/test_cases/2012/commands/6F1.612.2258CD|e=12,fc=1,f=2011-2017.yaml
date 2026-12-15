@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258CD|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_V_BEHIND_VVT_MOTOR: 0
+  response: 612F1046258CD00

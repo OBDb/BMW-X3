@@ -1,0 +1,5 @@
+command_id: 6F1.612.224703|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_OFFSET_CORRECTED_V_2: 0.19482
+  response: 612F105624703018F

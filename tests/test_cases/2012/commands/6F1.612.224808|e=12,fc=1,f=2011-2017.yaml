@@ -1,0 +1,14 @@
+command_id: 6F1.612.224808|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_TGT_IDLE_SPD: 165
+  response: 612F1056248080294
+- expected_values:
+    X3_TGT_IDLE_SPD: 165.25
+  response: 612F1056248080295
+- expected_values:
+    X3_TGT_IDLE_SPD: 185
+  response: 612F10562480802E4
+- expected_values:
+    X3_TGT_IDLE_SPD: 217.25
+  response: 612F1056248080365

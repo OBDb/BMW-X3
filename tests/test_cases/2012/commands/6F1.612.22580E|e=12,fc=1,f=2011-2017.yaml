@@ -1,0 +1,20 @@
+command_id: 6F1.612.22580E|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_FIRING_ANG_CYL_1: 74.25
+  response: 612F10462580E63
+- expected_values:
+    X3_FIRING_ANG_CYL_1: 95.25
+  response: 612F10462580E7F
+- expected_values:
+    X3_FIRING_ANG_CYL_1: -96
+  response: 612F10462580E80
+- expected_values:
+    X3_FIRING_ANG_CYL_1: -87
+  response: 612F10462580E8C
+- expected_values:
+    X3_FIRING_ANG_CYL_1: -77.25
+  response: 612F10462580E99
+- expected_values:
+    X3_FIRING_ANG_CYL_1: -57
+  response: 612F10462580EB4

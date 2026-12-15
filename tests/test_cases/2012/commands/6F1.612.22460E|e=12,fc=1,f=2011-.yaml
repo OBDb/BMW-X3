@@ -1,0 +1,8 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_DIST_STARTING: -33.92
+  response: 612F10562460E4088
+- expected_values:
+    X3_DIST_STARTING: -33.184
+  response: 612F10562460E4140

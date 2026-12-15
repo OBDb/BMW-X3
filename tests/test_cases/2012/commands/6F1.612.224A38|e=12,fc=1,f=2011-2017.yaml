@@ -1,0 +1,23 @@
+command_id: 6F1.612.224A38|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_NORM_REFERENCE_LEVEL_2: 25.4834
+  response: 612F105624A381463
+- expected_values:
+    X3_NORM_REFERENCE_LEVEL_2: 28.03223
+  response: 612F105624A38166D
+- expected_values:
+    X3_NORM_REFERENCE_LEVEL_2: 32.06055
+  response: 612F105624A3819A6
+- expected_values:
+    X3_NORM_REFERENCE_LEVEL_2: 32.88086
+  response: 612F105624A381A4E
+- expected_values:
+    X3_NORM_REFERENCE_LEVEL_2: 41.82129
+  response: 612F105624A382175
+- expected_values:
+    X3_NORM_REFERENCE_LEVEL_2: 42.05566
+  response: 612F105624A3821A5
+- expected_values:
+    X3_NORM_REFERENCE_LEVEL_2: 281.25
+  response: 612F105624A38E100

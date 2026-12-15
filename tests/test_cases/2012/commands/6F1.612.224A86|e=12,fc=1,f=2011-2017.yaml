@@ -1,0 +1,5 @@
+command_id: 6F1.612.224A86|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_MULTIPLICATIVE_2: 1.9039
+  response: 612F105624A86F3B1

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225815|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_BAT_V: 4.6158
+  response: 612F10462581531
+- expected_values:
+    X3_BAT_V: 4.9926
+  response: 612F10462581535
+- expected_values:
+    X3_BAT_V: 5.0868
+  response: 612F10462581536
+- expected_values:
+    X3_BAT_V: 5.2752
+  response: 612F10462581538
