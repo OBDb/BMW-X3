@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AF5|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_TRANS_OIL_T_LESS_80: 61.30524
+  response: 612F105624AF59CF1
+- expected_values:
+    X3_TRANS_OIL_T_LESS_80: 61.30676
+  response: 612F105624AF59CF2
+- expected_values:
+    X3_TRANS_OIL_T_LESS_80: 61.30829
+  response: 612F105624AF59CF3
+- expected_values:
+    X3_TRANS_OIL_T_LESS_80: 61.30981
+  response: 612F105624AF59CF4

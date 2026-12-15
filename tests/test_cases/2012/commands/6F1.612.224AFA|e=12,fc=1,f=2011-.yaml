@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AFA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_AAT_LESS_THAN_3: 10.89172
+  response: 612F105624AFA1BE2
+- expected_values:
+    X3_AAT_LESS_THAN_3: 10.89325
+  response: 612F105624AFA1BE3

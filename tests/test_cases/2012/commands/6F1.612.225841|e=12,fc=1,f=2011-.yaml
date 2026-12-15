@@ -1,0 +1,20 @@
+command_id: 6F1.612.225841|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_T_CTRL_UNIT_V: 2.89062
+  response: 612F10462584194
+- expected_values:
+    X3_T_CTRL_UNIT_V: 2.92969
+  response: 612F10462584196
+- expected_values:
+    X3_T_CTRL_UNIT_V: 2.96875
+  response: 612F10462584198
+- expected_values:
+    X3_T_CTRL_UNIT_V: 2.98828
+  response: 612F10462584199
+- expected_values:
+    X3_T_CTRL_UNIT_V: 3.00781
+  response: 612F1046258419A
+- expected_values:
+    X3_T_CTRL_UNIT_V: 3.02734
+  response: 612F1046258419B

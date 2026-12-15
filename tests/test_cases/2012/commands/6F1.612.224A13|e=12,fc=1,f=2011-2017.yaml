@@ -1,0 +1,26 @@
+command_id: 6F1.612.224A13|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.87305
+  response: 612F105624A13001A
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.58496
+  response: 612F105624A130055
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.5459
+  response: 612F105624A13005D
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.51172
+  response: 612F105624A130064
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.35547
+  response: 612F105624A130084
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.32129
+  response: 612F105624A13008B
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.28711
+  response: 612F105624A130092
+- expected_values:
+    X3_LAMBDA_PROBE_V_AFTER: -0.24316
+  response: 612F105624A13009B

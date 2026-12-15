@@ -1,0 +1,23 @@
+command_id: 6F1.612.2258F7|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_VARIABLE_VLV_TIM_CURRENT: 66
+  response: 612F1046258F742
+- expected_values:
+    X3_VARIABLE_VLV_TIM_CURRENT: 69
+  response: 612F1046258F745
+- expected_values:
+    X3_VARIABLE_VLV_TIM_CURRENT: 114
+  response: 612F1046258F772
+- expected_values:
+    X3_VARIABLE_VLV_TIM_CURRENT: 139
+  response: 612F1046258F78B
+- expected_values:
+    X3_VARIABLE_VLV_TIM_CURRENT: 216
+  response: 612F1046258F7D8
+- expected_values:
+    X3_VARIABLE_VLV_TIM_CURRENT: 237
+  response: 612F1046258F7ED
+- expected_values:
+    X3_VARIABLE_VLV_TIM_CURRENT: 255
+  response: 612F1046258F7FF

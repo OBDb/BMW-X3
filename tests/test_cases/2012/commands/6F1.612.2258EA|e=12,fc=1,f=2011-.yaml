@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258EA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_ACT_SPD_ELEC_WATER: 0
+  response: 612F1046258EA00
+- expected_values:
+    X3_ACT_SPD_ELEC_WATER: 110
+  response: 612F1046258EA6E
+- expected_values:
+    X3_ACT_SPD_ELEC_WATER: 165
+  response: 612F1046258EAA5
+- expected_values:
+    X3_ACT_SPD_ELEC_WATER: 194
+  response: 612F1046258EAC2
+- expected_values:
+    X3_ACT_SPD_ELEC_WATER: 206
+  response: 612F1046258EACE
+- expected_values:
+    X3_ACT_SPD_ELEC_WATER: 213
+  response: 612F1046258EAD5

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224AFC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_AAT_20_DEGREES_29: 30.23224
+  response: 612F105624AFC4D65
+- expected_values:
+    X3_AAT_20_DEGREES_29: 30.23376
+  response: 612F105624AFC4D66
+- expected_values:
+    X3_AAT_20_DEGREES_29: 30.23529
+  response: 612F105624AFC4D67

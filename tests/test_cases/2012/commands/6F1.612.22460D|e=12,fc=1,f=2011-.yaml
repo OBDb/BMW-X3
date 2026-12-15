@@ -1,0 +1,5 @@
+command_id: 6F1.612.22460D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_SHUTDOWN_CORR: -100
+  response: 612F10562460D0000

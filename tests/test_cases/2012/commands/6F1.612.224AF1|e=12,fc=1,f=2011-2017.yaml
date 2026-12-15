@@ -1,0 +1,17 @@
+command_id: 6F1.612.224AF1|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_EOT_80_DEGREES_110: 57.26929
+  response: 612F105624AF1929C
+- expected_values:
+    X3_EOT_80_DEGREES_110: 57.27081
+  response: 612F105624AF1929D
+- expected_values:
+    X3_EOT_80_DEGREES_110: 57.27234
+  response: 612F105624AF1929E
+- expected_values:
+    X3_EOT_80_DEGREES_110: 57.27386
+  response: 612F105624AF1929F
+- expected_values:
+    X3_EOT_80_DEGREES_110: 57.27539
+  response: 612F105624AF192A0
