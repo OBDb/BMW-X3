@@ -129,6 +129,7 @@ supported_commands_by_ecu:
   - 0142:VPWR
   - 7E1.7E9.0104
   - 7E1.7E9.0105
+  - 7E1.7E9.010C
   - 7E1.7E9.0111
   - 7E1.7E9.0131
 unsupported_commands_by_ecu:
@@ -222,5 +223,3 @@ unsupported_commands_by_ecu:
   - 6F1.663.22D112|e=63,fc=1:X3_AAT_63
   - 6F1.678.22D8C5
   - 6F1.678.22D91A|e=78,fc=1,f=2011-:X3_AIR_DIST_L,X3_AIR_DIST_R
-  "7E1":
-  - 7E1.7E9.010C
