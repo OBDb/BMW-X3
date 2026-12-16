@@ -1,20 +1,8 @@
 command_id: 6F1.612.224409|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
-    X3_UNFILTERED_OIL_LEVEL: 45.70312
-  response: 612F1046244099C
+    X3_UNFILTERED_OIL_LEVEL: 19.04297
+  response: 612F10462440941
 - expected_values:
-    X3_UNFILTERED_OIL_LEVEL: 49.21875
-  response: 612F104624409A8
-- expected_values:
-    X3_UNFILTERED_OIL_LEVEL: 51.85547
-  response: 612F104624409B1
-- expected_values:
-    X3_UNFILTERED_OIL_LEVEL: 52.73438
-  response: 612F104624409B4
-- expected_values:
-    X3_UNFILTERED_OIL_LEVEL: 58.30078
-  response: 612F104624409C7
-- expected_values:
-    X3_UNFILTERED_OIL_LEVEL: 60.35156
-  response: 612F104624409CE
+    X3_UNFILTERED_OIL_LEVEL: 64.74609
+  response: 612F104624409DD

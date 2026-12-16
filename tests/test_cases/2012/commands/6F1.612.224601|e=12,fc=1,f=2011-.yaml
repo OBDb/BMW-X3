@@ -1,23 +1,14 @@
 command_id: 6F1.612.224601|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_THROTTLE_VLV_ANG_TGT: 0.71106
+  response: 612F10562460101D2
+- expected_values:
     X3_THROTTLE_VLV_ANG_TGT: 0.78888
   response: 612F1056246010205
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 0.97961
-  response: 612F1056246010282
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 1.0498
-  response: 612F10562460102B0
 - expected_values:
     X3_THROTTLE_VLV_ANG_TGT: 1.10779
   response: 612F10562460102D6
 - expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 1.75323
-  response: 612F105624601047D
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 1.86462
-  response: 612F10562460104C6
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 3.2547
-  response: 612F1056246010855
+    X3_THROTTLE_VLV_ANG_TGT: 16.86096
+  response: 612F1056246012B2A

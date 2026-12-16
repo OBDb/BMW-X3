@@ -4,17 +4,5 @@ test_cases:
     X3_CONFIRMED_TGT_SPD: 0
   response: 612F10462430600
 - expected_values:
-    X3_CONFIRMED_TGT_SPD: 110
-  response: 612F1046243066E
-- expected_values:
-    X3_CONFIRMED_TGT_SPD: 113
-  response: 612F10462430671
-- expected_values:
-    X3_CONFIRMED_TGT_SPD: 171
-  response: 612F104624306AB
-- expected_values:
-    X3_CONFIRMED_TGT_SPD: 194
-  response: 612F104624306C2
-- expected_values:
     X3_CONFIRMED_TGT_SPD: 216
   response: 612F104624306D8

@@ -4,20 +4,5 @@ test_cases:
     X3_ENG_OIL_LEVEL: 0
   response: 612F10462581100
 - expected_values:
-    X3_ENG_OIL_LEVEL: 20
-  response: 612F10462581114
-- expected_values:
-    X3_ENG_OIL_LEVEL: 21
-  response: 612F10462581115
-- expected_values:
-    X3_ENG_OIL_LEVEL: 27
-  response: 612F1046258111B
-- expected_values:
-    X3_ENG_OIL_LEVEL: 30
-  response: 612F1046258111E
-- expected_values:
-    X3_ENG_OIL_LEVEL: 38
-  response: 612F10462581126
-- expected_values:
-    X3_ENG_OIL_LEVEL: 74
-  response: 612F1046258114A
+    X3_ENG_OIL_LEVEL: 85
+  response: 612F10462581155

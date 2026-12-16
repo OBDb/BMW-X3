@@ -4,14 +4,5 @@ test_cases:
     X3_EXH_CAM_POS: 25.6
   response: 612F1056245070100
 - expected_values:
-    X3_EXH_CAM_POS: 27.1
-  response: 612F105624507010F
-- expected_values:
-    X3_EXH_CAM_POS: 27.8
-  response: 612F1056245070116
-- expected_values:
-    X3_EXH_CAM_POS: 31.7
-  response: 612F105624507013D
-- expected_values:
-    X3_EXH_CAM_POS: 37.3
-  response: 612F1056245070175
+    X3_EXH_CAM_POS: 37.6
+  response: 612F1056245070178

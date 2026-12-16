@@ -1,6 +1,15 @@
 command_id: 6F1.612.224AF2|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
+    X3_EOT_110_DEGREES_135: 19.64111
+  response: 612F105624AF23248
+- expected_values:
+    X3_EOT_110_DEGREES_135: 19.64264
+  response: 612F105624AF23249
+- expected_values:
+    X3_EOT_110_DEGREES_135: 19.64417
+  response: 612F105624AF2324A
+- expected_values:
     X3_EOT_110_DEGREES_135: 19.64569
   response: 612F105624AF2324B
 - expected_values:

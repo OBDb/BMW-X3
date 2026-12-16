@@ -7,8 +7,23 @@ test_cases:
     X3_ACT_GEAR: 1
   response: 612F10462588101
 - expected_values:
+    X3_ACT_GEAR: 2
+  response: 612F10462588102
+- expected_values:
+    X3_ACT_GEAR: 3
+  response: 612F10462588103
+- expected_values:
     X3_ACT_GEAR: 4
   response: 612F10462588104
 - expected_values:
     X3_ACT_GEAR: 5
   response: 612F10462588105
+- expected_values:
+    X3_ACT_GEAR: 6
+  response: 612F10462588106
+- expected_values:
+    X3_ACT_GEAR: 7
+  response: 612F10462588107
+- expected_values:
+    X3_ACT_GEAR: 8
+  response: 612F10462588108

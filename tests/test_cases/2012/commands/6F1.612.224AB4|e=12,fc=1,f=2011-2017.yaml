@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F11007624AB40B65
     612F121F813FFFFFFFF
+- expected_values:
+    X3_OP_HOURS_CNT: 19124192.3
+  response: |-
+    612F11007624AB40B66
+    612F1211EC3FFFFFFFF

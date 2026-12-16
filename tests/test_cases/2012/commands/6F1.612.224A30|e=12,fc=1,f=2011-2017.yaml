@@ -4,20 +4,8 @@ test_cases:
     X3_UNEVEN_RUNNING_CYL_1: 0
   response: 612F105624A300000
 - expected_values:
-    X3_UNEVEN_RUNNING_CYL_1: 0.2211
-  response: 612F105624A300023
+    X3_UNEVEN_RUNNING_CYL_1: 14.45361
+  response: 612F105624A3008F0
 - expected_values:
-    X3_UNEVEN_RUNNING_CYL_1: 0.55591
-  response: 612F105624A300058
-- expected_values:
-    X3_UNEVEN_RUNNING_CYL_1: 0.59381
-  response: 612F105624A30005E
-- expected_values:
-    X3_UNEVEN_RUNNING_CYL_1: 1.38345
-  response: 612F105624A3000DB
-- expected_values:
-    X3_UNEVEN_RUNNING_CYL_1: 3.58813
-  response: 612F105624A300238
-- expected_values:
-    X3_UNEVEN_RUNNING_CYL_1: 8.97034
-  response: 612F105624A30058C
+    X3_UNEVEN_RUNNING_CYL_1: -1.23184
+  response: 612F105624A30FF3D

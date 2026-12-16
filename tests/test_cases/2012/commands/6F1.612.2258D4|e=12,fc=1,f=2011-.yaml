@@ -1,8 +1,17 @@
 command_id: 6F1.612.2258D4|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_START_COND: 237
+  response: 612F1046258D4ED
+- expected_values:
     X3_START_COND: 238
   response: 612F1046258D4EE
+- expected_values:
+    X3_START_COND: 239
+  response: 612F1046258D4EF
+- expected_values:
+    X3_START_COND: 240
+  response: 612F1046258D4F0
 - expected_values:
     X3_START_COND: 241
   response: 612F1046258D4F1

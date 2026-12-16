@@ -1,14 +1,8 @@
 command_id: 6F1.612.224AF6|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_TRANS_OIL_T_80_109: 38.69171
-  response: 612F105624AF6630D
-- expected_values:
-    X3_TRANS_OIL_T_80_109: 38.69324
-  response: 612F105624AF6630E
-- expected_values:
-    X3_TRANS_OIL_T_80_109: 38.69476
-  response: 612F105624AF6630F
+    X3_TRANS_OIL_T_80_109: 38.68103
+  response: 612F105624AF66306
 - expected_values:
     X3_TRANS_OIL_T_80_109: 38.69629
   response: 612F105624AF66310

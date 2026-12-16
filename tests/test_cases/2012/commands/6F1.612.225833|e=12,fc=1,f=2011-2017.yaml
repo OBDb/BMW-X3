@@ -1,5 +1,8 @@
 command_id: 6F1.612.225833|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
+    X3_STAT_REL_ENG_OIL_MIN: 71
+  response: 612F10462583347
+- expected_values:
     X3_STAT_REL_ENG_OIL_MIN: 87
   response: 612F10462583357

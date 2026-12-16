@@ -1,23 +1,8 @@
 command_id: 6F1.612.225820|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_STAT_TERMINAL_15: 97
-  response: 612F10462582061
+    X3_STAT_TERMINAL_15: 83
+  response: 612F10462582053
 - expected_values:
-    X3_STAT_TERMINAL_15: 130
-  response: 612F10462582082
-- expected_values:
-    X3_STAT_TERMINAL_15: 151
-  response: 612F10462582097
-- expected_values:
-    X3_STAT_TERMINAL_15: 165
-  response: 612F104625820A5
-- expected_values:
-    X3_STAT_TERMINAL_15: 181
-  response: 612F104625820B5
-- expected_values:
-    X3_STAT_TERMINAL_15: 184
-  response: 612F104625820B8
-- expected_values:
-    X3_STAT_TERMINAL_15: 185
-  response: 612F104625820B9
+    X3_STAT_TERMINAL_15: 189
+  response: 612F104625820BD

@@ -1,20 +1,8 @@
 command_id: 6F1.612.22581E|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_IAT_LINEAR_CONVERTED: 22.5
-  response: 612F10462581E5E
-- expected_values:
-    X3_IAT_LINEAR_CONVERTED: 23.25
-  response: 612F10462581E5F
-- expected_values:
-    X3_IAT_LINEAR_CONVERTED: 24
-  response: 612F10462581E60
-- expected_values:
-    X3_IAT_LINEAR_CONVERTED: 30
-  response: 612F10462581E68
-- expected_values:
-    X3_IAT_LINEAR_CONVERTED: 33.75
-  response: 612F10462581E6D
+    X3_IAT_LINEAR_CONVERTED: 5.25
+  response: 612F10462581E47
 - expected_values:
     X3_IAT_LINEAR_CONVERTED: 36.75
   response: 612F10462581E71

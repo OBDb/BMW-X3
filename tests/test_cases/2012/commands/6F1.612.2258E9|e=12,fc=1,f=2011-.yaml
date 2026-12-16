@@ -1,20 +1,8 @@
 command_id: 6F1.612.2258E9|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_SUP_V_ELEC_WATER_PMP: 12.5
-  response: 612F1046258E97D
+    X3_SUP_V_ELEC_WATER_PMP: 12.3
+  response: 612F1046258E97B
 - expected_values:
-    X3_SUP_V_ELEC_WATER_PMP: 13.1
-  response: 612F1046258E983
-- expected_values:
-    X3_SUP_V_ELEC_WATER_PMP: 13.5
-  response: 612F1046258E987
-- expected_values:
-    X3_SUP_V_ELEC_WATER_PMP: 13.8
-  response: 612F1046258E98A
-- expected_values:
-    X3_SUP_V_ELEC_WATER_PMP: 14
-  response: 612F1046258E98C
-- expected_values:
-    X3_SUP_V_ELEC_WATER_PMP: 14.4
-  response: 612F1046258E990
+    X3_SUP_V_ELEC_WATER_PMP: 14.7
+  response: 612F1046258E993

@@ -4,14 +4,5 @@ test_cases:
     X3_AAT_3_DEGREES_19: 49.72992
   response: 612F105624AFB7F4F
 - expected_values:
-    X3_AAT_3_DEGREES_19: 49.73145
-  response: 612F105624AFB7F50
-- expected_values:
-    X3_AAT_3_DEGREES_19: 49.73297
-  response: 612F105624AFB7F51
-- expected_values:
-    X3_AAT_3_DEGREES_19: 49.7345
-  response: 612F105624AFB7F52
-- expected_values:
-    X3_AAT_3_DEGREES_19: 49.73602
-  response: 612F105624AFB7F53
+    X3_AAT_3_DEGREES_19: 49.75128
+  response: 612F105624AFB7F5D

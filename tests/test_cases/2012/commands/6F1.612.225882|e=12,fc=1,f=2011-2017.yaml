@@ -1,8 +1,17 @@
 command_id: 6F1.612.225882|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
+    X3_ENG_STARTING_T: 5.25
+  response: 612F10462588247
+- expected_values:
     X3_ENG_STARTING_T: 19.5
   response: 612F1046258825A
 - expected_values:
+    X3_ENG_STARTING_T: 96.75
+  response: 612F104625882C1
+- expected_values:
     X3_ENG_STARTING_T: 97.5
   response: 612F104625882C2
+- expected_values:
+    X3_ENG_STARTING_T: 98.25
+  response: 612F104625882C3

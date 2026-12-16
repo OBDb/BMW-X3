@@ -9,29 +9,14 @@ test_cases:
     X3_FUEL_T: -48
   response: |-
     612F11007624AD50005
-    612F121593DFFFFFFFF
-- expected_values:
-    X3_FUEL_T: -48
-  response: |-
-    612F11007624AD50005
-    612F1215941FFFFFFFF
-- expected_values:
-    X3_FUEL_T: -48
-  response: |-
-    612F11007624AD50005
-    612F1215946FFFFFFFF
-- expected_values:
-    X3_FUEL_T: -48
-  response: |-
-    612F11007624AD50005
-    612F121594BFFFFFFFF
-- expected_values:
-    X3_FUEL_T: -48
-  response: |-
-    612F11007624AD50005
     612F1215950FFFFFFFF
 - expected_values:
     X3_FUEL_T: -48
   response: |-
     612F11007624AD50005
-    612F1215952FFFFFFFF
+    612F121596EFFFFFFFF
+- expected_values:
+    X3_FUEL_T: -48
+  response: |-
+    612F11007624AD50005
+    612F1215980FFFFFFFF

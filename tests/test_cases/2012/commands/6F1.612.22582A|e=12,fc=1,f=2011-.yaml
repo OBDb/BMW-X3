@@ -4,17 +4,5 @@ test_cases:
     X3_NORM_HEATING_OUTPUT_2: 0
   response: 612F10462582A00
 - expected_values:
-    X3_NORM_HEATING_OUTPUT_2: 1.11
-  response: 612F10462582A6F
-- expected_values:
-    X3_NORM_HEATING_OUTPUT_2: 1.52
-  response: 612F10462582A98
-- expected_values:
-    X3_NORM_HEATING_OUTPUT_2: 1.54
-  response: 612F10462582A9A
-- expected_values:
-    X3_NORM_HEATING_OUTPUT_2: 1.56
-  response: 612F10462582A9C
-- expected_values:
     X3_NORM_HEATING_OUTPUT_2: 2.54
   response: 612F10462582AFE
