@@ -4,20 +4,8 @@ test_cases:
     X3_NORM_REFERENCE_LEVEL_3: 25.04883
   response: 612F105624A39140A
 - expected_values:
-    X3_NORM_REFERENCE_LEVEL_3: 29.05762
-  response: 612F105624A39173F
-- expected_values:
-    X3_NORM_REFERENCE_LEVEL_3: 34.80469
-  response: 612F105624A391BD8
-- expected_values:
     X3_NORM_REFERENCE_LEVEL_3: 34.94629
   response: 612F105624A391BF5
-- expected_values:
-    X3_NORM_REFERENCE_LEVEL_3: 42.29004
-  response: 612F105624A3921D5
-- expected_values:
-    X3_NORM_REFERENCE_LEVEL_3: 47.83691
-  response: 612F105624A392645
 - expected_values:
     X3_NORM_REFERENCE_LEVEL_3: 281.25
   response: 612F105624A39E100

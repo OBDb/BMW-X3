@@ -4,11 +4,5 @@ test_cases:
     X3_TRANS_OIL_T_LESS_80: 61.30524
   response: 612F105624AF59CF1
 - expected_values:
-    X3_TRANS_OIL_T_LESS_80: 61.30676
-  response: 612F105624AF59CF2
-- expected_values:
-    X3_TRANS_OIL_T_LESS_80: 61.30829
-  response: 612F105624AF59CF3
-- expected_values:
-    X3_TRANS_OIL_T_LESS_80: 61.30981
-  response: 612F105624AF59CF4
+    X3_TRANS_OIL_T_LESS_80: 61.3205
+  response: 612F105624AF59CFB

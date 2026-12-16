@@ -1,6 +1,18 @@
 command_id: 6F1.612.224411|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_REMAINING_DIST: 8040
+  response: 612F1056244110324
+- expected_values:
+    X3_REMAINING_DIST: 8050
+  response: 612F1056244110325
+- expected_values:
+    X3_REMAINING_DIST: 8080
+  response: 612F1056244110328
+- expected_values:
+    X3_REMAINING_DIST: 8090
+  response: 612F1056244110329
+- expected_values:
     X3_REMAINING_DIST: 8160
   response: 612F1056244110330
 - expected_values:

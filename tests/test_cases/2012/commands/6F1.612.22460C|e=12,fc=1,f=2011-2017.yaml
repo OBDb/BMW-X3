@@ -1,23 +1,11 @@
 command_id: 6F1.612.22460C|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
-    X3_BAT_V_RECORDED: 10.87292
-  response: 612F10562460C01CF
-- expected_values:
-    X3_BAT_V_RECORDED: 11.50698
-  response: 612F10562460C01EA
+    X3_BAT_V_RECORDED: 10.73202
+  response: 612F10562460C01C9
 - expected_values:
     X3_BAT_V_RECORDED: 11.57743
   response: 612F10562460C01ED
 - expected_values:
     X3_BAT_V_RECORDED: 12.07059
   response: 612F10562460C0202
-- expected_values:
-    X3_BAT_V_RECORDED: 12.30542
-  response: 612F10562460C020C
-- expected_values:
-    X3_BAT_V_RECORDED: 12.65768
-  response: 612F10562460C021B
-- expected_values:
-    X3_BAT_V_RECORDED: 12.96297
-  response: 612F10562460C0228

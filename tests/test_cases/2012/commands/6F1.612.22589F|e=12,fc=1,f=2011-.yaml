@@ -1,23 +1,8 @@
 command_id: 6F1.612.22589F|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_BAT_T: -29.25
-  response: 612F10462589F19
+    X3_BAT_T: -30.75
+  response: 612F10462589F17
 - expected_values:
-    X3_BAT_T: -25.5
-  response: 612F10462589F1E
-- expected_values:
-    X3_BAT_T: -23.25
-  response: 612F10462589F21
-- expected_values:
-    X3_BAT_T: -12
-  response: 612F10462589F30
-- expected_values:
-    X3_BAT_T: -4.5
-  response: 612F10462589F3A
-- expected_values:
-    X3_BAT_T: -0.75
-  response: 612F10462589F3F
-- expected_values:
-    X3_BAT_T: 30
-  response: 612F10462589F68
+    X3_BAT_T: 43.5
+  response: 612F10462589F7A

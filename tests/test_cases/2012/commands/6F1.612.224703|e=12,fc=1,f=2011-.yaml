@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_OFFSET_CORRECTED_V_2: 0.19482
   response: 612F105624703018F
+- expected_values:
+    X3_OFFSET_CORRECTED_V_2: 0.1958
+  response: 612F1056247030191

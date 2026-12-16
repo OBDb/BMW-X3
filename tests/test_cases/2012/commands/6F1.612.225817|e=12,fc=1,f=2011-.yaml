@@ -1,6 +1,18 @@
 command_id: 6F1.612.225817|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_AAT_12_2: -15
+  response: 612F1046258172C
+- expected_values:
+    X3_AAT_12_2: -14.25
+  response: 612F1046258172D
+- expected_values:
+    X3_AAT_12_2: -13.5
+  response: 612F1046258172E
+- expected_values:
+    X3_AAT_12_2: -12.75
+  response: 612F1046258172F
+- expected_values:
     X3_AAT_12_2: -4.5
   response: 612F1046258173A
 - expected_values:

@@ -1,23 +1,8 @@
 command_id: 6F1.612.2258BD|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_STAT_ERROR_OVERLOAD: 21
-  response: 612F1046258BD15
+    X3_STAT_ERROR_OVERLOAD: 0
+  response: 612F1046258BD00
 - expected_values:
-    X3_STAT_ERROR_OVERLOAD: 23
-  response: 612F1046258BD17
-- expected_values:
-    X3_STAT_ERROR_OVERLOAD: 30
-  response: 612F1046258BD1E
-- expected_values:
-    X3_STAT_ERROR_OVERLOAD: 31
-  response: 612F1046258BD1F
-- expected_values:
-    X3_STAT_ERROR_OVERLOAD: 32
-  response: 612F1046258BD20
-- expected_values:
-    X3_STAT_ERROR_OVERLOAD: 33
-  response: 612F1046258BD21
-- expected_values:
-    X3_STAT_ERROR_OVERLOAD: 42
-  response: 612F1046258BD2A
+    X3_STAT_ERROR_OVERLOAD: 111
+  response: 612F1046258BD6F

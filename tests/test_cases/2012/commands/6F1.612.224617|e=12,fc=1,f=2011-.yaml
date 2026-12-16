@@ -1,23 +1,8 @@
 command_id: 6F1.612.224617|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_ACCEPTED_GEN_TQ: -15.3
-  response: 612F105624617FF67
-- expected_values:
-    X3_ACCEPTED_GEN_TQ: -13.5
-  response: 612F105624617FF79
-- expected_values:
-    X3_ACCEPTED_GEN_TQ: -12.9
-  response: 612F105624617FF7F
-- expected_values:
-    X3_ACCEPTED_GEN_TQ: -10.5
-  response: 612F105624617FF97
-- expected_values:
-    X3_ACCEPTED_GEN_TQ: -9.3
-  response: 612F105624617FFA3
-- expected_values:
-    X3_ACCEPTED_GEN_TQ: -5.7
-  response: 612F105624617FFC7
+    X3_ACCEPTED_GEN_TQ: -17.3
+  response: 612F105624617FF53
 - expected_values:
     X3_ACCEPTED_GEN_TQ: -4
   response: 612F105624617FFD8

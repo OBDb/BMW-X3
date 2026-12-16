@@ -4,20 +4,5 @@ test_cases:
     X3_ENG_T_SWITCHED_OFF: -48
   response: 612F1046258D100
 - expected_values:
-    X3_ENG_T_SWITCHED_OFF: -46.5
-  response: 612F1046258D102
-- expected_values:
-    X3_ENG_T_SWITCHED_OFF: -45
-  response: 612F1046258D104
-- expected_values:
-    X3_ENG_T_SWITCHED_OFF: -43.5
-  response: 612F1046258D106
-- expected_values:
-    X3_ENG_T_SWITCHED_OFF: -42
-  response: 612F1046258D108
-- expected_values:
-    X3_ENG_T_SWITCHED_OFF: -40.5
-  response: 612F1046258D10A
-- expected_values:
-    X3_ENG_T_SWITCHED_OFF: -24
-  response: 612F1046258D120
+    X3_ENG_T_SWITCHED_OFF: -21.75
+  response: 612F1046258D123

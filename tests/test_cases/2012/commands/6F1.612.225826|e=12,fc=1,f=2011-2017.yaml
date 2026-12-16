@@ -1,23 +1,8 @@
 command_id: 6F1.612.225826|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
-    X3_THROTTLE_VLV_ANG_1: 3.13725
-  response: 612F10462582608
+    X3_THROTTLE_VLV_ANG_1: 2.7451
+  response: 612F10462582607
 - expected_values:
-    X3_THROTTLE_VLV_ANG_1: 3.52941
-  response: 612F10462582609
-- expected_values:
-    X3_THROTTLE_VLV_ANG_1: 3.92157
-  response: 612F1046258260A
-- expected_values:
-    X3_THROTTLE_VLV_ANG_1: 5.88235
-  response: 612F1046258260F
-- expected_values:
-    X3_THROTTLE_VLV_ANG_1: 7.84314
-  response: 612F10462582614
-- expected_values:
-    X3_THROTTLE_VLV_ANG_1: 9.41176
-  response: 612F10462582618
-- expected_values:
-    X3_THROTTLE_VLV_ANG_1: 12.15686
-  response: 612F1046258261F
+    X3_THROTTLE_VLV_ANG_1: 44.70588
+  response: 612F10462582672

@@ -1,11 +1,23 @@
 command_id: 6F1.612.224705|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
+    X3_LAMBDA_TGT_LIM_BANK_2: 0.2478
+  response: 612F10562470503F7
+- expected_values:
+    X3_LAMBDA_TGT_LIM_BANK_2: 0.24805
+  response: 612F10562470503F8
+- expected_values:
     X3_LAMBDA_TGT_LIM_BANK_2: 0.24829
   response: 612F10562470503F9
 - expected_values:
+    X3_LAMBDA_TGT_LIM_BANK_2: 0.24854
+  response: 612F10562470503FA
+- expected_values:
     X3_LAMBDA_TGT_LIM_BANK_2: 0.24878
   response: 612F10562470503FB
+- expected_values:
+    X3_LAMBDA_TGT_LIM_BANK_2: 0.24902
+  response: 612F10562470503FC
 - expected_values:
     X3_LAMBDA_TGT_LIM_BANK_2: 0.24927
   response: 612F10562470503FD
