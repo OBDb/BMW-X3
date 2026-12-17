@@ -4,8 +4,8 @@ test_cases:
     X3_4436: 99.4
   response: 612F10562443603E2
 - expected_values:
-    X3_4436: 99.5
-  response: 612F10562443603E3
+    X3_4436: 255.9
+  response: 612F10562443609FF
 - expected_values:
     X3_4436: 261.9
   response: 612F1056244360A3B
