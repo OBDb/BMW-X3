@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_MISFIRE_CNT_TOTAL: 1
   response: 612F1056258DB0001
+- expected_values:
+    X3_MISFIRE_CNT_TOTAL: 2
+  response: 612F1056258DB0002
