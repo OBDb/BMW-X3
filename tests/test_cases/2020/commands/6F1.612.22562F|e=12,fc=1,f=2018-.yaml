@@ -1,0 +1,5 @@
+command_id: 6F1.612.22562F|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_BASIC_ELECTRICAL_SYSTEM_CONV: 0
+  response: 612F10562562F0000

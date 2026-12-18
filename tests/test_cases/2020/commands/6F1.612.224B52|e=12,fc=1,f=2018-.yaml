@@ -1,0 +1,11 @@
+command_id: 6F1.612.224B52|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_3: 1.5625
+  response: 612F105624B520019
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_3: -7.625
+  response: 612F105624B52FF86
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_3: -1
+  response: 612F105624B52FFF0

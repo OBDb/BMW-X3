@@ -1,0 +1,14 @@
+command_id: 6F1.612.2256C1|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_TGT_RAIL_P_CTRL_56C1: 134.52
+  response: 612F1056256C11A46
+- expected_values:
+    X3_TGT_RAIL_P_CTRL_56C1: 199.82
+  response: 612F1056256C12707
+- expected_values:
+    X3_TGT_RAIL_P_CTRL_56C1: 238.58
+  response: 612F1056256C12E99
+- expected_values:
+    X3_TGT_RAIL_P_CTRL_56C1: 348.8
+  response: 612F1056256C14420

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224810|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_ROAD_CROSS_SLOPE: -6.6
+  response: 612F105624810047C
+- expected_values:
+    X3_ROAD_CROSS_SLOPE: -0.6
+  response: 612F10562481004F4
+- expected_values:
+    X3_ROAD_CROSS_SLOPE: 0.45
+  response: 612F1056248100509

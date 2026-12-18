@@ -1,0 +1,32 @@
+command_id: 6F1.612.225949|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 15.5
+  response: 612F1046259491F
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 33
+  response: 612F10462594942
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 33.5
+  response: 612F10462594943
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 34
+  response: 612F10462594944
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 34.5
+  response: 612F10462594945
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 35
+  response: 612F10462594946
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 35.5
+  response: 612F10462594947
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 37.5
+  response: 612F1046259494B
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 39
+  response: 612F1046259494E
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 40
+  response: 612F10462594950

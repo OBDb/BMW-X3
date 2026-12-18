@@ -1,0 +1,14 @@
+command_id: 6F1.612.225658|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_FILTERED_RAIL_P_ACT_P: 135.3
+  response: 612F1056256581A6D
+- expected_values:
+    X3_FILTERED_RAIL_P_ACT_P: 137.08
+  response: 612F1056256581AC6
+- expected_values:
+    X3_FILTERED_RAIL_P_ACT_P: 348.24
+  response: 612F1056256584404
+- expected_values:
+    X3_FILTERED_RAIL_P_ACT_P: 365.06
+  response: 612F105625658474D

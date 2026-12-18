@@ -1,0 +1,29 @@
+command_id: 6F1.612.2258BB|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0
+  response: 612F1056258BB0000
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.36011
+  response: 612F1056258BB003B
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 1.67847
+  response: 612F1056258BB0113
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 3.60718
+  response: 612F1056258BB024F
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 4.92554
+  response: 612F1056258BB0327
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 7.21436
+  response: 612F1056258BB049E
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 9.97925
+  response: 612F1056258BB0663
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 10.82153
+  response: 612F1056258BB06ED
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 11.90186
+  response: 612F1056258BB079E

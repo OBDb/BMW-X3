@@ -1,0 +1,14 @@
+command_id: 6F1.612.225433|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 0
+  response: 612F1056254330000
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 419
+  response: 612F105625433105E
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 452.9
+  response: 612F10562543311B1
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 504.9
+  response: 612F10562543313B9

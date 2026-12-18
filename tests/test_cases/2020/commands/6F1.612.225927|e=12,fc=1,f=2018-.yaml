@@ -1,0 +1,32 @@
+command_id: 6F1.612.225927|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 0
+  response: 612F10462592700
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 0.39062
+  response: 612F10462592701
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 0.78125
+  response: 612F10462592702
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 1.17188
+  response: 612F10462592703
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 1.5625
+  response: 612F10462592704
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 3.90625
+  response: 612F1046259270A
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 6.64062
+  response: 612F10462592711
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 7.8125
+  response: 612F10462592714
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 8.59375
+  response: 612F10462592716
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 20.70312
+  response: 612F10462592735

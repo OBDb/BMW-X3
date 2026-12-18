@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258DC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_INTERVAL_CNT: 702
+  response: 612F1056258DC02BE

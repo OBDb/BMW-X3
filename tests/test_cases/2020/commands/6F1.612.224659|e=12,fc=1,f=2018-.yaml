@@ -1,0 +1,20 @@
+command_id: 6F1.612.224659|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ELEC_WASTEGATE_TGT: 0
+  response: 612F1056246590000
+- expected_values:
+    X3_ELEC_WASTEGATE_TGT: 0.05469
+  response: 612F1056246590038
+- expected_values:
+    X3_ELEC_WASTEGATE_TGT: 0.24902
+  response: 612F10562465900FF
+- expected_values:
+    X3_ELEC_WASTEGATE_TGT: 1.19238
+  response: 612F10562465904C5
+- expected_values:
+    X3_ELEC_WASTEGATE_TGT: 2.4541
+  response: 612F10562465909D1
+- expected_values:
+    X3_ELEC_WASTEGATE_TGT: 7.26367
+  response: 612F1056246591D0E

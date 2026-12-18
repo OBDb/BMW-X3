@@ -15,23 +15,17 @@ test_cases:
     660F1100B62D10D0000
     660F121EEAF0000EEAF
 - expected_values:
-    X3_ODO: 61104
-    X3_ODO_ALT: 61104
-  response: |-
-    660F1100B62D10D0000
-    660F121EEB00000EEB0
-- expected_values:
     X3_ODO: 61109
     X3_ODO_ALT: 61109
   response: |-
     660F1100B62D10D0000
     660F121EEB50000EEB5
 - expected_values:
-    X3_ODO: 61169
-    X3_ODO_ALT: 61169
+    X3_ODO: 61392
+    X3_ODO_ALT: 61392
   response: |-
     660F1100B62D10D0000
-    660F121EEF10000EEF1
+    660F121EFD00000EFD0
 - expected_values:
     X3_ODO: 93565
     X3_ODO_ALT: 93565

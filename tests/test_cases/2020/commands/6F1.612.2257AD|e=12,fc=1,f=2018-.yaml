@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257AD|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_AIR_MASS_FLOW_AIR: 3.96875
+  response: 612F1056257AD007F
+- expected_values:
+    X3_AIR_MASS_FLOW_AIR: 15.15625
+  response: 612F1056257AD01E5
+- expected_values:
+    X3_AIR_MASS_FLOW_AIR: 16.125
+  response: 612F1056257AD0204
+- expected_values:
+    X3_AIR_MASS_FLOW_AIR: 90.09375
+  response: 612F1056257AD0B43

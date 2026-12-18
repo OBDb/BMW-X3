@@ -1,0 +1,11 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_ROAD_LONGITUDINAL: -2.55
+  response: 612F10562480D04CD
+- expected_values:
+    X3_ROAD_LONGITUDINAL: -0.15
+  response: 612F10562480D04FD
+- expected_values:
+    X3_ROAD_LONGITUDINAL: 0.1
+  response: 612F10562480D0502

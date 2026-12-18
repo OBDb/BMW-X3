@@ -1,0 +1,26 @@
+command_id: 6F1.612.22573C|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_DIFF_P_BEFORE: 0
+  response: 612F10562573C0000
+- expected_values:
+    X3_DIFF_P_BEFORE: 0.15625
+  response: 612F10562573C0014
+- expected_values:
+    X3_DIFF_P_BEFORE: 0.36719
+  response: 612F10562573C002F
+- expected_values:
+    X3_DIFF_P_BEFORE: 0.85938
+  response: 612F10562573C006E
+- expected_values:
+    X3_DIFF_P_BEFORE: 1.1875
+  response: 612F10562573C0098
+- expected_values:
+    X3_DIFF_P_BEFORE: 6.50781
+  response: 612F10562573C0341
+- expected_values:
+    X3_DIFF_P_BEFORE: -0.28906
+  response: 612F10562573CFFDB
+- expected_values:
+    X3_DIFF_P_BEFORE: -0.10938
+  response: 612F10562573CFFF2
