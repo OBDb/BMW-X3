@@ -1,0 +1,20 @@
+command_id: 6F1.612.2256AF|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_LITHIUM_ION_STARTER_BAT_INTERNAL: 0.066
+  response: 612F1046256AF21
+- expected_values:
+    X3_LITHIUM_ION_STARTER_BAT_INTERNAL: 0.088
+  response: 612F1046256AF2C
+- expected_values:
+    X3_LITHIUM_ION_STARTER_BAT_INTERNAL: 0.09
+  response: 612F1046256AF2D
+- expected_values:
+    X3_LITHIUM_ION_STARTER_BAT_INTERNAL: 0.108
+  response: 612F1046256AF36
+- expected_values:
+    X3_LITHIUM_ION_STARTER_BAT_INTERNAL: 0.11
+  response: 612F1046256AF37
+- expected_values:
+    X3_LITHIUM_ION_STARTER_BAT_INTERNAL: 0.114
+  response: 612F1046256AF39

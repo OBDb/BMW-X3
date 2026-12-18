@@ -1,0 +1,8 @@
+command_id: 6F1.612.225823|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_SHUTDOWN_TIME: 0
+  response: 612F1056258230000
+- expected_values:
+    X3_SHUTDOWN_TIME: 58632
+  response: 612F105625823E508

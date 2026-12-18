@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259A8|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_CURRENT_T_ENERGY: 11
+  response: 612F1046259A889
+- expected_values:
+    X3_CURRENT_T_ENERGY: 12
+  response: 612F1046259A88A

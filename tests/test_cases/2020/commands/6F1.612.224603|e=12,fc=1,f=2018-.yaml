@@ -1,0 +1,11 @@
+command_id: 6F1.612.224603|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_INT_VLV_LIFT_TGT: 0.569
+  response: 612F1056246030239
+- expected_values:
+    X3_INT_VLV_LIFT_TGT: 2.022
+  response: 612F10562460307E6
+- expected_values:
+    X3_INT_VLV_LIFT_TGT: 9.733
+  response: 612F1056246032605

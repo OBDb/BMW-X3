@@ -1,0 +1,8 @@
+command_id: 6F1.612.225531|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_COORDINATED_TGT_TQ: 11
+  response: 612F105625531000B
+- expected_values:
+    X3_COORDINATED_TGT_TQ: -50
+  response: 612F105625531FFCE

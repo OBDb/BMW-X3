@@ -1,0 +1,20 @@
+command_id: 6F1.612.225514|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_AAT_PHYSICAL_RAW: 9.96
+  response: 612F1056255140B0F
+- expected_values:
+    X3_AAT_PHYSICAL_RAW: 10.46
+  response: 612F1056255140B14
+- expected_values:
+    X3_AAT_PHYSICAL_RAW: 10.96
+  response: 612F1056255140B19
+- expected_values:
+    X3_AAT_PHYSICAL_RAW: 11.46
+  response: 612F1056255140B1E
+- expected_values:
+    X3_AAT_PHYSICAL_RAW: 15.46
+  response: 612F1056255140B46
+- expected_values:
+    X3_AAT_PHYSICAL_RAW: 15.96
+  response: 612F1056255140B4B

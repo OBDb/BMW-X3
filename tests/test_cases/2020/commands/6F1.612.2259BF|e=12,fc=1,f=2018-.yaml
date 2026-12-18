@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259BF|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_INT_CAM_ANGULAR: 0.10986
+  response: 612F1056259BF0005

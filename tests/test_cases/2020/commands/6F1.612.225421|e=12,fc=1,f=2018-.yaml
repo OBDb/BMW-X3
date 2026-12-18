@@ -1,0 +1,8 @@
+command_id: 6F1.612.225421|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_V_REQUIREMENT_12V: 14.787
+  response: 612F10562542139C3
+- expected_values:
+    X3_V_REQUIREMENT_12V: 14.8
+  response: 612F10562542139D0

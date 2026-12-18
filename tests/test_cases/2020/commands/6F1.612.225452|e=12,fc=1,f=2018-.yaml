@@ -1,0 +1,8 @@
+command_id: 6F1.612.225452|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_OIL_LEVEL_MIN: 78.22266
+  response: 612F105625452010B
+- expected_values:
+    X3_OIL_LEVEL_MIN: 78.51562
+  response: 612F105625452010C

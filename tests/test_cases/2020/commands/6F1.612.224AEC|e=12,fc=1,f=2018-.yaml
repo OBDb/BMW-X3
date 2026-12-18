@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AEC|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ENG_T_98_112_DEGREES: 82.65991
+  response: 612F105624AECD39C
+- expected_values:
+    X3_ENG_T_98_112_DEGREES: 82.66144
+  response: 612F105624AECD39D
+- expected_values:
+    X3_ENG_T_98_112_DEGREES: 82.66296
+  response: 612F105624AECD39E
+- expected_values:
+    X3_ENG_T_98_112_DEGREES: 82.66449
+  response: 612F105624AECD39F

@@ -1,0 +1,23 @@
+command_id: 6F1.612.2259AE|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 2.764
+  response: 612F1056259AE0566
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 2.774
+  response: 612F1056259AE056B
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 2.784
+  response: 612F1056259AE0570
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 2.792
+  response: 612F1056259AE0574
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 2.802
+  response: 612F1056259AE0579
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 2.842
+  response: 612F1056259AE058D
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 2.88
+  response: 612F1056259AE05A0

@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258DD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_BOOST_P_RAW: 99.38281
+  response: 612F1056258DD31B1
+- expected_values:
+    X3_BOOST_P_RAW: 104.0625
+  response: 612F1056258DD3408
+- expected_values:
+    X3_BOOST_P_RAW: 107.82031
+  response: 612F1056258DD35E9
+- expected_values:
+    X3_BOOST_P_RAW: 150.30469
+  response: 612F1056258DD4B27

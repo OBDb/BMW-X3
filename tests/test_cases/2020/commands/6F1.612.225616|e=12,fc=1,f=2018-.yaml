@@ -1,0 +1,14 @@
+command_id: 6F1.612.225616|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_T_DIFF_RESPECTIVE: -44.59
+  response: 612F105625616EE95
+- expected_values:
+    X3_T_DIFF_RESPECTIVE: -18.07
+  response: 612F105625616F8F1
+- expected_values:
+    X3_T_DIFF_RESPECTIVE: -10.23
+  response: 612F105625616FC01
+- expected_values:
+    X3_T_DIFF_RESPECTIVE: -4.85
+  response: 612F105625616FE1B

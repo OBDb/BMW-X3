@@ -10,8 +10,8 @@ test_cases:
     X3_ET: 12.35
   response: 612F1056243000B27
 - expected_values:
-    X3_ET: 58.85
-  response: 612F1056243000CF8
+    X3_ET: 59.25
+  response: 612F1056243000CFC
 - expected_values:
     X3_ET: 59.75
   response: 612F1056243000D01

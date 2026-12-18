@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259A7|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_TERMINAL_V: 14.773
+  response: 612F1056259A739B5
+- expected_values:
+    X3_TERMINAL_V: 14.82
+  response: 612F1056259A739E4
+- expected_values:
+    X3_TERMINAL_V: 14.85
+  response: 612F1056259A73A02

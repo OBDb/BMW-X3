@@ -1,0 +1,20 @@
+command_id: 6F1.612.225513|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_AAT_UNFILTERED: 10
+  response: 612F10462551364
+- expected_values:
+    X3_AAT_UNFILTERED: 10.5
+  response: 612F10462551365
+- expected_values:
+    X3_AAT_UNFILTERED: 11
+  response: 612F10462551366
+- expected_values:
+    X3_AAT_UNFILTERED: 11.5
+  response: 612F10462551367
+- expected_values:
+    X3_AAT_UNFILTERED: 15.5
+  response: 612F1046255136F
+- expected_values:
+    X3_AAT_UNFILTERED: 16
+  response: 612F10462551370

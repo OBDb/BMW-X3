@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_BOOST_P_SENS_AVG: 159.875
+  response: 612F1056257C131F6
+- expected_values:
+    X3_BOOST_P_SENS_AVG: 163.375
+  response: 612F1056257C1330E
+- expected_values:
+    X3_BOOST_P_SENS_AVG: 175.975
+  response: 612F1056257C136FE
+- expected_values:
+    X3_BOOST_P_SENS_AVG: 219.9
+  response: 612F1056257C144B8

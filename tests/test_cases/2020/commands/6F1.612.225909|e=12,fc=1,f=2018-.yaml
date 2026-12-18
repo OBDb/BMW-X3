@@ -1,0 +1,23 @@
+command_id: 6F1.612.225909|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MIN_FROZEN_SUP_V: 12.9
+  response: 612F10462590981
+- expected_values:
+    X3_MIN_FROZEN_SUP_V: 13.8
+  response: 612F1046259098A
+- expected_values:
+    X3_MIN_FROZEN_SUP_V: 13.9
+  response: 612F1046259098B
+- expected_values:
+    X3_MIN_FROZEN_SUP_V: 14.1
+  response: 612F1046259098D
+- expected_values:
+    X3_MIN_FROZEN_SUP_V: 14.2
+  response: 612F1046259098E
+- expected_values:
+    X3_MIN_FROZEN_SUP_V: 14.5
+  response: 612F10462590991
+- expected_values:
+    X3_MIN_FROZEN_SUP_V: 14.6
+  response: 612F10462590992

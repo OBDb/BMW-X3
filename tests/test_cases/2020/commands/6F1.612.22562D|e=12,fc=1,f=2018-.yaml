@@ -1,0 +1,29 @@
+command_id: 6F1.612.22562D|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_BASIC_ELECTRICAL: 0
+  response: 612F10562562D0000
+- expected_values:
+    X3_BASIC_ELECTRICAL: 33
+  response: 612F10562562D0021
+- expected_values:
+    X3_BASIC_ELECTRICAL: 39
+  response: 612F10562562D0027
+- expected_values:
+    X3_BASIC_ELECTRICAL: 40
+  response: 612F10562562D0028
+- expected_values:
+    X3_BASIC_ELECTRICAL: 41
+  response: 612F10562562D0029
+- expected_values:
+    X3_BASIC_ELECTRICAL: 42
+  response: 612F10562562D002A
+- expected_values:
+    X3_BASIC_ELECTRICAL: 43
+  response: 612F10562562D002B
+- expected_values:
+    X3_BASIC_ELECTRICAL: 45
+  response: 612F10562562D002D
+- expected_values:
+    X3_BASIC_ELECTRICAL: 48
+  response: 612F10562562D0030

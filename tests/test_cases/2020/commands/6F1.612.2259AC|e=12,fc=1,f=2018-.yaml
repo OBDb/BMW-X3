@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259AC|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_BASIC_ELECTRICAL_SYSTEM_ENERGY: 72
+  response: 612F1046259ACC6
+- expected_values:
+    X3_BASIC_ELECTRICAL_SYSTEM_ENERGY: 73
+  response: 612F1046259ACC7
+- expected_values:
+    X3_BASIC_ELECTRICAL_SYSTEM_ENERGY: 74
+  response: 612F1046259ACC8

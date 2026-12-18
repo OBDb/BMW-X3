@@ -1,0 +1,20 @@
+command_id: 6F1.612.225634|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ENG_COMPUTER_SUP_V: 14940
+  response: 612F10562563402EB
+- expected_values:
+    X3_ENG_COMPUTER_SUP_V: 14960
+  response: 612F10562563402EC
+- expected_values:
+    X3_ENG_COMPUTER_SUP_V: 14980
+  response: 612F10562563402ED
+- expected_values:
+    X3_ENG_COMPUTER_SUP_V: 15020
+  response: 612F10562563402EF
+- expected_values:
+    X3_ENG_COMPUTER_SUP_V: 15040
+  response: 612F10562563402F0
+- expected_values:
+    X3_ENG_COMPUTER_SUP_V: 15060
+  response: 612F10562563402F1

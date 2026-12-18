@@ -1,0 +1,5 @@
+command_id: 6F1.612.2256EF|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ENERGY_STORAGE_T: -127
+  response: 612F1046256EF81

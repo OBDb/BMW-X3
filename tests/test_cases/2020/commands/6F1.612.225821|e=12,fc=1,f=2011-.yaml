@@ -1,0 +1,8 @@
+command_id: 6F1.612.225821|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_CTRL_UNIT_T: 18.75
+  response: 612F10462582159
+- expected_values:
+    X3_CTRL_UNIT_T: 30
+  response: 612F10462582168
