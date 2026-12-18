@@ -30,3 +30,9 @@ test_cases:
   response: |-
     660F1100B62D10D0000
     660F121702D0000702D
+- expected_values:
+    X3_ODO: 29950
+    X3_ODO_ALT: 29950
+  response: |-
+    660F1100B62D10D0000
+    660F12174FE000074FE
