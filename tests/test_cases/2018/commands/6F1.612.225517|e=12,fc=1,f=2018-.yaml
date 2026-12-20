@@ -1,0 +1,8 @@
+command_id: 6F1.612.225517|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MIN_ENG_T_REACHED: 3003
+  response: "2255171\n612 F1 05 62 55 17 7F FF "
+- expected_values:
+    X3_MIN_ENG_T_REACHED: 3003
+  response: 612F1056255177FFF

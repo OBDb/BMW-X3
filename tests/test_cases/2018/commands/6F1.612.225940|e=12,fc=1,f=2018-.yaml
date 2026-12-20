@@ -1,0 +1,8 @@
+command_id: 6F1.612.225940|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_GEAR_GEAR_SENS: 0
+  response: "2259401\n612 F1 04 62 59 40 00 "
+- expected_values:
+    X3_ACT_GEAR_GEAR_SENS: 0
+  response: 612F10462594000

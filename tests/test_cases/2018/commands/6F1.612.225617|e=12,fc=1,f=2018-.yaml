@@ -1,0 +1,8 @@
+command_id: 6F1.612.225617|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_T_DIFF_RESPECTIVE_OFF: 327
+  response: "2256171\n612 F1 05 62 56 17 7F EB "
+- expected_values:
+    X3_T_DIFF_RESPECTIVE_OFF: 327
+  response: 612F1056256177FEB

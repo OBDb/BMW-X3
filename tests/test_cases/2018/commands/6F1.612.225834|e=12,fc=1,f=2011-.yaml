@@ -1,0 +1,30 @@
+command_id: 6F1.612.225834|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_AMBIENT_P_SENS: 0
+  response: "2258342\n612 F1 10 07 62 58 34 00 00 \n612 F1 21 00 00 FF FF FF FF "
+- expected_values:
+    X3_AMBIENT_P_SENS: 0
+  response: |-
+    612F110076258340000
+    612F1210000FFFFFFFF
+- expected_values:
+    X3_AMBIENT_P_SENS: 1.94141
+  response: |-
+    612F1100762583401F1
+    612F1210EFEFFFFFFFF
+- expected_values:
+    X3_AMBIENT_P_SENS: 8.49219
+  response: |-
+    612F11007625834087E
+    612F121EBF5FFFFFFFF
+- expected_values:
+    X3_AMBIENT_P_SENS: 176.25
+  response: |-
+    612F11007625834B040
+    612F121BF4FFFFFFFFF
+- expected_values:
+    X3_AMBIENT_P_SENS: 249.78516
+  response: |-
+    612F11007625834F9C9
+    612F1211A42FFFFFFFF

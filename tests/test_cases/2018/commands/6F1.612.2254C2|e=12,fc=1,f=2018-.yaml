@@ -1,0 +1,5 @@
+command_id: 6F1.612.2254C2|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ENG_SHUT_OFF_VLV: 0
+  response: 612F1056254C20000

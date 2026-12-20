@@ -1,0 +1,8 @@
+command_id: 6F1.612.22549F|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_WATER_INJ_ENG_SHUT_OFF: 0
+  response: "22549F1\n612 F1 05 62 54 9F 00 00 "
+- expected_values:
+    X3_WATER_INJ_ENG_SHUT_OFF: 0
+  response: 612F10562549F0000

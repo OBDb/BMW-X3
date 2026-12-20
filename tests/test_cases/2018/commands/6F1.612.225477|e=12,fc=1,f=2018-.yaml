@@ -1,0 +1,8 @@
+command_id: 6F1.612.225477|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK_STAT: 39
+  response: "2254771\n612 F1 05 62 54 77 27 0F "
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK_STAT: 39
+  response: 612F105625477270F

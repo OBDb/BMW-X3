@@ -1,0 +1,11 @@
+command_id: 6F1.612.225536|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_STAT_CLU_K0: 129
+  response: "2255361\n612 F1 05 62 55 36 81 67 "
+- expected_values:
+    X3_STAT_CLU_K0: 129
+  response: 612F1056255368167
+- expected_values:
+    X3_STAT_CLU_K0: 129
+  response: 612F1056255368197

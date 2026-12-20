@@ -1,0 +1,8 @@
+command_id: 6F1.612.225626|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_EXH_SPREAD_BANK_2: -3276
+  response: "2256261\n612 F1 05 62 56 26 80 02 "
+- expected_values:
+    X3_ACT_EXH_SPREAD_BANK_2: -3276
+  response: 612F1056256268002

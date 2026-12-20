@@ -1,0 +1,30 @@
+command_id: 6F1.612.225773|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ASH_INFLUENCE: 17.602
+  response: "2257732\n612 F1 10 07 62 57 73 44 C2 \n612 F1 21 62 80 FF FF FF FF "
+- expected_values:
+    X3_ASH_INFLUENCE: 17.494
+  response: |-
+    612F110076257734456
+    612F1214500FFFFFFFF
+- expected_values:
+    X3_ASH_INFLUENCE: 17.53
+  response: |-
+    612F11007625773447A
+    612F121F780FFFFFFFF
+- expected_values:
+    X3_ASH_INFLUENCE: 17.534
+  response: |-
+    612F11007625773447E
+    612F1210500FFFFFFFF
+- expected_values:
+    X3_ASH_INFLUENCE: 17.538
+  response: |-
+    612F110076257734482
+    612F1212200FFFFFFFF
+- expected_values:
+    X3_ASH_INFLUENCE: 17.583
+  response: |-
+    612F1100762577344AF
+    612F1214280FFFFFFFF

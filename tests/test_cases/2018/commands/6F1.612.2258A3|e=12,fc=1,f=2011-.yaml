@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258A3|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_REL_ECCENTRIC_ANG_HI: 800
+  response: "2258A31\n612 F1 05 62 58 A3 1F 40 "
+- expected_values:
+    X3_REL_ECCENTRIC_ANG_HI: 0
+  response: 612F1056258A30000
+- expected_values:
+    X3_REL_ECCENTRIC_ANG_HI: 800
+  response: 612F1056258A31F40

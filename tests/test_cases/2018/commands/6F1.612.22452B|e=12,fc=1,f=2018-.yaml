@@ -1,0 +1,14 @@
+command_id: 6F1.612.22452B|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_TGT_INT_SPREAD: 25.8
+  response: "22452B1\n612 F1 05 62 45 2B 01 02 "
+- expected_values:
+    X3_TGT_INT_SPREAD: 0
+  response: 612F10562452B0000
+- expected_values:
+    X3_TGT_INT_SPREAD: 25.5
+  response: 612F10562452B00FF
+- expected_values:
+    X3_TGT_INT_SPREAD: 25.8
+  response: 612F10562452B0102

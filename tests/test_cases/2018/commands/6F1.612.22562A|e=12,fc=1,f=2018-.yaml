@@ -1,0 +1,8 @@
+command_id: 6F1.612.22562A|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_IAT_LINEAR_CONVERTED_2: 48
+  response: "22562A1\n612 F1 05 62 56 2A 80 02 "
+- expected_values:
+    X3_IAT_LINEAR_CONVERTED_2: 48
+  response: 612F10562562A8002

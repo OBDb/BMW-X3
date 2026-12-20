@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258B7|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_CURRENT_BRAKE_P: 0.1
+  response: "2258B71\n612 F1 05 62 58 B7 01 80 "
+- expected_values:
+    X3_CURRENT_BRAKE_P: 0
+  response: 612F1056258B70088
+- expected_values:
+    X3_CURRENT_BRAKE_P: 0.1
+  response: 612F1056258B70180

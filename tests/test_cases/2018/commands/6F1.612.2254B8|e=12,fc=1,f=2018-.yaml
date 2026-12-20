@@ -1,0 +1,8 @@
+command_id: 6F1.612.2254B8|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MEAS_T_AFTER_GPF: -273.14
+  response: "2254B81\n612 F1 05 62 54 B8 00 00 "
+- expected_values:
+    X3_MEAS_T_AFTER_GPF: -273.14
+  response: 612F1056254B80000

@@ -1,0 +1,17 @@
+command_id: 6F1.612.225774|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_SOOT_MASS_PARTICLE: 13.404
+  response: "2257741\n612 F1 05 62 57 74 34 5C "
+- expected_values:
+    X3_SOOT_MASS_PARTICLE: 10.089
+  response: 612F1056257742769
+- expected_values:
+    X3_SOOT_MASS_PARTICLE: 13.055
+  response: 612F10562577432FF
+- expected_values:
+    X3_SOOT_MASS_PARTICLE: 13.327
+  response: 612F105625774340F
+- expected_values:
+    X3_SOOT_MASS_PARTICLE: 20.731
+  response: 612F10562577450FB

@@ -1,0 +1,8 @@
+command_id: 6F1.612.225629|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_AIR_MASS_FLOW_AIR_16_2: 3282.2
+  response: "2256291\n612 F1 05 62 56 29 80 36 "
+- expected_values:
+    X3_AIR_MASS_FLOW_AIR_16_2: 3282.2
+  response: 612F1056256298036

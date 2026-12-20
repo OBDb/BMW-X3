@@ -1,0 +1,14 @@
+command_id: 6F1.612.225598|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ADAPTED_ASH_MASS_PF_2: 32.723
+  response: 612F1056255987FD3
+- expected_values:
+    X3_ADAPTED_ASH_MASS_PF_2: 32.742
+  response: 612F1056255987FE6
+- expected_values:
+    X3_ADAPTED_ASH_MASS_PF_2: 32.76
+  response: 612F1056255987FFF
+- expected_values:
+    X3_ADAPTED_ASH_MASS_PF_2: -32.76
+  response: 612F1056255988000

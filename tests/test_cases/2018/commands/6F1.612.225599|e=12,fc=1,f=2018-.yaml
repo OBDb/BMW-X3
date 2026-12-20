@@ -1,0 +1,14 @@
+command_id: 6F1.612.225599|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ADAPTED_TOT_LOADING_PF_2: 32.76
+  response: 612F1056255997FF9
+- expected_values:
+    X3_ADAPTED_TOT_LOADING_PF_2: 32.76
+  response: 612F1056255997FFF
+- expected_values:
+    X3_ADAPTED_TOT_LOADING_PF_2: -32.76
+  response: 612F1056255998005
+- expected_values:
+    X3_ADAPTED_TOT_LOADING_PF_2: -32.655
+  response: 612F1056255998071

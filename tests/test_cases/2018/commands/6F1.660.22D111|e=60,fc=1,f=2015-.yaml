@@ -2,24 +2,22 @@ command_id: 6F1.660.22D111|e=60,fc=1,f=2015-
 test_cases:
 - expected_values:
     X3_AUX_PWR: 0
-    X3_RANGE_F_CUR: 229
+    X3_RANGE_F_CUR: 238
+  response: "22D1113\n660 F1 10 0F 62 D1 11 00 00 \n660 F1 21 00 00 09 4C FF FF \n660
+    F1 22 30 D4 00 00 FF FF "
+- expected_values:
+    X3_AUX_PWR: 0
+    X3_RANGE_F_CUR: 219
   response: |-
     660F1100F62D1110000
-    660F121000008F2FFFF
+    660F1210000088EFFFF
     660F12230D40000FFFF
 - expected_values:
     X3_AUX_PWR: 0
-    X3_RANGE_F_CUR: 232
+    X3_RANGE_F_CUR: 224
   response: |-
     660F1100F62D1110000
-    660F12100000910FFFF
-    660F12230D40000FFFF
-- expected_values:
-    X3_AUX_PWR: 0
-    X3_RANGE_F_CUR: 259
-  response: |-
-    660F1100F62D1110000
-    660F12100000A1EFFFF
+    660F121000008C0FFFF
     660F12230D40000FFFF
 - expected_values:
     X3_AUX_PWR: 0

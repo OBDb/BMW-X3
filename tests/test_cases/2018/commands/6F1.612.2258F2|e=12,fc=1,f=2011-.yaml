@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258F2|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_DUTY_QTY_CTRL_VLV: 0
+  response: "2258F21\n612 F1 05 62 58 F2 00 00 "
+- expected_values:
+    X3_DUTY_QTY_CTRL_VLV: 0
+  response: 612F1056258F20000

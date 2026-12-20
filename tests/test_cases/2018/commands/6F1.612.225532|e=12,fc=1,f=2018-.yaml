@@ -1,0 +1,11 @@
+command_id: 6F1.612.225532|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_LINEAR_ACCEL: 0.577
+  response: "2255321\n612 F1 05 62 55 32 02 41 "
+- expected_values:
+    X3_LINEAR_ACCEL: 0.577
+  response: 612F1056255320241
+- expected_values:
+    X3_LINEAR_ACCEL: 0.578
+  response: 612F1056255320242

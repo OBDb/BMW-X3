@@ -1,0 +1,11 @@
+command_id: 6F1.612.22575F|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_REL_ST_CHG: -2.2769
+  response: "22575F1\n612 F1 05 62 57 5F A7 0F "
+- expected_values:
+    X3_REL_ST_CHG: -2.5269
+  response: 612F10562575F9D4B
+- expected_values:
+    X3_REL_ST_CHG: -2.2769
+  response: 612F10562575FA70F

@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AF9|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_TRANS_OIL_T_GREATER_129: 0.37689
+  response: "224AF91\n612 F1 05 62 4A F9 00 F7 "
+- expected_values:
+    X3_TRANS_OIL_T_GREATER_129: 0
+  response: 612F105624AF90000
+- expected_values:
+    X3_TRANS_OIL_T_GREATER_129: 0.32196
+  response: 612F105624AF900D3
+- expected_values:
+    X3_TRANS_OIL_T_GREATER_129: 0.8194
+  response: 612F105624AF90219

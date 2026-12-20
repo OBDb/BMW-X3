@@ -1,0 +1,14 @@
+command_id: 6F1.612.225866|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_REL_LEVEL_ENG_OIL: 52
+  response: "2258661\n612 F1 05 62 58 66 34 B9 "
+- expected_values:
+    X3_REL_LEVEL_ENG_OIL: 48
+  response: 612F1056258663071
+- expected_values:
+    X3_REL_LEVEL_ENG_OIL: 55
+  response: 612F10562586637FC
+- expected_values:
+    X3_REL_LEVEL_ENG_OIL: 58
+  response: 612F1056258663A03

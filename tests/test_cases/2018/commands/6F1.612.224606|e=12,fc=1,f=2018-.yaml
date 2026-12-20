@@ -1,0 +1,14 @@
+command_id: 6F1.612.224606|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_BAT_CURRENT: 809.6
+  response: "2246061\n612 F1 05 62 46 06 31 4C "
+- expected_values:
+    X3_BAT_CURRENT: 809.28
+  response: 612F1056246063148
+- expected_values:
+    X3_BAT_CURRENT: 809.6
+  response: 612F105624606314C
+- expected_values:
+    X3_BAT_CURRENT: 809.92
+  response: 612F1056246063150

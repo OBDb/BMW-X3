@@ -1,0 +1,8 @@
+command_id: 6F1.612.2254B6|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_SIMULATED_MEAN_T_GPF_1: -273.14
+  response: "2254B61\n612 F1 05 62 54 B6 00 00 "
+- expected_values:
+    X3_SIMULATED_MEAN_T_GPF_1: -273.14
+  response: 612F1056254B60000

@@ -1,0 +1,45 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_GEN_SPD: 16896
+  response: "2257B52\n612 F1 10 07 62 57 B5 42 00 \n612 F1 21 E0 BC FF FF FF FF "
+- expected_values:
+    X3_GEN_SPD: 16746
+  response: |-
+    612F110076257B5416A
+    612F1210648FFFFFFFF
+- expected_values:
+    X3_GEN_SPD: 16775
+  response: |-
+    612F110076257B54187
+    612F121708CFFFFFFFF
+- expected_values:
+    X3_GEN_SPD: 16781
+  response: |-
+    612F110076257B5418D
+    612F121DDF0FFFFFFFF
+- expected_values:
+    X3_GEN_SPD: 16810
+  response: |-
+    612F110076257B541AA
+    612F121EE50FFFFFFFF
+- expected_values:
+    X3_GEN_SPD: 16827
+  response: |-
+    612F110076257B541BB
+    612F121FA08FFFFFFFF
+- expected_values:
+    X3_GEN_SPD: 16887
+  response: |-
+    612F110076257B541F7
+    612F1210900FFFFFFFF
+- expected_values:
+    X3_GEN_SPD: 16917
+  response: |-
+    612F110076257B54215
+    612F12144B4FFFFFFFF
+- expected_values:
+    X3_GEN_SPD: 48969
+  response: |-
+    612F110076257B5BF49
+    612F121F4FEFFFFFFFF

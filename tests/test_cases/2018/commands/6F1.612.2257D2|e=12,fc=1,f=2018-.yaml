@@ -1,0 +1,45 @@
+command_id: 6F1.612.2257D2|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 64.07031
+  response: "2257D22\n612 F1 10 07 62 57 D2 40 12 \n612 F1 21 07 68 FF FF FF FF "
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 62.02734
+  response: |-
+    612F110076257D23E07
+    612F121A7DFFFFFFFFF
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 64.97266
+  response: |-
+    612F110076257D240F9
+    612F121BA48FFFFFFFF
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 65
+  response: |-
+    612F110076257D24100
+    612F12125D3FFFFFFFF
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 65.06641
+  response: |-
+    612F110076257D24111
+    612F121FEAEFFFFFFFF
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 65.09766
+  response: |-
+    612F110076257D24119
+    612F1210661FFFFFFFF
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 65.24219
+  response: |-
+    612F110076257D2413E
+    612F121DBC0FFFFFFFF
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 65.38281
+  response: |-
+    612F110076257D24162
+    612F1213381FFFFFFFF
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 188.17578
+  response: |-
+    612F110076257D2BC2D
+    612F121FAB6FFFFFFFF

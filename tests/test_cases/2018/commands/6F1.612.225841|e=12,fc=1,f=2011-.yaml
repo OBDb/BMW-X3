@@ -1,0 +1,8 @@
+command_id: 6F1.612.225841|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_T_CTRL_UNIT_V: 0
+  response: "2258411\n612 F1 04 62 58 41 00 "
+- expected_values:
+    X3_T_CTRL_UNIT_V: 0
+  response: 612F10462584100

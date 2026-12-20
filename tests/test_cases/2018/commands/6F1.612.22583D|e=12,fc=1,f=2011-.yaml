@@ -1,0 +1,8 @@
+command_id: 6F1.612.22583D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_OP_HOURS_CNT_12: 0
+  response: 612F10562583D0000
+- expected_values:
+    X3_OP_HOURS_CNT_12: 24576
+  response: 612F10562583D1000
