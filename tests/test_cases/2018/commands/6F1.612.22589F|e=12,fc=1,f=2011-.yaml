@@ -1,0 +1,8 @@
+command_id: 6F1.612.22589F|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_BAT_T: -48
+  response: "22589F1\n612 F1 04 62 58 9F 00 "
+- expected_values:
+    X3_BAT_T: -48
+  response: 612F10462589F00

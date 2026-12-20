@@ -1,0 +1,11 @@
+command_id: 6F1.612.22562E|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_BASIC_ELECTRICAL_SYSTEM: 128
+  response: "22562E1\n612 F1 05 62 56 2E 80 5E "
+- expected_values:
+    X3_BASIC_ELECTRICAL_SYSTEM: 128
+  response: 612F10562562E805E
+- expected_values:
+    X3_BASIC_ELECTRICAL_SYSTEM: 128
+  response: 612F10562562E805F

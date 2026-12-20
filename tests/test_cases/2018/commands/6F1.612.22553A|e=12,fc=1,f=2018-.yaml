@@ -1,0 +1,11 @@
+command_id: 6F1.612.22553A|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACCEL_PRIMARY_AXIS: -32.329
+  response: "22553A1\n612 F1 05 62 55 3A 81 B7 "
+- expected_values:
+    X3_ACCEL_PRIMARY_AXIS: -32.329
+  response: 612F10562553A81B7
+- expected_values:
+    X3_ACCEL_PRIMARY_AXIS: -32.313
+  response: 612F10562553A81C7

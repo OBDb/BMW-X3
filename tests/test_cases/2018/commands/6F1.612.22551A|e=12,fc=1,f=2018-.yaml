@@ -1,0 +1,14 @@
+command_id: 6F1.612.22551A|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MODEL_CALC_MAX_IAT: -3547.44
+  response: "22551A1\n612 F1 05 62 55 1A 80 19 "
+- expected_values:
+    X3_MODEL_CALC_MAX_IAT: 3003
+  response: 612F10562551A7FFF
+- expected_values:
+    X3_MODEL_CALC_MAX_IAT: -3547.44
+  response: 612F10562551A8019
+- expected_values:
+    X3_MODEL_CALC_MAX_IAT: -3547.14
+  response: 612F10562551A801C

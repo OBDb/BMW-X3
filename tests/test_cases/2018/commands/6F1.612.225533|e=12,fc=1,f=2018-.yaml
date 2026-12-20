@@ -1,0 +1,11 @@
+command_id: 6F1.612.225533|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACCEL_SECONDARY_AXIS: 0.578
+  response: "2255331\n612 F1 05 62 55 33 02 42 "
+- expected_values:
+    X3_ACCEL_SECONDARY_AXIS: 0.577
+  response: 612F1056255330241
+- expected_values:
+    X3_ACCEL_SECONDARY_AXIS: 0.578
+  response: 612F1056255330242

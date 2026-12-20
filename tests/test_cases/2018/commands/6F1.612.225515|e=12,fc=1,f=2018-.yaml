@@ -1,0 +1,14 @@
+command_id: 6F1.612.225515|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ENG_T_FIRST_START: -3545.04
+  response: "2255151\n612 F1 05 62 55 15 80 31 "
+- expected_values:
+    X3_ENG_T_FIRST_START: 3003
+  response: 612F1056255157FFF
+- expected_values:
+    X3_ENG_T_FIRST_START: -3547.74
+  response: 612F1056255158016
+- expected_values:
+    X3_ENG_T_FIRST_START: -3545.04
+  response: 612F1056255158031

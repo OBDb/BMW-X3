@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258F6|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_TGT_V_VVT_POS: 0
+  response: "2258F61\n612 F1 05 62 58 F6 00 00 "
+- expected_values:
+    X3_TGT_V_VVT_POS: 0
+  response: 612F1056258F60000

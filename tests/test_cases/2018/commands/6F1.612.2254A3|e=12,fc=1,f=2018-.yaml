@@ -1,0 +1,5 @@
+command_id: 6F1.612.2254A3|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_WATER_INJ_FROST_CNT_P: 0
+  response: 612F1056254A30000

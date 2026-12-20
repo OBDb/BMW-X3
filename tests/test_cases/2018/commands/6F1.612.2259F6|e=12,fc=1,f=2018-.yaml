@@ -1,0 +1,14 @@
+command_id: 6F1.612.2259F6|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MIN_PERMITTED_ABS_ST: 48
+  response: "2259F61\n612 F1 05 62 59 F6 60 DB "
+- expected_values:
+    X3_MIN_PERMITTED_ABS_ST: 47.5
+  response: 612F1056259F65F0E
+- expected_values:
+    X3_MIN_PERMITTED_ABS_ST: 47.5
+  response: 612F1056259F65FCF
+- expected_values:
+    X3_MIN_PERMITTED_ABS_ST: 50
+  response: 612F1056259F66409

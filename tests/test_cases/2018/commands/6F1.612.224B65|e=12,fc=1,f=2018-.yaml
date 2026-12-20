@@ -1,0 +1,14 @@
+command_id: 6F1.612.224B65|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_10: 2047
+  response: "224B651\n612 F1 05 62 4B 65 7F FD "
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_10: 121.4375
+  response: 612F105624B650797
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_10: 449.875
+  response: 612F105624B651C1E
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_10: 2047
+  response: 612F105624B657FFD

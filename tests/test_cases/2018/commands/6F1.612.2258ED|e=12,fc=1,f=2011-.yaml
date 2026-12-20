@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258ED|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_CURRENT_CONS_ELEC: 0
+  response: "2258ED1\n612 F1 05 62 58 ED 00 00 "
+- expected_values:
+    X3_CURRENT_CONS_ELEC: 0
+  response: 612F1056258ED0000

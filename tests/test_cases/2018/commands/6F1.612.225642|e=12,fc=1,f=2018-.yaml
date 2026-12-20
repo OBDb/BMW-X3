@@ -1,0 +1,20 @@
+command_id: 6F1.612.225642|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_TQ_RESERVE: 15356
+  response: "2256421\n612 F1 05 62 56 42 7F F6 "
+- expected_values:
+    X3_TQ_RESERVE: 15348
+  response: 612F1056256427FE6
+- expected_values:
+    X3_TQ_RESERVE: 15348.5
+  response: 612F1056256427FE7
+- expected_values:
+    X3_TQ_RESERVE: 15351
+  response: 612F1056256427FEC
+- expected_values:
+    X3_TQ_RESERVE: 15356
+  response: 612F1056256427FF6
+- expected_values:
+    X3_TQ_RESERVE: 15361
+  response: 612F1056256428000

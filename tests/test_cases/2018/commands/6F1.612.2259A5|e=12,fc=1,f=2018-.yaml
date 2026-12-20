@@ -1,0 +1,10 @@
+command_id: 6F1.612.2259A5|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_QUALITY_ACT_CAP: 0
+  response: "2259A52\n612 F1 10 07 62 59 A5 00 00 \n612 F1 21 00 00 FF FF FF FF "
+- expected_values:
+    X3_QUALITY_ACT_CAP: 0
+  response: |-
+    612F110076259A50000
+    612F1210000FFFFFFFF

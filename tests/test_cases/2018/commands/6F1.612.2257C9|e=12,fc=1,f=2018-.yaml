@@ -1,0 +1,30 @@
+command_id: 6F1.612.2257C9|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_RAW_V_GPF_P_SENS_ADC: 3337.2
+  response: "2257C92\n612 F1 10 07 62 57 C9 41 2E \n612 F1 21 24 51 FF FF FF FF "
+- expected_values:
+    X3_RAW_V_GPF_P_SENS_ADC: 3333.6
+  response: |-
+    612F110076257C9411C
+    612F1216180FFFFFFFF
+- expected_values:
+    X3_RAW_V_GPF_P_SENS_ADC: 3336
+  response: |-
+    612F110076257C94128
+    612F121CE2AFFFFFFFF
+- expected_values:
+    X3_RAW_V_GPF_P_SENS_ADC: 3338.6
+  response: |-
+    612F110076257C94135
+    612F121C9EEFFFFFFFF
+- expected_values:
+    X3_RAW_V_GPF_P_SENS_ADC: 3346.2
+  response: |-
+    612F110076257C9415B
+    612F121007EFFFFFFFF
+- expected_values:
+    X3_RAW_V_GPF_P_SENS_ADC: 3348.2
+  response: |-
+    612F110076257C94165
+    612F121F4F3FFFFFFFF

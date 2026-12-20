@@ -1,0 +1,11 @@
+command_id: 6F1.612.2256B8|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_P_SENS_DIAGNOSIS: 8
+  response: "2256B81\n612 F1 04 62 56 B8 08 "
+- expected_values:
+    X3_P_SENS_DIAGNOSIS: 1
+  response: 612F1046256B801
+- expected_values:
+    X3_P_SENS_DIAGNOSIS: 8
+  response: 612F1046256B808

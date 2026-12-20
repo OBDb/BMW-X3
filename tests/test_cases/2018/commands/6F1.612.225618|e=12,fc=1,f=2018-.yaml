@@ -1,0 +1,17 @@
+command_id: 6F1.612.225618|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_FILTERED_FUEL_FLOW: -327
+  response: "2256181\n612 F1 05 62 56 18 80 0F "
+- expected_values:
+    X3_FILTERED_FUEL_FLOW: -327
+  response: 612F1056256188008
+- expected_values:
+    X3_FILTERED_FUEL_FLOW: -327
+  response: 612F105625618800A
+- expected_values:
+    X3_FILTERED_FUEL_FLOW: -327
+  response: 612F105625618800E
+- expected_values:
+    X3_FILTERED_FUEL_FLOW: -327
+  response: 612F105625618800F

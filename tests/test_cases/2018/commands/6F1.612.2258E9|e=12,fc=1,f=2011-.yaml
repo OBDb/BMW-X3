@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258E9|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_SUP_V_ELEC_WATER_PMP: 0
+  response: "2258E91\n612 F1 05 62 58 E9 00 00 "
+- expected_values:
+    X3_SUP_V_ELEC_WATER_PMP: 0
+  response: 612F1056258E90000

@@ -1,0 +1,45 @@
+command_id: 6F1.612.2257D1|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 64.74609
+  response: "2257D12\n612 F1 10 07 62 57 D1 40 BF \n612 F1 21 A4 F6 FF FF FF FF "
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 61.81641
+  response: |-
+    612F110076257D13DD1
+    612F1211EB6FFFFFFFF
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 64.10156
+  response: |-
+    612F110076257D1401A
+    612F121FB13FFFFFFFF
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 65.02734
+  response: |-
+    612F110076257D14107
+    612F121CBB1FFFFFFFF
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 65.22266
+  response: |-
+    612F110076257D14139
+    612F121A5D0FFFFFFFF
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 65.44922
+  response: |-
+    612F110076257D14173
+    612F121CEAFFFFFFFFF
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 65.51172
+  response: |-
+    612F110076257D14183
+    612F1210161FFFFFFFF
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 65.97266
+  response: |-
+    612F110076257D141F9
+    612F12104AFFFFFFFFF
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 188.41797
+  response: |-
+    612F110076257D1BC6B
+    612F121E329FFFFFFFF

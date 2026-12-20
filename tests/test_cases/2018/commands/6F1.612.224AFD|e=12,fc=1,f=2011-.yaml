@@ -1,0 +1,14 @@
+command_id: 6F1.612.224AFD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_AAT_30_DEGREES_39: 28.32489
+  response: "224AFD1\n612 F1 05 62 4A FD 48 83 "
+- expected_values:
+    X3_AAT_30_DEGREES_39: 0
+  response: 612F105624AFD0000
+- expected_values:
+    X3_AAT_30_DEGREES_39: 28.49731
+  response: 612F105624AFD48F4
+- expected_values:
+    X3_AAT_30_DEGREES_39: 28.77808
+  response: 612F105624AFD49AC

@@ -1,0 +1,17 @@
+command_id: 6F1.612.2255CB|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_T_SENS_BEFORE_GPF_2: -3291.74
+  response: "2255CB1\n612 F1 05 62 55 CB 8A 16 "
+- expected_values:
+    X3_T_SENS_BEFORE_GPF_2: -3301.44
+  response: 612F1056255CB89B5
+- expected_values:
+    X3_T_SENS_BEFORE_GPF_2: -3292.74
+  response: 612F1056255CB8A0C
+- expected_values:
+    X3_T_SENS_BEFORE_GPF_2: -3238.84
+  response: 612F1056255CB8C27
+- expected_values:
+    X3_T_SENS_BEFORE_GPF_2: -3224.44
+  response: 612F1056255CB8CB7

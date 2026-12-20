@@ -1,0 +1,14 @@
+command_id: 6F1.612.225519|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MAX_RAW_IAT: -3547.44
+  response: "2255191\n612 F1 05 62 55 19 80 19 "
+- expected_values:
+    X3_MAX_RAW_IAT: 3003
+  response: 612F1056255197FFF
+- expected_values:
+    X3_MAX_RAW_IAT: -3547.44
+  response: 612F1056255198019
+- expected_values:
+    X3_MAX_RAW_IAT: -3547.14
+  response: 612F105625519801C

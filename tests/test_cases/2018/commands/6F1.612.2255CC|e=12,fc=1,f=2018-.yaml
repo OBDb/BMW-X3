@@ -1,0 +1,29 @@
+command_id: 6F1.612.2255CC|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6411.6
+  response: "2255CC1\n612 F1 05 62 55 CC 7D 3A "
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6401.2
+  response: 612F1056255CC7D06
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6410.4
+  response: 612F1056255CC7D34
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6416
+  response: 612F1056255CC7D50
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6423.8
+  response: 612F1056255CC7D77
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6434.6
+  response: 612F1056255CC7DAD
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6440.8
+  response: 612F1056255CC7DCC
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6451.6
+  response: 612F1056255CC7E02
+- expected_values:
+    X3_RAW_V_T_SENS_BEFORE_2: 6465.2
+  response: 612F1056255CC7E46

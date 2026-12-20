@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258E5|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_FILTERED_SPARK_1: 6.775
+  response: "2258E51\n612 F1 05 62 58 E5 1A 77 "
+- expected_values:
+    X3_FILTERED_SPARK_1: 6.775
+  response: 612F1056258E51A77

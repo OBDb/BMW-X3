@@ -1,0 +1,8 @@
+command_id: 6F1.612.224533|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_INJ_MODE_3: 6
+  response: "2245331\n612 F1 05 62 45 33 06 D0 "
+- expected_values:
+    X3_INJ_MODE_3: 6
+  response: 612F10562453306D0

@@ -1,0 +1,8 @@
+command_id: 6F1.612.22549E|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_WATER_INJ_METERING: 0
+  response: "22549E1\n612 F1 05 62 54 9E 00 00 "
+- expected_values:
+    X3_WATER_INJ_METERING: 0
+  response: 612F10562549E0000

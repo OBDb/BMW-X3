@@ -1,0 +1,8 @@
+command_id: 6F1.612.225928|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ELEC_WASTEGATE_2_POS_0_100: 0
+  response: "2259281\n612 F1 04 62 59 28 00 "
+- expected_values:
+    X3_ELEC_WASTEGATE_2_POS_0_100: 0
+  response: 612F10462592800

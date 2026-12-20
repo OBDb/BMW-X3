@@ -1,0 +1,8 @@
+command_id: 6F1.612.22452E|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_INT_SPREAD: 176.2
+  response: "22452E1\n612 F1 05 62 45 2E 06 E2 "
+- expected_values:
+    X3_ACT_INT_SPREAD: 176.2
+  response: 612F10562452E06E2

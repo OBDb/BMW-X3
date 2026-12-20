@@ -1,0 +1,11 @@
+command_id: 6F1.612.225537|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ELEC_MOTOR_SPD: 11791.5
+  response: "2255371\n612 F1 05 62 55 37 83 2F "
+- expected_values:
+    X3_ELEC_MOTOR_SPD: 11791.5
+  response: 612F105625537832F
+- expected_values:
+    X3_ELEC_MOTOR_SPD: 11799.5
+  response: 612F105625537833F

@@ -1,0 +1,17 @@
+command_id: 6F1.612.224526|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_HOMOGENEOUS_FUEL_TGT_4: 112.14492
+  response: "2245261\n612 F1 05 62 45 26 14 AC "
+- expected_values:
+    X3_HOMOGENEOUS_FUEL_TGT_4: 64.29473
+  response: 612F1056245260BDA
+- expected_values:
+    X3_HOMOGENEOUS_FUEL_TGT_4: 92.26738
+  response: 612F1056245261102
+- expected_values:
+    X3_HOMOGENEOUS_FUEL_TGT_4: 108.37285
+  response: 612F10562452613FA
+- expected_values:
+    X3_HOMOGENEOUS_FUEL_TGT_4: 121.8082
+  response: 612F1056245261674

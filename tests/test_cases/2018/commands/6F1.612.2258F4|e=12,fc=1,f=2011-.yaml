@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258F4|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_V_FUEL_LOW_P_SENS_1: 0
+  response: "2258F41\n612 F1 05 62 58 F4 00 00 "
+- expected_values:
+    X3_V_FUEL_LOW_P_SENS_1: 0
+  response: 612F1056258F40000

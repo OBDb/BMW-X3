@@ -1,0 +1,17 @@
+command_id: 6F1.612.224AF4|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_EOT_GREATER_THAN_150: 3.87878
+  response: "224AF41\n612 F1 05 62 4A F4 09 EE "
+- expected_values:
+    X3_EOT_GREATER_THAN_150: 1.41144
+  response: 612F105624AF4039D
+- expected_values:
+    X3_EOT_GREATER_THAN_150: 2.36511
+  response: 612F105624AF4060E
+- expected_values:
+    X3_EOT_GREATER_THAN_150: 15.62347
+  response: 612F105624AF427FF
+- expected_values:
+    X3_EOT_GREATER_THAN_150: 24.41254
+  response: 612F105624AF43E7F

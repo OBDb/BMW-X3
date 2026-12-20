@@ -1,0 +1,11 @@
+command_id: 6F1.612.225869|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_STAT_STAND_CONSUMER_2: 215
+  response: "2258691\n612 F1 04 62 58 69 D7 "
+- expected_values:
+    X3_STAT_STAND_CONSUMER_2: 214
+  response: 612F104625869D6
+- expected_values:
+    X3_STAT_STAND_CONSUMER_2: 215
+  response: 612F104625869D7

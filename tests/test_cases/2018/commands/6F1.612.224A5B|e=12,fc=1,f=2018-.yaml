@@ -1,0 +1,8 @@
+command_id: 6F1.612.224A5B|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_NORM_HEATER_OUTPUT_2_2: 0
+  response: "224A5B1\n612 F1 05 62 4A 5B 00 00 "
+- expected_values:
+    X3_NORM_HEATER_OUTPUT_2_2: 0
+  response: 612F105624A5B0000

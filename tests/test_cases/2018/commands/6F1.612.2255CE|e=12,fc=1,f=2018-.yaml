@@ -1,0 +1,29 @@
+command_id: 6F1.612.2255CE|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2760.86
+  response: "2255CE1\n612 F1 05 62 55 CE 76 84 "
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2718.06
+  response: 612F1056255CE74D8
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2751.26
+  response: 612F1056255CE7624
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2751.66
+  response: 612F1056255CE7628
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2754.16
+  response: 612F1056255CE7641
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2758.16
+  response: 612F1056255CE7669
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2761.26
+  response: 612F1056255CE7688
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2762.26
+  response: 612F1056255CE7692
+- expected_values:
+    X3_T_SENS_AFTER_GPF_1: 2786.06
+  response: 612F1056255CE7780

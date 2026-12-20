@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257AE|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_TGT_SPD_ELEC_FAN: 52.65961
+  response: "2257AE1\n612 F1 05 62 57 AE 86 CF "
+- expected_values:
+    X3_TGT_SPD_ELEC_FAN: 49.99847
+  response: 612F1056257AE7FFF
+- expected_values:
+    X3_TGT_SPD_ELEC_FAN: 51.61438
+  response: 612F1056257AE8422
+- expected_values:
+    X3_TGT_SPD_ELEC_FAN: 52.71759
+  response: 612F1056257AE86F5

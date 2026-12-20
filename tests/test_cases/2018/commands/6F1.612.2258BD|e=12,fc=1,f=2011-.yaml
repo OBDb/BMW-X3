@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258BD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_STAT_ERROR_OVERLOAD: 95
+  response: "2258BD1\n612 F1 05 62 58 BD 5F 25 "
+- expected_values:
+    X3_STAT_ERROR_OVERLOAD: 95
+  response: 612F1056258BD5F25
+- expected_values:
+    X3_STAT_ERROR_OVERLOAD: 95
+  response: 612F1056258BD5F92
+- expected_values:
+    X3_STAT_ERROR_OVERLOAD: 96
+  response: 612F1056258BD606C
+- expected_values:
+    X3_STAT_ERROR_OVERLOAD: 96
+  response: 612F1056258BD60DA
+- expected_values:
+    X3_STAT_ERROR_OVERLOAD: 97
+  response: 612F1056258BD6147

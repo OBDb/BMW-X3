@@ -1,0 +1,8 @@
+command_id: 6F1.612.2257A9|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_RAW_P_GPF_P_SENS: 3276
+  response: "2257A91\n612 F1 05 62 57 A9 7F FF "
+- expected_values:
+    X3_RAW_P_GPF_P_SENS: 3276
+  response: 612F1056257A97FFF

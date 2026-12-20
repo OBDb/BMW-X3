@@ -1,0 +1,15 @@
+command_id: 6F1.612.225957|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ENG_ROOM_T: -273.14
+  response: "2259572\n612 F1 10 07 62 59 57 00 00 \n612 F1 21 00 00 FF FF FF FF "
+- expected_values:
+    X3_ENG_ROOM_T: -273.14
+  response: |-
+    612F110076259570000
+    612F1210000FFFFFFFF
+- expected_values:
+    X3_ENG_ROOM_T: -273.14
+  response: |-
+    612F110076259570000
+    612F1210001FFFFFFFF

@@ -1,0 +1,8 @@
+command_id: 6F1.612.2254A0|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_WATER_INJ_VENT_VLV: 0
+  response: "2254A01\n612 F1 05 62 54 A0 00 00 "
+- expected_values:
+    X3_WATER_INJ_VENT_VLV: 0
+  response: 612F1056254A00000

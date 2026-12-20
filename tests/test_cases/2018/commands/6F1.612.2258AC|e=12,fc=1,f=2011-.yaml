@@ -1,0 +1,10 @@
+command_id: 6F1.612.2258AC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_TERMINAL_V_ELEC: 0
+  response: "2258AC2\n612 F1 10 07 62 58 AC 00 00 \n612 F1 21 00 00 FF FF FF FF "
+- expected_values:
+    X3_TERMINAL_V_ELEC: 0
+  response: |-
+    612F110076258AC0000
+    612F1210000FFFFFFFF

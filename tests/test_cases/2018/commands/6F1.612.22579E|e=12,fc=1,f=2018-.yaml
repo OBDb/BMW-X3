@@ -1,0 +1,8 @@
+command_id: 6F1.612.22579E|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_T_PF_BANK_2: 3003
+  response: "22579E1\n612 F1 05 62 57 9E 7F FF "
+- expected_values:
+    X3_T_PF_BANK_2: 3003
+  response: 612F10562579E7FFF

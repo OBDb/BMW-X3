@@ -1,0 +1,14 @@
+command_id: 6F1.612.22559D|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_RAW_POS_HI_MECH_STOP_2: -31.97363
+  response: "22559D1\n612 F1 05 62 55 9D 80 1B "
+- expected_values:
+    X3_RAW_POS_HI_MECH_STOP_2: 31.88965
+  response: 612F10562559D7F8F
+- expected_values:
+    X3_RAW_POS_HI_MECH_STOP_2: 31.99
+  response: 612F10562559D7FFF
+- expected_values:
+    X3_RAW_POS_HI_MECH_STOP_2: -31.99512
+  response: 612F10562559D8005

@@ -1,0 +1,30 @@
+command_id: 6F1.612.225433|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 0.1
+  response: "2254332\n612 F1 10 07 62 54 33 00 01 \n612 F1 21 DF 6E FF FF FF FF "
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 0
+  response: |-
+    612F110076254330000
+    612F1210000FFFFFFFF
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 0
+  response: |-
+    612F110076254330000
+    612F12117AFFFFFFFFF
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 0
+  response: |-
+    612F110076254330000
+    612F1214FC8FFFFFFFF
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 0.2
+  response: |-
+    612F110076254330002
+    612F121DE4AFFFFFFFF
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP_1_1: 0.3
+  response: |-
+    612F110076254330003
+    612F121021AFFFFFFFF

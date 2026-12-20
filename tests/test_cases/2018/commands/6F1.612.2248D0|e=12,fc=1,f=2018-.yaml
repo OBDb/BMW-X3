@@ -1,0 +1,14 @@
+command_id: 6F1.612.2248D0|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ESTIMATED_DIST_UNTIL: 390640
+  response: "2248D01\n612 F1 05 62 48 D0 98 98 "
+- expected_values:
+    X3_ESTIMATED_DIST_UNTIL: 389830
+  response: 612F1056248D09847
+- expected_values:
+    X3_ESTIMATED_DIST_UNTIL: 390640
+  response: 612F1056248D09898
+- expected_values:
+    X3_ESTIMATED_DIST_UNTIL: 390960
+  response: 612F1056248D098B8

@@ -1,0 +1,8 @@
+command_id: 6F1.612.22552E|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_STAT_FRICTIONAL: 1
+  response: "22552E1\n612 F1 05 62 55 2E 01 DB "
+- expected_values:
+    X3_STAT_FRICTIONAL: 1
+  response: 612F10562552E01DB

@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259FD|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_TGT_IGN_ANG_TQ: 0
+  response: "2259FD1\n612 F1 04 62 59 FD 00 "
+- expected_values:
+    X3_TGT_IGN_ANG_TQ: 0
+  response: 612F1046259FD00

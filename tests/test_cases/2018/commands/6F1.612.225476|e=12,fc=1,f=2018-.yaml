@@ -1,0 +1,32 @@
+command_id: 6F1.612.225476|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 19
+  response: "2254761\n612 F1 05 62 54 76 13 88 "
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 8
+  response: 612F10562547608C4
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 16
+  response: 612F105625476102E
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 17
+  response: 612F10562547611D5
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 17
+  response: 612F10562547611EA
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 18
+  response: 612F1056254761228
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 18
+  response: 612F1056254761229
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 18
+  response: 612F1056254761235
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 19
+  response: 612F1056254761365
+- expected_values:
+    X3_48V_ON_BOARD_NETWORK: 19
+  response: 612F1056254761388

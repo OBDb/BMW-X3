@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258D4|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_START_COND: 0
+  response: "2258D41\n612 F1 04 62 58 D4 00 "
+- expected_values:
+    X3_START_COND: 0
+  response: 612F1046258D400
