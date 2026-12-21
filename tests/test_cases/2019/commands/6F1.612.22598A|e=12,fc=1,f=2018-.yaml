@@ -1,0 +1,11 @@
+command_id: 6F1.612.22598A|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_OUTPUT_CURRENT_ELEC: 28.625
+  response: 612F10562598A00E5
+- expected_values:
+    X3_OUTPUT_CURRENT_ELEC: 30.375
+  response: 612F10562598A00F3
+- expected_values:
+    X3_OUTPUT_CURRENT_ELEC: 36.625
+  response: 612F10562598A0125

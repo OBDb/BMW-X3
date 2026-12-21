@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AFB|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_AAT_3_DEGREES_19: 8.1543
+  response: 612F105624AFB14E0

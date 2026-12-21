@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DA|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_COORDINATED_TQ: 9.19495
+  response: 612F1056258DA178A
+- expected_values:
+    X3_COORDINATED_TQ: 10.9314
+  response: 612F1056258DA1BFC
+- expected_values:
+    X3_COORDINATED_TQ: 20.57037
+  response: 612F1056258DA34A9

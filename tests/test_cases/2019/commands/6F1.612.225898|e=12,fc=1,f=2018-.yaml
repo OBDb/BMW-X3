@@ -1,0 +1,11 @@
+command_id: 6F1.612.225898|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MACHINE_TGT_V: 14.942
+  response: 612F1056258983A5E
+- expected_values:
+    X3_MACHINE_TGT_V: 14.979
+  response: 612F1056258983A83
+- expected_values:
+    X3_MACHINE_TGT_V: 14.991
+  response: 612F1056258983A8F

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224520|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_EFFECTIVE_ENG_POWER: 0.22888
+  response: 612F105624520000F
+- expected_values:
+    X3_EFFECTIVE_ENG_POWER: 2.31934
+  response: 612F1056245200098
+- expected_values:
+    X3_EFFECTIVE_ENG_POWER: 2.50244
+  response: 612F10562452000A4

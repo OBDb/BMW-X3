@@ -1,0 +1,11 @@
+command_id: 6F1.612.225956|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_P_DIFF_EJECTOR_PMP: 0.02734
+  response: 612F1056259560007
+- expected_values:
+    X3_P_DIFF_EJECTOR_PMP: -0.10938
+  response: 612F105625956FFE4
+- expected_values:
+    X3_P_DIFF_EJECTOR_PMP: -0.07812
+  response: 612F105625956FFEC

@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_RAIL_P_SENS_V_MEAN: 2.14386
+  response: 612F1056259E81B71
+- expected_values:
+    X3_RAIL_P_SENS_V_MEAN: 3.49152
+  response: 612F1056259E82CB1
+- expected_values:
+    X3_RAIL_P_SENS_V_MEAN: 3.78448
+  response: 612F1056259E83071

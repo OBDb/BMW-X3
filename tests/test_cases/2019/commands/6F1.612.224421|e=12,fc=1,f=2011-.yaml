@@ -1,0 +1,11 @@
+command_id: 6F1.612.224421|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_OIL_P_REGULATOR_P: 0.00015
+  response: 612F1056244210005
+- expected_values:
+    X3_OIL_P_REGULATOR_P: 0.00076
+  response: 612F1056244210019
+- expected_values:
+    X3_OIL_P_REGULATOR_P: 0.00079
+  response: 612F105624421001A

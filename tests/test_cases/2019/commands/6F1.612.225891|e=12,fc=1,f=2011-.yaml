@@ -1,0 +1,11 @@
+command_id: 6F1.612.225891|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_CLU_MOTOR_TQ_ACT: 99.5
+  response: 612F10562589100C7
+- expected_values:
+    X3_CLU_MOTOR_TQ_ACT: 164.5
+  response: 612F1056258910149
+- expected_values:
+    X3_CLU_MOTOR_TQ_ACT: -21
+  response: 612F105625891FFD6

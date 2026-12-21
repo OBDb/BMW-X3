@@ -1,0 +1,11 @@
+command_id: 6F1.612.225717|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_TRANS_INPUT_TQ: 3.7
+  response: 612F1056257170025
+- expected_values:
+    X3_ACT_TRANS_INPUT_TQ: 17.7
+  response: 612F10562571700B1
+- expected_values:
+    X3_ACT_TRANS_INPUT_TQ: 140.9
+  response: 612F1056257170581

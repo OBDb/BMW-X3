@@ -1,0 +1,11 @@
+command_id: 6F1.612.225927|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 0
+  response: 612F10462592700
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 7.8125
+  response: 612F10462592714
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 99.6
+  response: 612F104625927FF

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224206|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MASS_FLOW_THROUGH_1: 16.0625
+  response: 612F1056242060202
+- expected_values:
+    X3_MASS_FLOW_THROUGH_1: 71.1875
+  response: 612F10562420608E6
+- expected_values:
+    X3_MASS_FLOW_THROUGH_1: 82.125
+  response: 612F1056242060A44

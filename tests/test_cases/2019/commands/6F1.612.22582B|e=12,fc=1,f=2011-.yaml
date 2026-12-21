@@ -1,0 +1,8 @@
+command_id: 6F1.612.22582B|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_TQ_CONS_CONV_VIA_CAN: 0.32654
+  response: 612F10562582B00D6
+- expected_values:
+    X3_TQ_CONS_CONV_VIA_CAN: 0.8194
+  response: 612F10562582B0219

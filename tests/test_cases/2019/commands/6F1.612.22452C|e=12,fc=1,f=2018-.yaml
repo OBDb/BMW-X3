@@ -1,0 +1,11 @@
+command_id: 6F1.612.22452C|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_EXH_SPREAD: 87.3
+  response: 612F10562452C0369
+- expected_values:
+    X3_ACT_EXH_SPREAD: 100.5
+  response: 612F10562452C03ED
+- expected_values:
+    X3_ACT_EXH_SPREAD: 103.6
+  response: 612F10562452C040C

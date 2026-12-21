@@ -1,0 +1,11 @@
+command_id: 6F1.612.22584E|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_V_THROTTLE_VLV_1: 0.63599
+  response: 612F10562584E0209
+- expected_values:
+    X3_V_THROTTLE_VLV_1: 0.68726
+  response: 612F10562584E0233
+- expected_values:
+    X3_V_THROTTLE_VLV_1: 0.70312
+  response: 612F10562584E0240

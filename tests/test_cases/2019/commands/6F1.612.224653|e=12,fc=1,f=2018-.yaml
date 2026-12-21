@@ -1,0 +1,11 @@
+command_id: 6F1.612.224653|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_SENS_V_ELEC: 3.85742
+  response: 612F1056246530C58
+- expected_values:
+    X3_SENS_V_ELEC: 3.90381
+  response: 612F1056246530C7E
+- expected_values:
+    X3_SENS_V_ELEC: 3.91113
+  response: 612F1056246530C84

@@ -1,0 +1,5 @@
+command_id: 6F1.612.225518|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MIN_RAW_IAT: 13.86
+  response: 612F1056255180B36
