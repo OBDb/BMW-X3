@@ -1,0 +1,11 @@
+command_id: 6F1.612.2256FA|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_MAX_PERMISSIBLE_VEH: 0.648
+  response: 612F1056256FA0288
+- expected_values:
+    X3_MAX_PERMISSIBLE_VEH: 3.874
+  response: 612F1056256FA0F22
+- expected_values:
+    X3_MAX_PERMISSIBLE_VEH: 4.72
+  response: 612F1056256FA1270

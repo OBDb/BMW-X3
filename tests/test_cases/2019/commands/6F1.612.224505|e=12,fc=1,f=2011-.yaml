@@ -1,0 +1,11 @@
+command_id: 6F1.612.224505|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_INT_CAM_TIM_TGT_ANG: -44.90625
+  response: 612F105624505E98C
+- expected_values:
+    X3_INT_CAM_TIM_TGT_ANG: -30.5
+  response: 612F105624505F0C0
+- expected_values:
+    X3_INT_CAM_TIM_TGT_ANG: -2.5
+  response: 612F105624505FEC0

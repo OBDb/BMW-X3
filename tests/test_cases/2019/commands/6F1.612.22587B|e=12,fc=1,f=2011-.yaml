@@ -1,0 +1,11 @@
+command_id: 6F1.612.22587B|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_VARIABLE_VLV_TIM_TGT: 12.21313
+  response: 612F10562587B07D1
+- expected_values:
+    X3_VARIABLE_VLV_TIM_TGT: 45.96558
+  response: 612F10562587B1D6B
+- expected_values:
+    X3_VARIABLE_VLV_TIM_TGT: -7.4707
+  response: 612F10562587BFB38

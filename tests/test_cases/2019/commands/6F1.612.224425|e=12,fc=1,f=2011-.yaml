@@ -1,0 +1,11 @@
+command_id: 6F1.612.224425|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_OIL_SUMP_T: 10
+  response: 612F1056244250064
+- expected_values:
+    X3_OIL_SUMP_T: 11
+  response: 612F105624425006E
+- expected_values:
+    X3_OIL_SUMP_T: 15
+  response: 612F1056244250096

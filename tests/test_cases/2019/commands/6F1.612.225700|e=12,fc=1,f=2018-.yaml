@@ -1,0 +1,11 @@
+command_id: 6F1.612.225700|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_DES_TRANS_INPUT_TQ: 18.7
+  response: 612F10562570000BB
+- expected_values:
+    X3_DES_TRANS_INPUT_TQ: 153.3
+  response: 612F10562570005FD
+- expected_values:
+    X3_DES_TRANS_INPUT_TQ: -5.9
+  response: 612F105625700FFC5

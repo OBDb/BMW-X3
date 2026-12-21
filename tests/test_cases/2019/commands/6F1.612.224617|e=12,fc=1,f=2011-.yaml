@@ -1,0 +1,8 @@
+command_id: 6F1.612.224617|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_ACCEPTED_GEN_TQ: -5.5
+  response: 612F105624617FFC9
+- expected_values:
+    X3_ACCEPTED_GEN_TQ: -4.4
+  response: 612F105624617FFD4

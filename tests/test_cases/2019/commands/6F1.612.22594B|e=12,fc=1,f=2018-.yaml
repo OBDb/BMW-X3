@@ -1,0 +1,11 @@
+command_id: 6F1.612.22594B|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_FUEL_PMP_CTRL_DUTY: 25.9
+  response: 612F10562594B0A1E
+- expected_values:
+    X3_FUEL_PMP_CTRL_DUTY: 27.12
+  response: 612F10562594B0A98
+- expected_values:
+    X3_FUEL_PMP_CTRL_DUTY: 27.53
+  response: 612F10562594B0AC1

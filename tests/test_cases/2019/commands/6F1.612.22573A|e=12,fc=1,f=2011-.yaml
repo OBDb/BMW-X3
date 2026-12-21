@@ -1,0 +1,11 @@
+command_id: 6F1.612.22573A|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_INT_MANIFOLD_TGT_P: 5.44922
+  response: 612F10562573A0573
+- expected_values:
+    X3_INT_MANIFOLD_TGT_P: 5.63672
+  response: 612F10562573A05A3
+- expected_values:
+    X3_INT_MANIFOLD_TGT_P: 6.26172
+  response: 612F10562573A0643

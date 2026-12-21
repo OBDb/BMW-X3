@@ -1,0 +1,8 @@
+command_id: 6F1.612.225950|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_POWER_CONS: 0
+  response: 612F10462595037
+- expected_values:
+    X3_ACT_POWER_CONS: 1
+  response: 612F10462595038

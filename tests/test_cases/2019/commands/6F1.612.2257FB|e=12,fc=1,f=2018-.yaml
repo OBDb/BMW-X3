@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257FB|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_INT_CAM_ADJUSTER_1: 30.34058
+  response: 612F1056257FB26D6
+- expected_values:
+    X3_INT_CAM_ADJUSTER_1: 31.38123
+  response: 612F1056257FB282B
+- expected_values:
+    X3_INT_CAM_ADJUSTER_1: 32.15332
+  response: 612F1056257FB2928

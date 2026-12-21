@@ -1,0 +1,11 @@
+command_id: 6F1.612.224536|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_BOOST_P_CTRL_DIFF_1: 0.0375
+  response: 612F1056245360003
+- expected_values:
+    X3_BOOST_P_CTRL_DIFF_1: -12.825
+  response: 612F105624536FBFE
+- expected_values:
+    X3_BOOST_P_CTRL_DIFF_1: -0.4375
+  response: 612F105624536FFDD

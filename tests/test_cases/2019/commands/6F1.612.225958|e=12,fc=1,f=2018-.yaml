@@ -1,0 +1,11 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_CYL_HEAD_T_RAW: 43.26
+  response: 612F1056259580C5C
+- expected_values:
+    X3_CYL_HEAD_T_RAW: 53.16
+  response: 612F1056259580CBF
+- expected_values:
+    X3_CYL_HEAD_T_RAW: 72.36
+  response: 612F1056259580D7F

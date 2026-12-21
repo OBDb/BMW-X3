@@ -1,0 +1,8 @@
+command_id: 6F1.612.22578C|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_RAW_T_IAT_SENS_3: 9.76
+  response: 612F10562578C0B0D
+- expected_values:
+    X3_RAW_T_IAT_SENS_3: 10.26
+  response: 612F10562578C0B12

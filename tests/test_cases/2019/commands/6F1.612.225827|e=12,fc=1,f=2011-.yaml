@@ -1,0 +1,11 @@
+command_id: 6F1.612.225827|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_DUTY_LAMBDA_PROBE: 24.19128
+  response: 612F1056258271EF7
+- expected_values:
+    X3_DUTY_LAMBDA_PROBE: 25.15869
+  response: 612F1056258272034
+- expected_values:
+    X3_DUTY_LAMBDA_PROBE: 26.63879
+  response: 612F1056258272219

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225877|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR: 30
+  response: 612F105625877001E
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR: 180
+  response: 612F10562587700B4
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR: 240
+  response: 612F10562587700F0
