@@ -1,0 +1,5 @@
+command_id: 6F1.612.2256AA|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_LITHIUM_ION_STARTER_BAT: 0
+  response: 612F1046256AA00

@@ -1,0 +1,5 @@
+command_id: 6F1.612.2256DB|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_CRANKCASE_DIFF_P_V: 0
+  response: 612F1056256DB0000

@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258AC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_TERMINAL_V_ELEC: 13.5
+  response: 612F1056258AC0546
+- expected_values:
+    X3_TERMINAL_V_ELEC: 13.6
+  response: 612F1056258AC0550

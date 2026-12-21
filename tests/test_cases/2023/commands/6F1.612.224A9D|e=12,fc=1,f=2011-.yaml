@@ -1,0 +1,11 @@
+command_id: 6F1.612.224A9D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_MULTIPLICATIVE: 1.00928
+  response: 612F105624A9D812F
+- expected_values:
+    X3_MULTIPLICATIVE: 1.01672
+  response: 612F105624A9D8223
+- expected_values:
+    X3_MULTIPLICATIVE: 1.01819
+  response: 612F105624A9D8253

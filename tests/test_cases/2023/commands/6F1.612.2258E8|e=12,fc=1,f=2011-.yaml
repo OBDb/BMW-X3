@@ -1,0 +1,20 @@
+command_id: 6F1.612.2258E8|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_FILTERED_SPARK_4: 2.59
+  response: 612F1056258E80A1E
+- expected_values:
+    X3_FILTERED_SPARK_4: 2.648
+  response: 612F1056258E80A58
+- expected_values:
+    X3_FILTERED_SPARK_4: 2.871
+  response: 612F1056258E80B37
+- expected_values:
+    X3_FILTERED_SPARK_4: 3.111
+  response: 612F1056258E80C27
+- expected_values:
+    X3_FILTERED_SPARK_4: 3.172
+  response: 612F1056258E80C64
+- expected_values:
+    X3_FILTERED_SPARK_4: 3.403
+  response: 612F1056258E80D4B

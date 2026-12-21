@@ -1,0 +1,20 @@
+command_id: 6F1.612.2257A0|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_REFERENCE_TQ_MIS: 5.32684
+  response: 612F1056257A00DA3
+- expected_values:
+    X3_REFERENCE_TQ_MIS: 5.45807
+  response: 612F1056257A00DF9
+- expected_values:
+    X3_REFERENCE_TQ_MIS: 5.52368
+  response: 612F1056257A00E24
+- expected_values:
+    X3_REFERENCE_TQ_MIS: 5.55725
+  response: 612F1056257A00E3A
+- expected_values:
+    X3_REFERENCE_TQ_MIS: 5.57251
+  response: 612F1056257A00E44
+- expected_values:
+    X3_REFERENCE_TQ_MIS: 5.60608
+  response: 612F1056257A00E5A

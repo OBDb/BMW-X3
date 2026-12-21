@@ -1,0 +1,8 @@
+command_id: 6F1.612.226518|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ELEC_FAN_TGT: 22.65
+  response: 612F10562651808D9
+- expected_values:
+    X3_ELEC_FAN_TGT: 25.39
+  response: 612F10562651809EB

@@ -1,0 +1,5 @@
+command_id: 6F1.612.225951|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_OP_V: 13.5
+  response: 612F10462595136

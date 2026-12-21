@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259AE|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 5.186
+  response: 612F1056259AE0A21
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 5.196
+  response: 612F1056259AE0A26
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 5.206
+  response: 612F1056259AE0A2B

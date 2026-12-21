@@ -1,0 +1,17 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_GEN_SPD: 2092
+  response: 612F1056257B5082C
+- expected_values:
+    X3_GEN_SPD: 2101
+  response: 612F1056257B50835
+- expected_values:
+    X3_GEN_SPD: 2104
+  response: 612F1056257B50838
+- expected_values:
+    X3_GEN_SPD: 2116
+  response: 612F1056257B50844
+- expected_values:
+    X3_GEN_SPD: 2126
+  response: 612F1056257B5084E

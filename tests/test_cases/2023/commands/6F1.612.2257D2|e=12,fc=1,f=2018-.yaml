@@ -1,0 +1,17 @@
+command_id: 6F1.612.2257D2|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 101.73438
+  response: 612F1056257D265BC
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 101.75
+  response: 612F1056257D265C0
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 101.75781
+  response: 612F1056257D265C2
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 101.76562
+  response: 612F1056257D265C4
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 101.77344
+  response: 612F1056257D265C6

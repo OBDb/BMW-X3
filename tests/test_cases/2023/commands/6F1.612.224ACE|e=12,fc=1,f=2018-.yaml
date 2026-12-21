@@ -1,0 +1,8 @@
+command_id: 6F1.612.224ACE|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_AIR_DAMPER_TGT_POS_DEGREES: 0
+  response: 612F105624ACE0014
+- expected_values:
+    X3_AIR_DAMPER_TGT_POS_DEGREES: 0
+  response: 612F105624ACE0095

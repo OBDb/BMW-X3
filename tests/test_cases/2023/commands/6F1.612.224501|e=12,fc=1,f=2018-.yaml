@@ -1,0 +1,11 @@
+command_id: 6F1.612.224501|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_INTEGRATED_OFFSET: -0.059
+  response: 612F105624501FFC5
+- expected_values:
+    X3_INTEGRATED_OFFSET: -0.058
+  response: 612F105624501FFC6
+- expected_values:
+    X3_INTEGRATED_OFFSET: -0.057
+  response: 612F105624501FFC7

@@ -1,0 +1,14 @@
+command_id: 6F1.612.225960|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_STROKE_ADJ: 0.509
+  response: 612F10562596001FD
+- expected_values:
+    X3_ACT_STROKE_ADJ: 0.517
+  response: 612F1056259600205
+- expected_values:
+    X3_ACT_STROKE_ADJ: 0.518
+  response: 612F1056259600206
+- expected_values:
+    X3_ACT_STROKE_ADJ: 0.523
+  response: 612F105625960020B

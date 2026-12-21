@@ -1,0 +1,20 @@
+command_id: 6F1.612.22592A|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_RPM_HIRES: 694.5
+  response: 612F10562592A056D
+- expected_values:
+    X3_RPM_HIRES: 695
+  response: 612F10562592A056E
+- expected_values:
+    X3_RPM_HIRES: 696
+  response: 612F10562592A0570
+- expected_values:
+    X3_RPM_HIRES: 696.5
+  response: 612F10562592A0571
+- expected_values:
+    X3_RPM_HIRES: 700.5
+  response: 612F10562592A0579
+- expected_values:
+    X3_RPM_HIRES: 702.5
+  response: 612F10562592A057D

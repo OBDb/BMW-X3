@@ -1,0 +1,11 @@
+command_id: 6F1.612.22550B|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_CURRENT_FUEL: 0.2484
+  response: 612F10562550B1368
+- expected_values:
+    X3_CURRENT_FUEL: 0.25015
+  response: 612F10562550B138B
+- expected_values:
+    X3_CURRENT_FUEL: 0.2519
+  response: 612F10562550B13AE

@@ -1,0 +1,23 @@
+command_id: 6F1.612.224423|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_OIL_P_REGULATOR_D: 0
+  response: 612F1056244230000
+- expected_values:
+    X3_OIL_P_REGULATOR_D: 6.1037018951994385e-05
+  response: 612F1056244230002
+- expected_values:
+    X3_OIL_P_REGULATOR_D: 0.00052
+  response: 612F1056244230011
+- expected_values:
+    X3_OIL_P_REGULATOR_D: -0.00061
+  response: 612F105624423FFEC
+- expected_values:
+    X3_OIL_P_REGULATOR_D: -0.00052
+  response: 612F105624423FFEF
+- expected_values:
+    X3_OIL_P_REGULATOR_D: -0.00024
+  response: 612F105624423FFF8
+- expected_values:
+    X3_OIL_P_REGULATOR_D: -6.1037018951994385e-05
+  response: 612F105624423FFFE
