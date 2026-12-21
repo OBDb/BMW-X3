@@ -1,0 +1,8 @@
+command_id: 6F1.612.2256AE|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_LITHIUM_ION_STARTER_V: 14.037
+  response: 612F1056256AE36D5
+- expected_values:
+    X3_LITHIUM_ION_STARTER_V: 14.05
+  response: 612F1056256AE36E2

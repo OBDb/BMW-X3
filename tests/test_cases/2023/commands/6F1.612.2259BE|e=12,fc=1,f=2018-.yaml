@@ -1,0 +1,7 @@
+command_id: 6F1.612.2259BE|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_EXH_CAM_ANGULAR: -1.42822
+  response: |-
+    612F110076259BEFFFF
+    612F121FFBFFFFFFFFF

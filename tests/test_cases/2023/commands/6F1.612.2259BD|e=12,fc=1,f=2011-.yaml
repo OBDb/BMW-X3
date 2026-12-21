@@ -1,0 +1,7 @@
+command_id: 6F1.612.2259BD|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_AVG_CAM_ROT_ANG: -0.32959
+  response: |-
+    612F110076259BDFFFF
+    612F121FFF1FFFFFFFF

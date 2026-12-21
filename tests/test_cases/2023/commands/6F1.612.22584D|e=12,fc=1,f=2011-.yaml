@@ -1,0 +1,20 @@
+command_id: 6F1.612.22584D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_MASS_FLOW_TANK: 0.85898
+  response: 612F10562584D0897
+- expected_values:
+    X3_MASS_FLOW_TANK: 0.86641
+  response: 612F10562584D08AA
+- expected_values:
+    X3_MASS_FLOW_TANK: 0.86914
+  response: 612F10562584D08B1
+- expected_values:
+    X3_MASS_FLOW_TANK: 0.87422
+  response: 612F10562584D08BE
+- expected_values:
+    X3_MASS_FLOW_TANK: 0.87812
+  response: 612F10562584D08C8
+- expected_values:
+    X3_MASS_FLOW_TANK: 0.87852
+  response: 612F10562584D08C9

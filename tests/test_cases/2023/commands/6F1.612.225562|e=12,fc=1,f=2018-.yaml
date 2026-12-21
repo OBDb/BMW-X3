@@ -1,0 +1,17 @@
+command_id: 6F1.612.225562|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_TGT_ECCENTRIC_ANG: 24.2
+  response: 612F10562556200F2
+- expected_values:
+    X3_TGT_ECCENTRIC_ANG: 24.3
+  response: 612F10562556200F3
+- expected_values:
+    X3_TGT_ECCENTRIC_ANG: 24.4
+  response: 612F10562556200F4
+- expected_values:
+    X3_TGT_ECCENTRIC_ANG: 24.5
+  response: 612F10562556200F5
+- expected_values:
+    X3_TGT_ECCENTRIC_ANG: 24.7
+  response: 612F10562556200F7

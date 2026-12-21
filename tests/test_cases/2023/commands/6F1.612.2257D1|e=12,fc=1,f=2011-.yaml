@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257D1|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 101.88672
+  response: 612F1056257D165E3
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 101.89844
+  response: 612F1056257D165E6
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 101.91016
+  response: 612F1056257D165E9
+- expected_values:
+    X3_P_SUCTION_JET_PMP: 101.92188
+  response: 612F1056257D165EC

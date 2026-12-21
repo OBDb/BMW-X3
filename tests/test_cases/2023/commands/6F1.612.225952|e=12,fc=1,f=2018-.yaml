@@ -1,0 +1,14 @@
+command_id: 6F1.612.225952|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ACT_T: 53
+  response: 612F1046259526C
+- expected_values:
+    X3_ACT_T: 55
+  response: 612F1046259526E
+- expected_values:
+    X3_ACT_T: 56
+  response: 612F1046259526F
+- expected_values:
+    X3_ACT_T: 57
+  response: 612F10462595270

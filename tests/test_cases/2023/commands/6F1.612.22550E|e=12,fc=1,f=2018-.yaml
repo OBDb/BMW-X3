@@ -1,0 +1,17 @@
+command_id: 6F1.612.22550E|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_INJ_CNT_CURRENT: 135149485
+  response: |-
+    612F1100762550E080E
+    612F12137ADFFFFFFFF
+- expected_values:
+    X3_INJ_CNT_CURRENT: 135157537
+  response: |-
+    612F1100762550E080E
+    612F1215721FFFFFFFF
+- expected_values:
+    X3_INJ_CNT_CURRENT: 135163985
+  response: |-
+    612F1100762550E080E
+    612F1217051FFFFFFFF

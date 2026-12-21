@@ -1,0 +1,20 @@
+command_id: 6F1.612.2255A5|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ROUGHLY_ESTIMATED_T: 165.06
+  response: 612F1056255A5111E
+- expected_values:
+    X3_ROUGHLY_ESTIMATED_T: 165.26
+  response: 612F1056255A51120
+- expected_values:
+    X3_ROUGHLY_ESTIMATED_T: 165.56
+  response: 612F1056255A51123
+- expected_values:
+    X3_ROUGHLY_ESTIMATED_T: 166.66
+  response: 612F1056255A5112E
+- expected_values:
+    X3_ROUGHLY_ESTIMATED_T: 166.96
+  response: 612F1056255A51131
+- expected_values:
+    X3_ROUGHLY_ESTIMATED_T: 167.46
+  response: 612F1056255A51136

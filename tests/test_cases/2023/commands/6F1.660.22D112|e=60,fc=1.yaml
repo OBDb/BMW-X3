@@ -1,6 +1,9 @@
 command_id: 6F1.660.22D112|e=60,fc=1
 test_cases:
 - expected_values:
+    X3_AAT: 24.5
+  response: 660F10562D11281A4
+- expected_values:
     X3_AAT: 29.5
   response: 660F10562D1128BB4
 - expected_values:

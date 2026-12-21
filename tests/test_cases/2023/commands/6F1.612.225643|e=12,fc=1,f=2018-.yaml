@@ -1,0 +1,11 @@
+command_id: 6F1.612.225643|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_TQ_TQ_ADPT: -1
+  response: 612F105625643FFF6
+- expected_values:
+    X3_TQ_TQ_ADPT: -0.8
+  response: 612F105625643FFF8
+- expected_values:
+    X3_TQ_TQ_ADPT: -0.3
+  response: 612F105625643FFFD

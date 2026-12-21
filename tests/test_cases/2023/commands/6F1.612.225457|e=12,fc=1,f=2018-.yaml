@@ -1,0 +1,5 @@
+command_id: 6F1.612.225457|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_KEY_REFILL_QTY: 0.4
+  response: 612F10462545784

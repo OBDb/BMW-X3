@@ -1,0 +1,8 @@
+command_id: 6F1.612.225608|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_SUP_V: 13.6
+  response: 612F1056256080088
+- expected_values:
+    X3_SUP_V: 13.7
+  response: 612F1056256080089

@@ -1,0 +1,5 @@
+command_id: 6F1.612.2256F0|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_ST_CHG_ENERGY: 0
+  response: 612F1046256F000

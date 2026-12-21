@@ -1,0 +1,5 @@
+command_id: 6F1.612.22584A|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_CURRENT_STAT_ELEC: 18147
+  response: 612F10562584A46E3

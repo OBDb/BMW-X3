@@ -1,0 +1,5 @@
+command_id: 6F1.612.225844|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_GEN_1_CHIP_T: 94
+  response: 612F10562584403AC

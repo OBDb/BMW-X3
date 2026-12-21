@@ -1,0 +1,14 @@
+command_id: 6F1.612.22560A|e=12,fc=1,f=2018-
+test_cases:
+- expected_values:
+    X3_T_ON_ELECTRONICS: 68
+  response: 612F10562560A0076
+- expected_values:
+    X3_T_ON_ELECTRONICS: 69
+  response: 612F10562560A0077
+- expected_values:
+    X3_T_ON_ELECTRONICS: 70
+  response: 612F10562560A0078
+- expected_values:
+    X3_T_ON_ELECTRONICS: 71
+  response: 612F10562560A0079
