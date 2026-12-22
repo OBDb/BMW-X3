@@ -1,29 +1,8 @@
 command_id: 6F1.612.224523|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 8.45537
-  response: 612F105624523018F
-- expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 8.54014
-  response: 612F1056245230193
-- expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 8.6249
-  response: 612F1056245230197
-- expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 8.66729
-  response: 612F1056245230199
-- expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 8.75205
-  response: 612F105624523019D
-- expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 9.00635
-  response: 612F10562452301A9
-- expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 9.04873
-  response: 612F10562452301AB
-- expected_values:
-    X3_HOMOGENEOUS_FUEL_TGT_1: 21.04307
-  response: 612F10562452303E1
+    X3_HOMOGENEOUS_FUEL_TGT_1: 6.33623
+  response: 612F105624523012B
 - expected_values:
     X3_HOMOGENEOUS_FUEL_TGT_1: 1388
   response: 612F105624523FFFF

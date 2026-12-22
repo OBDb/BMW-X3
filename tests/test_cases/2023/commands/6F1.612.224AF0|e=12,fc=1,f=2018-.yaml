@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     X3_T_BELOW_80_DEGREES: 12.22534
   response: 612F105624AF01F4C
+- expected_values:
+    X3_T_BELOW_80_DEGREES: 12.22687
+  response: 612F105624AF01F4D
+- expected_values:
+    X3_T_BELOW_80_DEGREES: 12.22839
+  response: 612F105624AF01F4E

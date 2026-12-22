@@ -1,6 +1,9 @@
 command_id: 6F1.612.2258A7|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_SHUTDOWN_TIME_REL: 17
+  response: 612F1056258A70011
+- expected_values:
     X3_SHUTDOWN_TIME_REL: 124
   response: 612F1056258A7007C
 - expected_values:

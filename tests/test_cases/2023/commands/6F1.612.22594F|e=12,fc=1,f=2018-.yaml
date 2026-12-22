@@ -4,6 +4,9 @@ test_cases:
     X3_ACT_SPD_12: 800
   response: 612F10462594F28
 - expected_values:
+    X3_ACT_SPD_12: 980
+  response: 612F10462594F31
+- expected_values:
     X3_ACT_SPD_12: 1020
   response: 612F10462594F33
 - expected_values:

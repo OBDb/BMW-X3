@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_MIN_ENG_T_REACHED: 72.26
   response: 612F1056255170D7E
+- expected_values:
+    X3_MIN_ENG_T_REACHED: 72.46
+  response: 612F1056255170D80

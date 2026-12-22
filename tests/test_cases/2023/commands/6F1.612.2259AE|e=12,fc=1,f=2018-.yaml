@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     X3_INTERNAL_RES_ENERGY: 5.362
   response: 612F1056259AE0A79
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 5.372
+  response: 612F1056259AE0A7E
+- expected_values:
+    X3_INTERNAL_RES_ENERGY: 5.4
+  response: 612F1056259AE0A8C

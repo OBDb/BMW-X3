@@ -13,5 +13,8 @@ test_cases:
     X3_CURRENT_BRAKE_P: 1.6
   response: 612F1046258B710
 - expected_values:
+    X3_CURRENT_BRAKE_P: 1.9
+  response: 612F1046258B713
+- expected_values:
     X3_CURRENT_BRAKE_P: 2.7
   response: 612F1046258B71B

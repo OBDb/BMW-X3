@@ -4,5 +4,8 @@ test_cases:
     X3_MAX_RAW_IAT: 23.76
   response: 612F1056255190B99
 - expected_values:
+    X3_MAX_RAW_IAT: 47.66
+  response: 612F1056255190C88
+- expected_values:
     X3_MAX_RAW_IAT: 72.36
   response: 612F1056255190D7F

@@ -16,6 +16,11 @@ test_cases:
     630F1100A62DB570000
     630F121010DFFFF03FF
 - expected_values:
+    X3_B_MODE: 0
+  response: |-
+    630F1100A62DB570000
+    630F121036C000303FF
+- expected_values:
     X3_B_MODE: 1
   response: |-
     630F1100A62DB570000
@@ -25,3 +30,8 @@ test_cases:
   response: |-
     630F1100A62DB57FFFF
     630F121B268001503FF
+- expected_values:
+    X3_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121F879FFFF03FF

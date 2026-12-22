@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_ENG_T_FIRST_START: 72.46
   response: 612F1056255150D80
+- expected_values:
+    X3_ENG_T_FIRST_START: 72.56
+  response: 612F1056255150D81

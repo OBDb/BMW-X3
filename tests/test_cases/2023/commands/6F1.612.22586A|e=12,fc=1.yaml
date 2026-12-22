@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X3_BATTERY_V: 13.56
   response: 612F10562586A02A6
+- expected_values:
+    X3_BATTERY_V: 14.76
+  response: 612F10562586A02E2

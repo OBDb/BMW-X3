@@ -4,6 +4,15 @@ test_cases:
     X3_4650: 24
   response: 612F10462465060
 - expected_values:
+    X3_4650: 33.75
+  response: 612F1046246506D
+- expected_values:
+    X3_4650: 34.5
+  response: 612F1046246506E
+- expected_values:
+    X3_4650: 54
+  response: 612F10462465088
+- expected_values:
     X3_4650: 73.5
   response: 612F104624650A2
 - expected_values:

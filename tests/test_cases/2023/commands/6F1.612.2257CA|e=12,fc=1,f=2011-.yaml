@@ -4,6 +4,9 @@ test_cases:
     X3_INT_MANIFOLD_P_P: 95.00781
   response: 612F1056257CA5F02
 - expected_values:
+    X3_INT_MANIFOLD_P_P: 95.11719
+  response: 612F1056257CA5F1E
+- expected_values:
     X3_INT_MANIFOLD_P_P: 95.21875
   response: 612F1056257CA5F38
 - expected_values:
@@ -18,6 +21,9 @@ test_cases:
 - expected_values:
     X3_INT_MANIFOLD_P_P: 95.52344
   response: 612F1056257CA5F86
+- expected_values:
+    X3_INT_MANIFOLD_P_P: 95.94531
+  response: 612F1056257CA5FF2
 - expected_values:
     X3_INT_MANIFOLD_P_P: 96.75781
   response: 612F1056257CA60C2

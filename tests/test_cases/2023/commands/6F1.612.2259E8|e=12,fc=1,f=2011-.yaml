@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     X3_RAIL_P_SENS_V_MEAN: 3.26782
   response: 612F1056259E829D4
+- expected_values:
+    X3_RAIL_P_SENS_V_MEAN: 3.9563
+  response: 612F1056259E832A4

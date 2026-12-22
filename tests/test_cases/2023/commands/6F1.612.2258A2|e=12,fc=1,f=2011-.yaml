@@ -10,5 +10,11 @@ test_cases:
     X3_ACT_ECCENTRIC_ANG: 24.5
   response: 612F1056258A200F5
 - expected_values:
+    X3_ACT_ECCENTRIC_ANG: 24.8
+  response: 612F1056258A200F8
+- expected_values:
     X3_ACT_ECCENTRIC_ANG: 51.9
   response: 612F1056258A20207
+- expected_values:
+    X3_ACT_ECCENTRIC_ANG: 85
+  response: 612F1056258A20352

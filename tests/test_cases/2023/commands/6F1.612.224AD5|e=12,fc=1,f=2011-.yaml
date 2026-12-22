@@ -4,6 +4,15 @@ test_cases:
     X3_FUEL_T: 21.75
   response: 612F104624AD55D
 - expected_values:
+    X3_FUEL_T: 60
+  response: 612F104624AD590
+- expected_values:
+    X3_FUEL_T: 62.25
+  response: 612F104624AD593
+- expected_values:
+    X3_FUEL_T: 72
+  response: 612F104624AD5A0
+- expected_values:
     X3_FUEL_T: 72.75
   response: 612F104624AD5A1
 - expected_values:

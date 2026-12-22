@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_MAX_FROZEN_SUP_V: 13.5
   response: 612F10462586D87
+- expected_values:
+    X3_MAX_FROZEN_SUP_V: 14.8
+  response: 612F10462586D94

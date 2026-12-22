@@ -4,6 +4,12 @@ test_cases:
     X3_AAT_UNFILTERED: 23.5
   response: 612F1046255137F
 - expected_values:
+    X3_AAT_UNFILTERED: 27.5
+  response: 612F10462551387
+- expected_values:
+    X3_AAT_UNFILTERED: 28
+  response: 612F10462551388
+- expected_values:
     X3_AAT_UNFILTERED: 37.5
   response: 612F1046255139B
 - expected_values:

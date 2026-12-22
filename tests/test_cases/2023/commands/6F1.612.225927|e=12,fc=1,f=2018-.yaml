@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_ELEC_WASTEGATE_POS: 0.78125
   response: 612F10462592702
+- expected_values:
+    X3_ELEC_WASTEGATE_POS: 2.73438
+  response: 612F10462592707

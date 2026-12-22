@@ -4,6 +4,9 @@ test_cases:
     X3_FILTERED_P_DIFF: 4.97266
   response: 612F1056257D004F9
 - expected_values:
+    X3_FILTERED_P_DIFF: 5.48438
+  response: 612F1056257D0057C
+- expected_values:
     X3_FILTERED_P_DIFF: 6.73438
   response: 612F1056257D006BC
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     X3_FILTERED_P_DIFF: 6.91797
   response: 612F1056257D006EB
+- expected_values:
+    X3_FILTERED_P_DIFF: 7.0625
+  response: 612F1056257D00710

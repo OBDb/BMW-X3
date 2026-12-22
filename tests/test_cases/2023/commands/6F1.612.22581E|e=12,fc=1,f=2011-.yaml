@@ -4,6 +4,12 @@ test_cases:
     X3_IAT_LINEAR_CONVERTED: 24
   response: 612F10462581E60
 - expected_values:
+    X3_IAT_LINEAR_CONVERTED: 39.75
+  response: 612F10462581E75
+- expected_values:
+    X3_IAT_LINEAR_CONVERTED: 45
+  response: 612F10462581E7C
+- expected_values:
     X3_IAT_LINEAR_CONVERTED: 47.25
   response: 612F10462581E7F
 - expected_values:

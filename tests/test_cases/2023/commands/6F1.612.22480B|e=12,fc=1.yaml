@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_PEDAL_POS: 0
   response: 612F10562480B0000
+- expected_values:
+    X3_PEDAL_POS: 21.85059
+  response: 612F10562480B06FE

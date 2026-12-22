@@ -4,6 +4,9 @@ test_cases:
     X3_ELEC_WASTEGATE_TGT: 0
   response: 612F1056246590000
 - expected_values:
+    X3_ELEC_WASTEGATE_TGT: 5
+  response: 612F1056246591400
+- expected_values:
     X3_ELEC_WASTEGATE_TGT: 14.05371
   response: 612F1056246593837
 - expected_values:

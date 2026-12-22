@@ -4,6 +4,9 @@ test_cases:
     X3_ELEC_FAN_TGT: 6.25
   response: 612F1056265180271
 - expected_values:
+    X3_ELEC_FAN_TGT: 20.7
+  response: 612F1056265180816
+- expected_values:
     X3_ELEC_FAN_TGT: 22.65
   response: 612F10562651808D9
 - expected_values:

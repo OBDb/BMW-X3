@@ -1,11 +1,17 @@
 command_id: 6F1.612.22553B|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_TGT_WHL_TQ_ACCEL: 22
+  response: 612F10562553B0016
+- expected_values:
     X3_TGT_WHL_TQ_ACCEL: 29
   response: 612F10562553B001D
 - expected_values:
     X3_TGT_WHL_TQ_ACCEL: 34
   response: 612F10562553B0022
+- expected_values:
+    X3_TGT_WHL_TQ_ACCEL: 776
+  response: 612F10562553B0308
 - expected_values:
     X3_TGT_WHL_TQ_ACCEL: 1000
   response: 612F10562553B03E8

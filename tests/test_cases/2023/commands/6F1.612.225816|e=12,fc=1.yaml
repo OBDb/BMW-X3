@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_LAMBDA_SETPOINT: 1
   response: 612F1056258161000
+- expected_values:
+    X3_LAMBDA_SETPOINT: 2
+  response: 612F105625816F2B9

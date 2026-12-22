@@ -4,6 +4,9 @@ test_cases:
     X3_TGT_SPD_ELEC_FAN: 11.32812
   response: 612F1056257AE1D00
 - expected_values:
+    X3_TGT_SPD_ELEC_FAN: 20.70312
+  response: 612F1056257AE3500
+- expected_values:
     X3_TGT_SPD_ELEC_FAN: 22.65625
   response: 612F1056257AE3A00
 - expected_values:

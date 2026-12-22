@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_ACCEL_SECONDARY_AXIS: 0
   response: 612F1056255330000
+- expected_values:
+    X3_ACCEL_SECONDARY_AXIS: 1.084
+  response: 612F105625533043C

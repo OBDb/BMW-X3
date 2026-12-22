@@ -1,8 +1,14 @@
 command_id: 6F1.612.22594A|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_FUEL_TANK_LEVEL: 11
+  response: 612F10462594A16
+- expected_values:
     X3_FUEL_TANK_LEVEL: 13
   response: 612F10462594A1A
 - expected_values:
     X3_FUEL_TANK_LEVEL: 20
   response: 612F10462594A28
+- expected_values:
+    X3_FUEL_TANK_LEVEL: 20.5
+  response: 612F10462594A29

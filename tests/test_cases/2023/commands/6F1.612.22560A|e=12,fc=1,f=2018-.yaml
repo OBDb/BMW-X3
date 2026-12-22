@@ -4,6 +4,9 @@ test_cases:
     X3_T_ON_ELECTRONICS: 22
   response: 612F10562560A0048
 - expected_values:
+    X3_T_ON_ELECTRONICS: 58
+  response: 612F10562560A006C
+- expected_values:
     X3_T_ON_ELECTRONICS: 68
   response: 612F10562560A0076
 - expected_values:

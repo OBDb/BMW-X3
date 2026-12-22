@@ -10,6 +10,9 @@ test_cases:
     X3_OIL_P_REGULATOR_D: 0.00052
   response: 612F1056244230011
 - expected_values:
+    X3_OIL_P_REGULATOR_D: 0.00061
+  response: 612F1056244230014
+- expected_values:
     X3_OIL_P_REGULATOR_D: 0.00189
   response: 612F105624423003E
 - expected_values:

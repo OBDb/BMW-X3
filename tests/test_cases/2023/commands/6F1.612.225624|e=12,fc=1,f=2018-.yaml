@@ -1,6 +1,9 @@
 command_id: 6F1.612.225624|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_CURRENT_OUTPUT_IGN: 3
+  response: 612F10462562404
+- expected_values:
     X3_CURRENT_OUTPUT_IGN: 3.75
   response: 612F10462562405
 - expected_values:
@@ -12,6 +15,9 @@ test_cases:
 - expected_values:
     X3_CURRENT_OUTPUT_IGN: 6
   response: 612F10462562408
+- expected_values:
+    X3_CURRENT_OUTPUT_IGN: 15
+  response: 612F10462562414
 - expected_values:
     X3_CURRENT_OUTPUT_IGN: -20.25
   response: 612F104625624E5

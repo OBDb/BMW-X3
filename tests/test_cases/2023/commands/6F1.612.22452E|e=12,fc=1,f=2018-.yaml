@@ -4,6 +4,9 @@ test_cases:
     X3_ACT_INT_SPREAD: 67.8
   response: 612F10562452E02A6
 - expected_values:
+    X3_ACT_INT_SPREAD: 100.7
+  response: 612F10562452E03EF
+- expected_values:
     X3_ACT_INT_SPREAD: 101.2
   response: 612F10562452E03F4
 - expected_values:
@@ -21,6 +24,9 @@ test_cases:
 - expected_values:
     X3_ACT_INT_SPREAD: 102.2
   response: 612F10562452E03FE
+- expected_values:
+    X3_ACT_INT_SPREAD: 121.9
+  response: 612F10562452E04C3
 - expected_values:
     X3_ACT_INT_SPREAD: 122.5
   response: 612F10562452E04C9

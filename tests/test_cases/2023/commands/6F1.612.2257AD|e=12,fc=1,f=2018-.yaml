@@ -13,5 +13,8 @@ test_cases:
     X3_AIR_MASS_FLOW_AIR: 2.84375
   response: 612F1056257AD005B
 - expected_values:
+    X3_AIR_MASS_FLOW_AIR: 5.5
+  response: 612F1056257AD00B0
+- expected_values:
     X3_AIR_MASS_FLOW_AIR: 12.34375
   response: 612F1056257AD018B

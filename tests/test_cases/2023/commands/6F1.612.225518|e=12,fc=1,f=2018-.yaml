@@ -4,5 +4,11 @@ test_cases:
     X3_MIN_RAW_IAT: 23.46
   response: 612F1056255180B96
 - expected_values:
+    X3_MIN_RAW_IAT: 35.96
+  response: 612F1056255180C13
+- expected_values:
+    X3_MIN_RAW_IAT: 40.36
+  response: 612F1056255180C3F
+- expected_values:
     X3_MIN_RAW_IAT: 40.76
   response: 612F1056255180C43

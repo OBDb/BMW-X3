@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     X3_MASS_FLOW_TANK: 0.87852
   response: 612F10562584D08C9
+- expected_values:
+    X3_MASS_FLOW_TANK: 0.8875
+  response: 612F10562584D08E0

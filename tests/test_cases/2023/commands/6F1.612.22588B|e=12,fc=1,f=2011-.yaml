@@ -4,5 +4,8 @@ test_cases:
     X3_TIME_AFTER_START: 48.47
   response: 612F10562588B12EF
 - expected_values:
+    X3_TIME_AFTER_START: 59.62
+  response: 612F10562588B174A
+- expected_values:
     X3_TIME_AFTER_START: 655
   response: 612F10562588BFFFF
