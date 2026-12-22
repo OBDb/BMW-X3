@@ -1,6 +1,9 @@
 command_id: 6F1.612.2257E1|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_REL_FUEL_MASS: 11.76562
+  response: 612F1056257E100FB
+- expected_values:
     X3_REL_FUEL_MASS: 18.51562
   response: 612F1056257E1018B
 - expected_values:
@@ -12,6 +15,9 @@ test_cases:
 - expected_values:
     X3_REL_FUEL_MASS: 18.98438
   response: 612F1056257E10195
+- expected_values:
+    X3_REL_FUEL_MASS: 19.03125
+  response: 612F1056257E10196
 - expected_values:
     X3_REL_FUEL_MASS: 19.07812
   response: 612F1056257E10197

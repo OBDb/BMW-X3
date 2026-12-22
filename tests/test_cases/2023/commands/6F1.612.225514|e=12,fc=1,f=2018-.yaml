@@ -4,6 +4,12 @@ test_cases:
     X3_AAT_PHYSICAL_RAW: 23.46
   response: 612F1056255140B96
 - expected_values:
+    X3_AAT_PHYSICAL_RAW: 27.46
+  response: 612F1056255140BBE
+- expected_values:
+    X3_AAT_PHYSICAL_RAW: 27.96
+  response: 612F1056255140BC3
+- expected_values:
     X3_AAT_PHYSICAL_RAW: 37.46
   response: 612F1056255140C22
 - expected_values:

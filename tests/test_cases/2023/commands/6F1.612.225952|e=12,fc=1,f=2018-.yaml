@@ -4,8 +4,14 @@ test_cases:
     X3_ACT_T: 23
   response: 612F1046259524E
 - expected_values:
+    X3_ACT_T: 35
+  response: 612F1046259525A
+- expected_values:
     X3_ACT_T: 53
   response: 612F1046259526C
+- expected_values:
+    X3_ACT_T: 54
+  response: 612F1046259526D
 - expected_values:
     X3_ACT_T: 55
   response: 612F1046259526E

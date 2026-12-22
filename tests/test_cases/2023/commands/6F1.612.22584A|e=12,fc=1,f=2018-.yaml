@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_CURRENT_STAT_ELEC: 18147
   response: 612F10562584A46E3
+- expected_values:
+    X3_CURRENT_STAT_ELEC: 53987
+  response: 612F10562584AD2E3

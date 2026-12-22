@@ -4,6 +4,12 @@ test_cases:
     X3_ACCEPTED_GEN_TQ: 13.9
   response: 612F105624617008B
 - expected_values:
+    X3_ACCEPTED_GEN_TQ: 20.4
+  response: 612F10562461700CC
+- expected_values:
+    X3_ACCEPTED_GEN_TQ: 77.3
+  response: 612F1056246170305
+- expected_values:
     X3_ACCEPTED_GEN_TQ: 94.5
   response: 612F10562461703B1
 - expected_values:

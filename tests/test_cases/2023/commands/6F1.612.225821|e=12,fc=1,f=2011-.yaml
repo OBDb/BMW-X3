@@ -4,6 +4,12 @@ test_cases:
     X3_CTRL_UNIT_T: 29.25
   response: 612F10462582167
 - expected_values:
+    X3_CTRL_UNIT_T: 38.25
+  response: 612F10462582173
+- expected_values:
+    X3_CTRL_UNIT_T: 57.75
+  response: 612F1046258218D
+- expected_values:
     X3_CTRL_UNIT_T: 74.25
   response: 612F104625821A3
 - expected_values:

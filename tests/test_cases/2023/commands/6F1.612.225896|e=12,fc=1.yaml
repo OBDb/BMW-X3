@@ -4,6 +4,9 @@ test_cases:
     X3_EGT_BEHIND_CAT: 217.55
   response: 612F105625896132B
 - expected_values:
+    X3_EGT_BEHIND_CAT: 359.75
+  response: 612F10562589618B9
+- expected_values:
     X3_EGT_BEHIND_CAT: 392.75
   response: 612F1056258961A03
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     X3_EGT_BEHIND_CAT: 438.05
   response: 612F1056258961BC8
+- expected_values:
+    X3_EGT_BEHIND_CAT: 591.95
+  response: 612F10562589621CB

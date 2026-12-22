@@ -4,6 +4,9 @@ test_cases:
     X3_COOLANT_OUTLET: 21.75
   response: 612F1046258905D
 - expected_values:
+    X3_COOLANT_OUTLET: 36.75
+  response: 612F10462589071
+- expected_values:
     X3_COOLANT_OUTLET: 63.75
   response: 612F10462589095
 - expected_values:
@@ -18,3 +21,6 @@ test_cases:
 - expected_values:
     X3_COOLANT_OUTLET: 69
   response: 612F1046258909C
+- expected_values:
+    X3_COOLANT_OUTLET: 69.75
+  response: 612F1046258909D

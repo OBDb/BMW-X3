@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X3_BASIC_ELECTRICAL: 38
   response: 612F10562562D0026
+- expected_values:
+    X3_BASIC_ELECTRICAL: 39
+  response: 612F10562562D0027

@@ -4,5 +4,11 @@ test_cases:
     X3_GEN_1_CHIP_T: 34
   response: 612F1056258440154
 - expected_values:
+    X3_GEN_1_CHIP_T: 58
+  response: 612F1056258440244
+- expected_values:
+    X3_GEN_1_CHIP_T: 86
+  response: 612F105625844035C
+- expected_values:
     X3_GEN_1_CHIP_T: 94
   response: 612F10562584403AC

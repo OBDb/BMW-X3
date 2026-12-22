@@ -1,6 +1,9 @@
 command_id: 6F1.612.225634|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_ENG_COMPUTER_SUP_V: 13360
+  response: 612F105625634029C
+- expected_values:
     X3_ENG_COMPUTER_SUP_V: 13440
   response: 612F10562563402A0
 - expected_values:

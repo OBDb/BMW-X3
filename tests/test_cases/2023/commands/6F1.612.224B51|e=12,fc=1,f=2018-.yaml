@@ -7,8 +7,17 @@ test_cases:
     X3_CYL_SPECIFIC_ANGULAR_2: 0.6875
   response: 612F105624B51000B
 - expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_2: 1.1875
+  response: 612F105624B510013
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_2: -4.875
+  response: 612F105624B51FFB2
+- expected_values:
     X3_CYL_SPECIFIC_ANGULAR_2: -4.25
   response: 612F105624B51FFBC
+- expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_2: -1.875
+  response: 612F105624B51FFE2
 - expected_values:
     X3_CYL_SPECIFIC_ANGULAR_2: -0.8125
   response: 612F105624B51FFF3

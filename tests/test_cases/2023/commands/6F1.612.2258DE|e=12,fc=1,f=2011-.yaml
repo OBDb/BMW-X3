@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_V_P_SENS_BEFORE: 1.09375
   response: 612F1056258DE00E0
+- expected_values:
+    X3_V_P_SENS_BEFORE: 1.30371
+  response: 612F1056258DE010B

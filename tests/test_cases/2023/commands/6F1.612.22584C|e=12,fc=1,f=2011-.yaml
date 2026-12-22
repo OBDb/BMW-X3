@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X3_V_THROTTLE_VLV_2: 4.38843
   response: 612F10562584C0E0B
+- expected_values:
+    X3_V_THROTTLE_VLV_2: 4.39697
+  response: 612F10562584C0E12

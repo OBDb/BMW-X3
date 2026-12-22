@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_VARIABLE_VLV_TIM_STOP: 1
   response: 612F10462451601
+- expected_values:
+    X3_VARIABLE_VLV_TIM_STOP: 5
+  response: 612F10462451605

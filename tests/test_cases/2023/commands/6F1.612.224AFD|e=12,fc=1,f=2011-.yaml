@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     X3_AAT_30_DEGREES_39: 77.97241
   response: 612F105624AFDC79C
+- expected_values:
+    X3_AAT_30_DEGREES_39: 77.97546
+  response: 612F105624AFDC79E
+- expected_values:
+    X3_AAT_30_DEGREES_39: 77.98157
+  response: 612F105624AFDC7A2

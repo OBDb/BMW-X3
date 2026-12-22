@@ -4,5 +4,8 @@ test_cases:
     X3_MAX_ENG_T_REACHED: 23.16
   response: 612F1056255160B93
 - expected_values:
+    X3_MAX_ENG_T_REACHED: 74.26
+  response: 612F1056255160D92
+- expected_values:
     X3_MAX_ENG_T_REACHED: 108.56
   response: 612F1056255160EE9

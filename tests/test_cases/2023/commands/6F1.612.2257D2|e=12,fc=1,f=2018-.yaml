@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     X3_EJECTOR_PMP_P_RAW: 101.77344
   response: 612F1056257D265C6
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 101.84375
+  response: 612F1056257D265D8
+- expected_values:
+    X3_EJECTOR_PMP_P_RAW: 101.96484
+  response: 612F1056257D265F7

@@ -10,3 +10,8 @@ test_cases:
   response: |-
     612F110076259BEFFFF
     612F121FFBFFFFFFFFF
+- expected_values:
+    X3_EXH_CAM_ANGULAR: -1.14258
+  response: |-
+    612F110076259BEFFFF
+    612F121FFCCFFFFFFFF

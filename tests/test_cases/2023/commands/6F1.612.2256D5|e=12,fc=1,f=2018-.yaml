@@ -1,6 +1,9 @@
 command_id: 6F1.612.2256D5|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_V_BEHIND_INJ_IGN: 13.242
+  response: 612F1056256D533BA
+- expected_values:
     X3_V_BEHIND_INJ_IGN: 13.324
   response: 612F1056256D5340C
 - expected_values:

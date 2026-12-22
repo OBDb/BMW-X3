@@ -4,6 +4,9 @@ test_cases:
     X3_T_DIFF_RESPECTIVE: -52.03
   response: 612F105625616EBAD
 - expected_values:
+    X3_T_DIFF_RESPECTIVE: -28.79
+  response: 612F105625616F4C1
+- expected_values:
     X3_T_DIFF_RESPECTIVE: -6.8
   response: 612F105625616FD58
 - expected_values:
@@ -24,3 +27,6 @@ test_cases:
 - expected_values:
     X3_T_DIFF_RESPECTIVE: -6.19
   response: 612F105625616FD95
+- expected_values:
+    X3_T_DIFF_RESPECTIVE: -5.82
+  response: 612F105625616FDBA

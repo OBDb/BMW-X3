@@ -10,6 +10,9 @@ test_cases:
     X3_OUTPUT_DUTY_TANK: 50.55084
   response: 612F105624A778169
 - expected_values:
+    X3_OUTPUT_DUTY_TANK: 50.56915
+  response: 612F105624A778175
+- expected_values:
     X3_OUTPUT_DUTY_TANK: 50.68512
   response: 612F105624A7781C1
 - expected_values:

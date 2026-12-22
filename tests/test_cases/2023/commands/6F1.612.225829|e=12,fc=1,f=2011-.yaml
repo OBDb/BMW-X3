@@ -1,6 +1,12 @@
 command_id: 6F1.612.225829|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_NORM_HEATING_OUTPUT: 0.97
+  response: 612F10462582961
+- expected_values:
+    X3_NORM_HEATING_OUTPUT: 1
+  response: 612F10462582964
+- expected_values:
     X3_NORM_HEATING_OUTPUT: 1.09
   response: 612F1046258296D
 - expected_values:

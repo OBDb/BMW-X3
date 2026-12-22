@@ -4,5 +4,11 @@ test_cases:
     X3_DELTA_PROBE_OFFSET: -0.00061
   response: 612F1056258FBFFEC
 - expected_values:
+    X3_DELTA_PROBE_OFFSET: -0.00055
+  response: 612F1056258FBFFEE
+- expected_values:
     X3_DELTA_PROBE_OFFSET: -0.00049
   response: 612F1056258FBFFF0
+- expected_values:
+    X3_DELTA_PROBE_OFFSET: -0.00043
+  response: 612F1056258FBFFF2

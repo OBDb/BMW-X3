@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_RAW_POS_HI_MECH_STOP: 21.53613
   response: 612F10562576A5625
+- expected_values:
+    X3_RAW_POS_HI_MECH_STOP: 21.53906
+  response: 612F10562576A5628

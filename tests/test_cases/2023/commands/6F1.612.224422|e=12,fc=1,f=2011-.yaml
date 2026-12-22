@@ -4,27 +4,6 @@ test_cases:
     X3_OIL_P_REGULATOR_I: 0
   response: 612F1056244220000
 - expected_values:
-    X3_OIL_P_REGULATOR_I: -0.10788
-  response: 612F105624422F231
-- expected_values:
-    X3_OIL_P_REGULATOR_I: -0.10782
-  response: 612F105624422F233
-- expected_values:
-    X3_OIL_P_REGULATOR_I: -0.10642
-  response: 612F105624422F261
-- expected_values:
-    X3_OIL_P_REGULATOR_I: -0.10623
-  response: 612F105624422F267
-- expected_values:
-    X3_OIL_P_REGULATOR_I: -0.10434
-  response: 612F105624422F2A5
-- expected_values:
-    X3_OIL_P_REGULATOR_I: -0.10398
-  response: 612F105624422F2B1
-- expected_values:
-    X3_OIL_P_REGULATOR_I: -0.10376
-  response: 612F105624422F2B8
-- expected_values:
     X3_OIL_P_REGULATOR_I: -0.10215
   response: 612F105624422F2ED
 - expected_values:

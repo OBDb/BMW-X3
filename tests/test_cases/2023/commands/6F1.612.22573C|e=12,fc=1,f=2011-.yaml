@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     X3_DIFF_P_BEFORE: 1.96875
   response: 612F10562573C00FC
+- expected_values:
+    X3_DIFF_P_BEFORE: 2.17188
+  response: 612F10562573C0116
+- expected_values:
+    X3_DIFF_P_BEFORE: -0.6875
+  response: 612F10562573CFFA8

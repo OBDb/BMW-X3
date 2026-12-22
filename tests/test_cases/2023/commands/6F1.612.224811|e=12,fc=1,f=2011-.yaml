@@ -4,5 +4,8 @@ test_cases:
     X3_VEH_LONGITUDINAL: 0
   response: 612F10462481100
 - expected_values:
+    X3_VEH_LONGITUDINAL: 0.217
+  response: 612F10462481101
+- expected_values:
     X3_VEH_LONGITUDINAL: -0.651
   response: 612F104624811FD

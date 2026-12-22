@@ -4,6 +4,12 @@ test_cases:
     X3_ACT_TRANS_INPUT_TQ: 44.9
   response: 612F10562571701C1
 - expected_values:
+    X3_ACT_TRANS_INPUT_TQ: 69
+  response: 612F10562571702B2
+- expected_values:
+    X3_ACT_TRANS_INPUT_TQ: -2.5
+  response: 612F105625717FFE7
+- expected_values:
     X3_ACT_TRANS_INPUT_TQ: -1.4
   response: 612F105625717FFF2
 - expected_values:

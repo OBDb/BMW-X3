@@ -18,3 +18,9 @@ test_cases:
 - expected_values:
     X3_TIME_SINCE_LAST_REFUELING: 404
   response: 612F1056257E30194
+- expected_values:
+    X3_TIME_SINCE_LAST_REFUELING: 410
+  response: 612F1056257E3019A
+- expected_values:
+    X3_TIME_SINCE_LAST_REFUELING: 425
+  response: 612F1056257E301A9

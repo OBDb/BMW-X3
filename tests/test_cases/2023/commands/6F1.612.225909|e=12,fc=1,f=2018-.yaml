@@ -7,6 +7,9 @@ test_cases:
     X3_MIN_FROZEN_SUP_V: 12.8
   response: 612F10462590980
 - expected_values:
+    X3_MIN_FROZEN_SUP_V: 12.9
+  response: 612F10462590981
+- expected_values:
     X3_MIN_FROZEN_SUP_V: 13
   response: 612F10462590982
 - expected_values:

@@ -4,5 +4,8 @@ test_cases:
     X3_AIR_DAMPER_ACT_POS: 10150
   response: 612F105624ACD27A6
 - expected_values:
+    X3_AIR_DAMPER_ACT_POS: 11099
+  response: 612F105624ACD2B5B
+- expected_values:
     X3_AIR_DAMPER_ACT_POS: 11100
   response: 612F105624ACD2B5C
