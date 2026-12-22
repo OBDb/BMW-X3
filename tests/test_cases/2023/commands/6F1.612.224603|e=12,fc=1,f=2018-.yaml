@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     X3_INT_VLV_LIFT_TGT: 0.534
   response: 612F1056246030216
+- expected_values:
+    X3_INT_VLV_LIFT_TGT: 1.136
+  response: 612F1056246030470
+- expected_values:
+    X3_INT_VLV_LIFT_TGT: 2.044
+  response: 612F10562460307FC

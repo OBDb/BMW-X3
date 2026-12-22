@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_ENG_T_98_112_DEGREES: 89.24408
   response: 612F105624AECE477
+- expected_values:
+    X3_ENG_T_98_112_DEGREES: 89.24866
+  response: 612F105624AECE47A

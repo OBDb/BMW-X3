@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_TQ_RESERVE: 2.5
   response: 612F1056256420803
+- expected_values:
+    X3_TQ_RESERVE: 39
+  response: 612F105625642084C

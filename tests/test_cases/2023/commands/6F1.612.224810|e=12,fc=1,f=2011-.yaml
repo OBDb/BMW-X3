@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_ROAD_CROSS_SLOPE: -0.95
   response: 612F10562481004ED
+- expected_values:
+    X3_ROAD_CROSS_SLOPE: -0.7
+  response: 612F10562481004F2

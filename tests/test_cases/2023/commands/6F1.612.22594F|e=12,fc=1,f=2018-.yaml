@@ -1,6 +1,9 @@
 command_id: 6F1.612.22594F|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_ACT_SPD_12: 800
+  response: 612F10462594F28
+- expected_values:
     X3_ACT_SPD_12: 1020
   response: 612F10462594F33
 - expected_values:

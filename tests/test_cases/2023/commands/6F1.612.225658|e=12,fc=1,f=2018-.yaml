@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     X3_FILTERED_RAIL_P_ACT_P: 135.28
   response: 612F1056256581A6C
+- expected_values:
+    X3_FILTERED_RAIL_P_ACT_P: 200.6
+  response: 612F105625658272E

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_TGT_RAIL_P_CTRL_56C1: 135.04
   response: 612F1056256C11A60
+- expected_values:
+    X3_TGT_RAIL_P_CTRL_56C1: 200.32
+  response: 612F1056256C12720

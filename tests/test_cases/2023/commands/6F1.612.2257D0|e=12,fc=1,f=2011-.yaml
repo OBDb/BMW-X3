@@ -1,6 +1,9 @@
 command_id: 6F1.612.2257D0|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_FILTERED_P_DIFF: 4.97266
+  response: 612F1056257D004F9
+- expected_values:
     X3_FILTERED_P_DIFF: 6.73438
   response: 612F1056257D006BC
 - expected_values:

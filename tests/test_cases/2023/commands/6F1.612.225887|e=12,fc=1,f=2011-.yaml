@@ -1,6 +1,9 @@
 command_id: 6F1.612.225887|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_DEGREE_UTILIZATION_1: 25.84
+  response: 612F1056258871430
+- expected_values:
     X3_DEGREE_UTILIZATION_1: 33.675
   response: 612F1056258871A4F
 - expected_values:

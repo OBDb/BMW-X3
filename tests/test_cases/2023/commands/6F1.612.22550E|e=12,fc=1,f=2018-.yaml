@@ -15,3 +15,8 @@ test_cases:
   response: |-
     612F1100762550E080E
     612F1217051FFFFFFFF
+- expected_values:
+    X3_INJ_CNT_CURRENT: 135200576
+  response: |-
+    612F1100762550E080E
+    612F121FF40FFFFFFFF

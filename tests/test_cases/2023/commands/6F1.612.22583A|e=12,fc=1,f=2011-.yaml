@@ -1,5 +1,8 @@
 command_id: 6F1.612.22583A|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_IAT_START: 23.25
+  response: 612F10462583A5F
+- expected_values:
     X3_IAT_START: 72
   response: 612F10462583AA0

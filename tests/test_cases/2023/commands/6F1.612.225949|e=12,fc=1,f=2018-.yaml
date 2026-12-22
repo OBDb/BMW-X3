@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_FUEL_TANK_LEVEL_LEFT: 17.5
   response: 612F10462594923
+- expected_values:
+    X3_FUEL_TANK_LEVEL_LEFT: 22
+  response: 612F1046259492C

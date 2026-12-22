@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_INTERNAL_GEAR: 0
   response: 612F10462564F00
+- expected_values:
+    X3_INTERNAL_GEAR: 1
+  response: 612F10462564F01

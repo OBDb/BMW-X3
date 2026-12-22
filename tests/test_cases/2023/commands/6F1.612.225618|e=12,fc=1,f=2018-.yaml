@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     X3_FILTERED_FUEL_FLOW: 2.03
   response: 612F10562561800CB
+- expected_values:
+    X3_FILTERED_FUEL_FLOW: 2.22
+  response: 612F10562561800DE

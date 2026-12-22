@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_SHUTDOWN_TIME: 7472
   response: 612F1056258231D30
+- expected_values:
+    X3_SHUTDOWN_TIME: 65535
+  response: 612F105625823FFFF

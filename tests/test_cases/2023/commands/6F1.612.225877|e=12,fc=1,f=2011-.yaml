@@ -4,6 +4,9 @@ test_cases:
     X3_VARIABLE_VLV_TIM_MOTOR: 0
   response: 612F1056258770000
 - expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR: 30
+  response: 612F105625877001E
+- expected_values:
     X3_VARIABLE_VLV_TIM_MOTOR: 60
   response: 612F105625877003C
 - expected_values:

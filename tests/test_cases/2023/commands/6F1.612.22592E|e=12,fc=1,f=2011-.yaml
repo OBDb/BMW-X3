@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_ENG_STOP_POS: 1.49414
   response: 612F10562592E0044
+- expected_values:
+    X3_ENG_STOP_POS: 547.49268
+  response: 612F10562592E6155

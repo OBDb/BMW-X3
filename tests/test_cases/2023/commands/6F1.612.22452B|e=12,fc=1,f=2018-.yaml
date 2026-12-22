@@ -1,5 +1,11 @@
 command_id: 6F1.612.22452B|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_TGT_INT_SPREAD: 66.6
+  response: 612F10562452B029A
+- expected_values:
     X3_TGT_INT_SPREAD: 101.5
   response: 612F10562452B03F7
+- expected_values:
+    X3_TGT_INT_SPREAD: 122.5
+  response: 612F10562452B04C9

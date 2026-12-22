@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     X3_FILTERED_SPARK_1: 3.142
   response: 612F1056258E50C46
+- expected_values:
+    X3_FILTERED_SPARK_1: 3.845
+  response: 612F1056258E50F05

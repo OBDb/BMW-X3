@@ -24,3 +24,9 @@ test_cases:
 - expected_values:
     X3_HOMOGENEOUS_FUEL_TGT_0: 9.09111
   response: 612F10562452201AD
+- expected_values:
+    X3_HOMOGENEOUS_FUEL_TGT_0: 22.14502
+  response: 612F1056245220415
+- expected_values:
+    X3_HOMOGENEOUS_FUEL_TGT_0: 1388
+  response: 612F105624522FFFF

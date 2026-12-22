@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258A3|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_REL_ECCENTRIC_ANG_HI: 1.2
+  response: 612F1056258A3000C
+- expected_values:
     X3_REL_ECCENTRIC_ANG_HI: 1.4
   response: 612F1056258A3000E

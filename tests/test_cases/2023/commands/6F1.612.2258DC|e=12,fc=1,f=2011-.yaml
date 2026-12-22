@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X3_INTERVAL_CNT: 578
   response: 612F1056258DC0242
+- expected_values:
+    X3_INTERVAL_CNT: 1774
+  response: 612F1056258DC06EE
