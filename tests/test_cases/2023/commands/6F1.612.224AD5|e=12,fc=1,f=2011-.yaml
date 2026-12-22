@@ -1,6 +1,9 @@
 command_id: 6F1.612.224AD5|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
+    X3_FUEL_T: 21.75
+  response: 612F104624AD55D
+- expected_values:
     X3_FUEL_T: 72.75
   response: 612F104624AD5A1
 - expected_values:

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_EFFECTIVE_ENG_POWER: 0
   response: 612F1056245200000
+- expected_values:
+    X3_EFFECTIVE_ENG_POWER: 14.08386
+  response: 612F105624520039B

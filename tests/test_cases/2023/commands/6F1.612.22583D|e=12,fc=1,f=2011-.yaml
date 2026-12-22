@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X3_OP_HOURS_CNT_12: 53802
   response: 612F10562583D2307
+- expected_values:
+    X3_OP_HOURS_CNT_12: 53826
+  response: 612F10562583D230B

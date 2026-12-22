@@ -10,6 +10,9 @@ test_cases:
     X3_CYL_SPECIFIC_ANGULAR_4: 1.25
   response: 612F105624B530014
 - expected_values:
+    X3_CYL_SPECIFIC_ANGULAR_4: -15.5625
+  response: 612F105624B53FF07
+- expected_values:
     X3_CYL_SPECIFIC_ANGULAR_4: -2
   response: 612F105624B53FFE0
 - expected_values:

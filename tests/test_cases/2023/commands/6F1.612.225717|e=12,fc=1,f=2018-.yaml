@@ -1,6 +1,9 @@
 command_id: 6F1.612.225717|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_ACT_TRANS_INPUT_TQ: 44.9
+  response: 612F10562571701C1
+- expected_values:
     X3_ACT_TRANS_INPUT_TQ: -1.4
   response: 612F105625717FFF2
 - expected_values:

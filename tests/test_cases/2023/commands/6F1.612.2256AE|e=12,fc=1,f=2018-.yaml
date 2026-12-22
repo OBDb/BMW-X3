@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_LITHIUM_ION_STARTER_V: 14.05
   response: 612F1056256AE36E2
+- expected_values:
+    X3_LITHIUM_ION_STARTER_V: 14.3
+  response: 612F1056256AE37DC

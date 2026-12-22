@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_VSS_FRONT_OR_REAR: 0
   response: 612F1056259EB0000
+- expected_values:
+    X3_VSS_FRONT_OR_REAR: 13.40625
+  response: 612F1056259EB06B4

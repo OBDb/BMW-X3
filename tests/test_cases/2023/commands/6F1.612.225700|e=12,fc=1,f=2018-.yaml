@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X3_DES_TRANS_INPUT_TQ: 1
   response: 612F105625700000A
+- expected_values:
+    X3_DES_TRANS_INPUT_TQ: 22.3
+  response: 612F10562570000DF

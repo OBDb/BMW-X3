@@ -13,6 +13,9 @@ test_cases:
     X3_MAX_PERMISSIBLE_VEH: 2.615
   response: 612F1056256FA0A37
 - expected_values:
+    X3_MAX_PERMISSIBLE_VEH: 2.873
+  response: 612F1056256FA0B39
+- expected_values:
     X3_MAX_PERMISSIBLE_VEH: 3.395
   response: 612F1056256FA0D43
 - expected_values:

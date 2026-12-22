@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     X3_RPM: 707
   response: 612F1056248070586
+- expected_values:
+    X3_RPM: 869.5
+  response: 612F10562480706CB
+- expected_values:
+    X3_RPM: 1246
+  response: 612F10562480709BC

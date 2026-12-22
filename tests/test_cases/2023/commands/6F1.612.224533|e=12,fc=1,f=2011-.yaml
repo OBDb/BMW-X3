@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     X3_INJ_MODE_3: 1
   response: 612F10462453301
+- expected_values:
+    X3_INJ_MODE_3: 6
+  response: 612F10462453306
+- expected_values:
+    X3_INJ_MODE_3: 255
+  response: 612F104624533FF

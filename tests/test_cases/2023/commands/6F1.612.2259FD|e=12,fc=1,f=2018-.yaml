@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_TGT_IGN_ANG_TQ: 5.25
   response: 612F1046259FD07
+- expected_values:
+    X3_TGT_IGN_ANG_TQ: -12.75
+  response: 612F1046259FDEF

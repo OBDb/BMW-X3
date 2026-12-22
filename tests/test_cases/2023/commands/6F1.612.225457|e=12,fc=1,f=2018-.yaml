@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     X3_KEY_REFILL_QTY: 0.4
   response: 612F10462545784
+- expected_values:
+    X3_KEY_REFILL_QTY: 12.5
+  response: 612F104625457FD

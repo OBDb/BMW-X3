@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X3_CURRENT_OUTPUT_IGN: 6
   response: 612F10462562408
+- expected_values:
+    X3_CURRENT_OUTPUT_IGN: -20.25
+  response: 612F104625624E5

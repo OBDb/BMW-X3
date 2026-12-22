@@ -1,5 +1,8 @@
 command_id: 6F1.612.22576A|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_RAW_POS_HI_MECH_STOP: 21.5332
+  response: 612F10562576A5622
+- expected_values:
     X3_RAW_POS_HI_MECH_STOP: 21.53613
   response: 612F10562576A5625

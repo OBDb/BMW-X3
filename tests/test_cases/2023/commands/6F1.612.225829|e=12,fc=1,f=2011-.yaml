@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     X3_NORM_HEATING_OUTPUT: 1.1
   response: 612F1046258296E
+- expected_values:
+    X3_NORM_HEATING_OUTPUT: 1.31
+  response: 612F10462582983

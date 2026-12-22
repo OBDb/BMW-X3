@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X3_CURRENT_FUEL: 0.2519
   response: 612F10562550B13AE
+- expected_values:
+    X3_CURRENT_FUEL: 0.4013
+  response: 612F10562550B1F5A

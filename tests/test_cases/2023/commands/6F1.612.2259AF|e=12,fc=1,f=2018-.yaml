@@ -1,6 +1,9 @@
 command_id: 6F1.612.2259AF|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_QUALITY_INTERNAL_RES: 0.084
+  response: 612F1046259AF2A
+- expected_values:
     X3_QUALITY_INTERNAL_RES: 0.122
   response: 612F1046259AF3D
 - expected_values:

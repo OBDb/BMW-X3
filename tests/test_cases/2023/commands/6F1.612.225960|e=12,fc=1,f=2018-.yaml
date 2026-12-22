@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X3_ACT_STROKE_ADJ: 0.523
   response: 612F105625960020B
+- expected_values:
+    X3_ACT_STROKE_ADJ: 4.479
+  response: 612F105625960117F

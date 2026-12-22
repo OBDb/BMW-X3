@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X3_REL_ECCENTRIC_ANG: -229
   response: 612F1056258A6F70E
+- expected_values:
+    X3_REL_ECCENTRIC_ANG: -203.3
+  response: 612F1056258A6F80F

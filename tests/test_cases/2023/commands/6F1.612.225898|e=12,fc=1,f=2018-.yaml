@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X3_MACHINE_TGT_V: 13.7
   response: 612F1056258983584
+- expected_values:
+    X3_MACHINE_TGT_V: 13.701
+  response: 612F1056258983585

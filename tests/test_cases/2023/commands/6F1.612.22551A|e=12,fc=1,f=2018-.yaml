@@ -1,6 +1,9 @@
 command_id: 6F1.612.22551A|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_MODEL_CALC_MAX_IAT: 52.06
+  response: 612F10562551A0CB4
+- expected_values:
     X3_MODEL_CALC_MAX_IAT: 93.56
   response: 612F10562551A0E53
 - expected_values:
