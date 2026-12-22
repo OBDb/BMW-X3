@@ -4,29 +4,8 @@ test_cases:
     X3_RAW_ELEC_WASTEGATE: 0
   response: 612F1056246540000
 - expected_values:
-    X3_RAW_ELEC_WASTEGATE: 1.77344
-  response: 612F1056246540718
-- expected_values:
-    X3_RAW_ELEC_WASTEGATE: 1.78809
-  response: 612F1056246540727
-- expected_values:
     X3_RAW_ELEC_WASTEGATE: 1.89062
   response: 612F1056246540790
-- expected_values:
-    X3_RAW_ELEC_WASTEGATE: 2.05957
-  response: 612F105624654083D
-- expected_values:
-    X3_RAW_ELEC_WASTEGATE: 2.06641
-  response: 612F1056246540844
-- expected_values:
-    X3_RAW_ELEC_WASTEGATE: 2.08105
-  response: 612F1056246540853
-- expected_values:
-    X3_RAW_ELEC_WASTEGATE: 2.08887
-  response: 612F105624654085B
-- expected_values:
-    X3_RAW_ELEC_WASTEGATE: 2.33789
-  response: 612F105624654095A
 - expected_values:
     X3_RAW_ELEC_WASTEGATE: 17.6377
   response: 612F105624654468D

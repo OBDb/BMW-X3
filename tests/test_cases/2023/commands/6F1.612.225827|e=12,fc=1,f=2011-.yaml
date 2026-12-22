@@ -4,6 +4,9 @@ test_cases:
     X3_DUTY_LAMBDA_PROBE: 23.98682
   response: 612F1056258271EB4
 - expected_values:
+    X3_DUTY_LAMBDA_PROBE: 24.25232
+  response: 612F1056258271F0B
+- expected_values:
     X3_DUTY_LAMBDA_PROBE: 24.68567
   response: 612F1056258271F99
 - expected_values:

@@ -4,6 +4,9 @@ test_cases:
     X3_REFERENCE_TQ_MIS: 0
   response: 612F1056257A00000
 - expected_values:
+    X3_REFERENCE_TQ_MIS: 1.70441
+  response: 612F1056257A0045D
+- expected_values:
     X3_REFERENCE_TQ_MIS: 5.32684
   response: 612F1056257A00DA3
 - expected_values:

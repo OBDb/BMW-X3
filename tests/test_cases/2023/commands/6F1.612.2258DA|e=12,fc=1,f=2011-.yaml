@@ -13,6 +13,9 @@ test_cases:
     X3_COORDINATED_TQ: 5.9494
   response: 612F1056258DA0F3B
 - expected_values:
+    X3_COORDINATED_TQ: 6.12946
+  response: 612F1056258DA0FB1
+- expected_values:
     X3_COORDINATED_TQ: 18.02979
   response: 612F1056258DA2E28
 - expected_values:

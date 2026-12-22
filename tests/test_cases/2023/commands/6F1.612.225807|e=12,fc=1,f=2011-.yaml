@@ -10,6 +10,9 @@ test_cases:
     X3_FACTOR_LAMBDA_CTRL_1: 1.00928
   response: 612F105625807812F
 - expected_values:
+    X3_FACTOR_LAMBDA_CTRL_1: 1.0097
+  response: 612F105625807813D
+- expected_values:
     X3_FACTOR_LAMBDA_CTRL_1: 1.01672
   response: 612F1056258078223
 - expected_values:

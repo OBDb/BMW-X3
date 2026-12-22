@@ -10,6 +10,9 @@ test_cases:
     X3_ENG_T_BELOW_98: 10.75134
   response: 612F105624AEB1B86
 - expected_values:
+    X3_ENG_T_BELOW_98: 10.75439
+  response: 612F105624AEB1B88
+- expected_values:
     X3_ENG_T_BELOW_98: 10.75592
   response: 612F105624AEB1B89
 - expected_values:

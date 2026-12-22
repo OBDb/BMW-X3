@@ -13,5 +13,8 @@ test_cases:
     X3_OIL_SUMP_T: 101
   response: 612F10562442503F2
 - expected_values:
+    X3_OIL_SUMP_T: 103
+  response: 612F1056244250406
+- expected_values:
     X3_OIL_SUMP_T: 104
   response: 612F1056244250410

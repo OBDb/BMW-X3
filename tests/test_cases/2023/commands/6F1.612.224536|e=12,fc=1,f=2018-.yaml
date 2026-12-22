@@ -4,8 +4,8 @@ test_cases:
     X3_BOOST_P_CTRL_DIFF_1: 0
   response: 612F1056245360000
 - expected_values:
-    X3_BOOST_P_CTRL_DIFF_1: -9.825
-  response: 612F105624536FCEE
-- expected_values:
     X3_BOOST_P_CTRL_DIFF_1: -0.475
   response: 612F105624536FFDA
+- expected_values:
+    X3_BOOST_P_CTRL_DIFF_1: -0.0625
+  response: 612F105624536FFFB

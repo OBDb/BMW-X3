@@ -4,29 +4,8 @@ test_cases:
     X3_THROTTLE_VLV_ANG_TGT: 0
   response: 612F1056246010000
 - expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 2.1225
-  response: 612F105624601056F
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 2.14691
-  response: 612F105624601057F
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 2.24457
-  response: 612F10562460105BF
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 2.43988
-  response: 612F105624601063F
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 2.68402
-  response: 612F10562460106DF
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 2.80609
-  response: 612F105624601072F
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 3.3432
-  response: 612F105624601088F
-- expected_values:
-    X3_THROTTLE_VLV_ANG_TGT: 6.05316
-  response: 612F1056246010F7F
+    X3_THROTTLE_VLV_ANG_TGT: 3.48969
+  response: 612F10562460108EF
 - expected_values:
     X3_THROTTLE_VLV_ANG_TGT: 24.26605
   response: 612F1056246013E1F

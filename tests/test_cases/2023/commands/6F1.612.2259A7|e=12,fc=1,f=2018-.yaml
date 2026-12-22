@@ -16,6 +16,9 @@ test_cases:
     X3_TERMINAL_V: 13.503
   response: 612F1056259A734BF
 - expected_values:
+    X3_TERMINAL_V: 13.505
+  response: 612F1056259A734C1
+- expected_values:
     X3_TERMINAL_V: 13.513
   response: 612F1056259A734C9
 - expected_values:

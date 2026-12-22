@@ -19,5 +19,8 @@ test_cases:
     X3_GEN_SPD: 2846
   response: 612F1056257B50B1E
 - expected_values:
+    X3_GEN_SPD: 3609
+  response: 612F1056257B50E19
+- expected_values:
     X3_GEN_SPD: 3688
   response: 612F1056257B50E68

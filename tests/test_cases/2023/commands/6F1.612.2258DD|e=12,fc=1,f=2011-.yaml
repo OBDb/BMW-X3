@@ -7,6 +7,9 @@ test_cases:
     X3_BOOST_P_RAW: 101.82812
   response: 612F1056258DD32EA
 - expected_values:
+    X3_BOOST_P_RAW: 101.86719
+  response: 612F1056258DD32EF
+- expected_values:
     X3_BOOST_P_RAW: 101.89062
   response: 612F1056258DD32F2
 - expected_values:

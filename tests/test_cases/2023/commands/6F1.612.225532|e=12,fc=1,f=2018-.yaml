@@ -16,6 +16,9 @@ test_cases:
     X3_LINEAR_ACCEL: 0.028
   response: 612F105625532001C
 - expected_values:
+    X3_LINEAR_ACCEL: 1.108
+  response: 612F1056255320454
+- expected_values:
     X3_LINEAR_ACCEL: 1.114
   response: 612F105625532045A
 - expected_values:

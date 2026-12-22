@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     X3_IAT_PRE_THROTTLE: 64.89844
   response: 612F1056259D43851
+- expected_values:
+    X3_IAT_PRE_THROTTLE: 65.10938
+  response: 612F1056259D4385A

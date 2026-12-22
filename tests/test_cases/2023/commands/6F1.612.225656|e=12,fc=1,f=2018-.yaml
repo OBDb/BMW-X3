@@ -16,5 +16,8 @@ test_cases:
     X3_FUEL_VOLUME_FLOW: 1.3112
   response: 612F105625656044C
 - expected_values:
+    X3_FUEL_VOLUME_FLOW: 1.92389
+  response: 612F105625656064E
+- expected_values:
     X3_FUEL_VOLUME_FLOW: 2.42572
   response: 612F10562565607F3

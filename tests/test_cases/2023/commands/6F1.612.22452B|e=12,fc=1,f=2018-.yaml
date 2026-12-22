@@ -4,6 +4,9 @@ test_cases:
     X3_TGT_INT_SPREAD: 66.6
   response: 612F10562452B029A
 - expected_values:
+    X3_TGT_INT_SPREAD: 94.3
+  response: 612F10562452B03AF
+- expected_values:
     X3_TGT_INT_SPREAD: 101.5
   response: 612F10562452B03F7
 - expected_values:

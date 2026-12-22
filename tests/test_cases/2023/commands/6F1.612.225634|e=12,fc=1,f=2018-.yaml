@@ -4,6 +4,9 @@ test_cases:
     X3_ENG_COMPUTER_SUP_V: 13360
   response: 612F105625634029C
 - expected_values:
+    X3_ENG_COMPUTER_SUP_V: 13420
+  response: 612F105625634029F
+- expected_values:
     X3_ENG_COMPUTER_SUP_V: 13440
   response: 612F10562563402A0
 - expected_values:

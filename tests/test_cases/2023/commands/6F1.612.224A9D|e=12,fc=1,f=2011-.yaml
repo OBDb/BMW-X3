@@ -10,6 +10,9 @@ test_cases:
     X3_MULTIPLICATIVE: 1.00928
   response: 612F105624A9D812F
 - expected_values:
+    X3_MULTIPLICATIVE: 1.01157
+  response: 612F105624A9D817A
+- expected_values:
     X3_MULTIPLICATIVE: 1.01621
   response: 612F105624A9D8212
 - expected_values:

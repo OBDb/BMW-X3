@@ -7,5 +7,8 @@ test_cases:
     X3_OIL_LEVEL_MIN: 87.59766
   response: 612F105625452012B
 - expected_values:
+    X3_OIL_LEVEL_MIN: 87.89062
+  response: 612F105625452012C
+- expected_values:
     X3_OIL_LEVEL_MIN: 88.18359
   response: 612F105625452012D

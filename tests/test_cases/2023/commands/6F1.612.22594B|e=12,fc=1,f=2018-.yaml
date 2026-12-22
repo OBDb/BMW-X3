@@ -10,6 +10,9 @@ test_cases:
     X3_FUEL_PMP_CTRL_DUTY: 47.82
   response: 612F10562594B12AE
 - expected_values:
+    X3_FUEL_PMP_CTRL_DUTY: 48.72
+  response: 612F10562594B1308
+- expected_values:
     X3_FUEL_PMP_CTRL_DUTY: 48.84
   response: 612F10562594B1314
 - expected_values:

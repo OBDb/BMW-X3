@@ -11,6 +11,9 @@ test_cases:
   response: 612F1056258410246
 - expected_values:
     X3_T_CTRL_UNIT_V: 0.03906
+  response: 612F1056258410288
+- expected_values:
+    X3_T_CTRL_UNIT_V: 0.03906
   response: 612F10562584102EC
 - expected_values:
     X3_T_CTRL_UNIT_V: 0.03906

@@ -7,6 +7,9 @@ test_cases:
     X3_VARIABLE_VLV_TIM_TGT: 2.45972
   response: 612F10562587B0193
 - expected_values:
+    X3_VARIABLE_VLV_TIM_TGT: 3.53394
+  response: 612F10562587B0243
+- expected_values:
     X3_VARIABLE_VLV_TIM_TGT: 3.68652
   response: 612F10562587B025C
 - expected_values:

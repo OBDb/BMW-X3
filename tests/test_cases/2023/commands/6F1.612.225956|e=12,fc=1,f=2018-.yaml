@@ -13,5 +13,8 @@ test_cases:
     X3_P_DIFF_EJECTOR_PMP: -0.14844
   response: 612F105625956FFDA
 - expected_values:
+    X3_P_DIFF_EJECTOR_PMP: -0.07031
+  response: 612F105625956FFEE
+- expected_values:
     X3_P_DIFF_EJECTOR_PMP: -0.05078
   response: 612F105625956FFF3

@@ -7,5 +7,8 @@ test_cases:
     X3_AMBIENT_P_SENS: 101.92188
   response: 612F10562583465EC
 - expected_values:
+    X3_AMBIENT_P_SENS: 102.01953
+  response: 612F1056258346605
+- expected_values:
     X3_AMBIENT_P_SENS: 102.03906
   response: 612F105625834660A
