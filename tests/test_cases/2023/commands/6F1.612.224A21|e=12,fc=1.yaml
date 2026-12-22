@@ -10,5 +10,5 @@ test_cases:
     X3_COOLANT_FILT: 103.55
   response: 612F105624A210EB7
 - expected_values:
-    X3_COOLANT_FILT: 105.55
-  response: 612F105624A210ECB
+    X3_COOLANT_FILT: 106.55
+  response: 612F105624A210ED5

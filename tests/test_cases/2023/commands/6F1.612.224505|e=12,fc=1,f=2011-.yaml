@@ -4,6 +4,9 @@ test_cases:
     X3_INT_CAM_TIM_TGT_ANG: -57.70312
   response: 612F105624505E326
 - expected_values:
+    X3_INT_CAM_TIM_TGT_ANG: -28.10156
+  response: 612F105624505F1F3
+- expected_values:
     X3_INT_CAM_TIM_TGT_ANG: -21.70312
   response: 612F105624505F526
 - expected_values:

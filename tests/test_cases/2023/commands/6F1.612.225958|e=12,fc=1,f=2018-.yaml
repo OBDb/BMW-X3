@@ -7,6 +7,9 @@ test_cases:
     X3_CYL_HEAD_T_RAW: 90.06
   response: 612F1056259580E30
 - expected_values:
+    X3_CYL_HEAD_T_RAW: 113.86
+  response: 612F1056259580F1E
+- expected_values:
     X3_CYL_HEAD_T_RAW: 120.66
   response: 612F1056259580F62
 - expected_values:

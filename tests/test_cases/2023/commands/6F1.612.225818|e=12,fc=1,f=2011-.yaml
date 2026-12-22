@@ -4,5 +4,8 @@ test_cases:
     X3_AIR_MASS_FLOW_12: 8
   response: 612F10462581802
 - expected_values:
+    X3_AIR_MASS_FLOW_12: 12
+  response: 612F10462581803
+- expected_values:
     X3_AIR_MASS_FLOW_12: 36
   response: 612F10462581809

@@ -22,5 +22,8 @@ test_cases:
     X3_REL_FUEL_MASS: 19.07812
   response: 612F1056257E10197
 - expected_values:
+    X3_REL_FUEL_MASS: 19.96875
+  response: 612F1056257E101AA
+- expected_values:
     X3_REL_FUEL_MASS: 55.73438
   response: 612F1056257E104A5

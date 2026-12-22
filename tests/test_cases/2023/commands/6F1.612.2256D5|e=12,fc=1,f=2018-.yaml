@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     X3_V_BEHIND_INJ_IGN: 13.49
   response: 612F1056256D534B2
+- expected_values:
+    X3_V_BEHIND_INJ_IGN: 14.841
+  response: 612F1056256D539F9

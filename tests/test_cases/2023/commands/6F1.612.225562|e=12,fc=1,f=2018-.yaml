@@ -19,5 +19,8 @@ test_cases:
     X3_TGT_ECCENTRIC_ANG: 54.8
   response: 612F1056255620224
 - expected_values:
+    X3_TGT_ECCENTRIC_ANG: 144
+  response: 612F10562556205A0
+- expected_values:
     X3_TGT_ECCENTRIC_ANG: 191.1
   response: 612F1056255620777

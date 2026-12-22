@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 2.64282
   response: 612F1056258BB01B1
+- expected_values:
+    X3_VARIABLE_VLV_TIM_MOTOR_CURRENT: 9.74121
+  response: 612F1056258BB063C

@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     X3_INTEGRATED_OFFSET: -0.053
   response: 612F105624501FFCB
+- expected_values:
+    X3_INTEGRATED_OFFSET: -0.051
+  response: 612F105624501FFCD

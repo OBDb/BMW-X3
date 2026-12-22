@@ -1,6 +1,9 @@
 command_id: 6F1.612.22586D|e=12,fc=1,f=2018-
 test_cases:
 - expected_values:
+    X3_MAX_FROZEN_SUP_V: 13.4
+  response: 612F10462586D86
+- expected_values:
     X3_MAX_FROZEN_SUP_V: 13.5
   response: 612F10462586D87
 - expected_values:

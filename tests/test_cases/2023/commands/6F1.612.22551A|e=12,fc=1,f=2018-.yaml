@@ -19,6 +19,9 @@ test_cases:
     X3_MODEL_CALC_MAX_IAT: 94.76
   response: 612F10562551A0E5F
 - expected_values:
+    X3_MODEL_CALC_MAX_IAT: 94.86
+  response: 612F10562551A0E60
+- expected_values:
     X3_MODEL_CALC_MAX_IAT: 95.06
   response: 612F10562551A0E62
 - expected_values:

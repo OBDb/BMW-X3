@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     X3_ROUGHLY_ESTIMATED_T: 464.56
   response: 612F1056255A51CD1
+- expected_values:
+    X3_ROUGHLY_ESTIMATED_T: 485.86
+  response: 612F1056255A51DA6

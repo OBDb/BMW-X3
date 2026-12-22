@@ -7,6 +7,9 @@ test_cases:
     X3_INT_CAM_ADJUSTER_1: 35.47058
   response: 612F1056257FB2D67
 - expected_values:
+    X3_INT_CAM_ADJUSTER_1: 44.51294
+  response: 612F1056257FB38FA
+- expected_values:
     X3_INT_CAM_ADJUSTER_1: 46.54846
   response: 612F1056257FB3B95
 - expected_values:

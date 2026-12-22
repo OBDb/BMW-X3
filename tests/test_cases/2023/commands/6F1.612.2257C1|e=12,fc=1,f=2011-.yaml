@@ -19,5 +19,8 @@ test_cases:
     X3_BOOST_P_SENS_AVG: 163.8
   response: 612F1056257C13330
 - expected_values:
+    X3_BOOST_P_SENS_AVG: 164.6875
+  response: 612F1056257C13377
+- expected_values:
     X3_BOOST_P_SENS_AVG: 165.4375
   response: 612F1056257C133B3

@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     X3_TGT_WHL_TQ_ACCEL: 1000
   response: 612F10562553B03E8
+- expected_values:
+    X3_TGT_WHL_TQ_ACCEL: 1353
+  response: 612F10562553B0549

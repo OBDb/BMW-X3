@@ -4,29 +4,8 @@ test_cases:
     X3_FILTERED_FUEL_FLOW: 1.21
   response: 612F1056256180079
 - expected_values:
-    X3_FILTERED_FUEL_FLOW: 1.27
-  response: 612F105625618007F
-- expected_values:
-    X3_FILTERED_FUEL_FLOW: 1.43
-  response: 612F105625618008F
-- expected_values:
-    X3_FILTERED_FUEL_FLOW: 1.53
-  response: 612F1056256180099
-- expected_values:
-    X3_FILTERED_FUEL_FLOW: 1.72
-  response: 612F10562561800AC
-- expected_values:
-    X3_FILTERED_FUEL_FLOW: 1.92
-  response: 612F10562561800C0
-- expected_values:
-    X3_FILTERED_FUEL_FLOW: 2.03
-  response: 612F10562561800CB
-- expected_values:
-    X3_FILTERED_FUEL_FLOW: 2.22
-  response: 612F10562561800DE
-- expected_values:
-    X3_FILTERED_FUEL_FLOW: 2.26
-  response: 612F10562561800E2
+    X3_FILTERED_FUEL_FLOW: 2.48
+  response: 612F10562561800F8
 - expected_values:
     X3_FILTERED_FUEL_FLOW: 3.88
   response: 612F1056256180184

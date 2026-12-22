@@ -7,5 +7,8 @@ test_cases:
     X3_FUEL_MASS_FLOW: 0.7
   response: 612F1056245210007
 - expected_values:
+    X3_FUEL_MASS_FLOW: 1
+  response: 612F105624521000A
+- expected_values:
     X3_FUEL_MASS_FLOW: 4.8
   response: 612F1056245210030

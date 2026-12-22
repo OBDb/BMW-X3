@@ -4,5 +4,8 @@ test_cases:
     X3_TQ_CONS_CONV_VIA_CAN: 0.16327
   response: 612F10562582B006B
 - expected_values:
+    X3_TQ_CONS_CONV_VIA_CAN: 0.49133
+  response: 612F10562582B0142
+- expected_values:
     X3_TQ_CONS_CONV_VIA_CAN: 2.2934
   response: 612F10562582B05DF

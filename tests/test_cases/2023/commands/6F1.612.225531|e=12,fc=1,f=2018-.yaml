@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     X3_COORDINATED_TGT_TQ: 981
   response: 612F10562553103D5
+- expected_values:
+    X3_COORDINATED_TGT_TQ: 1930
+  response: 612F105625531078A

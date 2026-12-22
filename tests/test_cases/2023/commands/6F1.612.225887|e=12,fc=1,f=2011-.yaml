@@ -10,6 +10,9 @@ test_cases:
     X3_DEGREE_UTILIZATION_1: 33.675
   response: 612F1056258871A4F
 - expected_values:
+    X3_DEGREE_UTILIZATION_1: 34.655
+  response: 612F1056258871B13
+- expected_values:
     X3_DEGREE_UTILIZATION_1: 35.04
   response: 612F1056258871B60
 - expected_values:

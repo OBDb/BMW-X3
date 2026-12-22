@@ -13,5 +13,8 @@ test_cases:
     X3_P_SUCTION_JET_PMP: 101.92188
   response: 612F1056257D165EC
 - expected_values:
+    X3_P_SUCTION_JET_PMP: 102.01172
+  response: 612F1056257D16603
+- expected_values:
     X3_P_SUCTION_JET_PMP: 102.02344
   response: 612F1056257D16606

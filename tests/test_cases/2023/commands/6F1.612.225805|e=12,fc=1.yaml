@@ -13,6 +13,9 @@ test_cases:
     X3_ECT_DME: 103.85
   response: 612F1056258050EBA
 - expected_values:
+    X3_ECT_DME: 104.05
+  response: 612F1056258050EBC
+- expected_values:
     X3_ECT_DME: 105.25
   response: 612F1056258050EC8
 - expected_values:

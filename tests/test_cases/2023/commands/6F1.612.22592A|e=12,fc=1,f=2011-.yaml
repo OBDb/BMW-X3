@@ -22,6 +22,9 @@ test_cases:
     X3_RPM_HIRES: 702.5
   response: 612F10562592A057D
 - expected_values:
+    X3_RPM_HIRES: 703.5
+  response: 612F10562592A057F
+- expected_values:
     X3_RPM_HIRES: 1082.5
   response: 612F10562592A0875
 - expected_values:

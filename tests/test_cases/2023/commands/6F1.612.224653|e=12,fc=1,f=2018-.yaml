@@ -4,8 +4,8 @@ test_cases:
     X3_SENS_V_ELEC: 0
   response: 612F1056246530000
 - expected_values:
-    X3_SENS_V_ELEC: 3.71094
-  response: 612F1056246530BE0
+    X3_SENS_V_ELEC: 3.74512
+  response: 612F1056246530BFC
 - expected_values:
     X3_SENS_V_ELEC: 3.75122
   response: 612F1056246530C01
