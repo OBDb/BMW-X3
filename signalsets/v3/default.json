@@ -373,11 +373,11 @@
   "signals": [
     {"id": "X3_BOOST_P_CTRL_DIFF_2", "path": "Engine", "fmt": { "len": 16, "max": 409, "min": -409, "div": 80, "sign": true, "unit": "kilopascal" }, "name": "Boost pressure control difference, bank 2"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4600"}, "freq": 0.25, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4600"}, "freq": 0.25, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016] },
   "signals": [
     {"id": "X3_THROTTLE_VLV_ANG", "path": "Engine", "fmt": { "len": 16, "max": 799, "min": -800, "mul": 25, "div": 1024, "sign": true, "unit": "percent" }, "name": "Throttle valve angle related to the lower stop"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4601"}, "freq": 0.25, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2017, 2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4601"}, "freq": 0.25, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2021, 2022], "from": 2024 },
   "signals": [
     {"id": "X3_THROTTLE_VLV_ANG_TGT", "path": "Engine", "fmt": { "len": 16, "max": 99.99, "mul": 25, "div": 16384, "unit": "percent" }, "name": "Throttle valve angle target, lower stop"}
   ]},
@@ -385,7 +385,7 @@
   "signals": [
     {"id": "X3_INT_VLV_LIFT_TGT", "path": "Engine", "fmt": { "len": 16, "max": 65.53, "div": 1000, "unit": "millimeters" }, "name": "Intake valve lift target, filtered"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4604"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "from": 2019 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4604"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2016, "from": 2019 },
   "signals": [
     {"id": "X3_GEN_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 4095, "min": -4096, "div": 8, "sign": true, "unit": "amps" }, "name": "Generator current"}
   ]},
@@ -393,19 +393,19 @@
   "signals": [
     {"id": "X3_BAT_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 5042, "min": -200, "mul": 2, "div": 25, "add": -200, "unit": "amps" }, "name": "Battery current"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460A"}, "freq": 5, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460A"}, "freq": 5, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016] },
   "signals": [
     {"id": "X3_CURRENT_BAT_V", "path": "Engine", "fmt": { "len": 16, "max": 983, "mul": 3, "div": 200, "unit": "volts" }, "name": "Current battery voltage"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460C"}, "freq": 5, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460C"}, "freq": 5, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016] },
   "signals": [
     {"id": "X3_BAT_V_RECORDED", "path": "Transmission", "fmt": { "len": 16, "max": 1539, "mul": 513, "div": 21845, "unit": "volts" }, "name": "Battery voltage recorded by the analog-to-digital converter"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460D"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460D"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "X3_SHUTDOWN_CORR", "path": "Engine", "fmt": { "len": 16, "max": 162, "min": -100, "div": 250, "add": -100, "unit": "percent" }, "name": "Shutdown correction value"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460E"}, "freq": 30, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "460E"}, "freq": 30, "filter": { "from": 2011 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016], "from": 2018 },
   "signals": [
     {"id": "X3_DIST_STARTING", "path": "Engine", "fmt": { "len": 16, "max": 162, "min": -100, "div": 250, "add": -100, "unit": "percent" }, "name": "Distance to starting ability"}
   ]},
@@ -497,11 +497,11 @@
   "signals": [
     {"id": "X3_RPM", "path": "Engine", "fmt": { "len": 16, "max": 8000, "div": 2, "sign": true, "unit": "rpm" }, "name": "Engine speed"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4808"}, "freq": 0.25, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4808"}, "freq": 0.25, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016] },
   "signals": [
     {"id": "X3_TGT_IDLE_SPD", "path": "Engine", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Target idle speed"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480B"}, "freq": 1, "dbgfilter": { "to": 2017, "years": [2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480B"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "X3_PEDAL_POS", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 8192, "sign": true, "unit": "percent" }, "name": "Accelerator pedal position"}
   ]},
@@ -509,7 +509,7 @@
   "signals": [
     {"id": "X3_LOAD_TGT", "path": "Engine", "fmt": { "len": 16, "max": 1535, "mul": 3, "div": 128, "unit": "percent" }, "name": "Engine load, target"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480D"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "480D"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2016, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "X3_ROAD_LONGITUDINAL", "path": "Engine", "fmt": { "len": 16, "max": 3212, "min": -64, "div": 20, "add": -64, "unit": "degrees" }, "name": "Road longitudinal slope, estimated"}
   ]},
@@ -517,11 +517,11 @@
   "signals": [
     {"id": "X3_ROAD_CROSS_SLOPE", "path": "Engine", "fmt": { "len": 16, "max": 3212, "min": -64, "div": 20, "add": -64, "unit": "degrees" }, "name": "Road cross slope, estimated"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4811"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4811"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2016, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "X3_VEH_LONGITUDINAL", "path": "Engine", "fmt": { "len": 8, "max": 27.55, "min": -27.77, "mul": 217, "div": 1000, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Vehicle longitudinal acceleration"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4812"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2017, "years": [2021, 2022], "from": 2024 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4812"}, "freq": 1, "filter": { "from": 2011 }, "dbgfilter": { "to": 2016, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "X3_VEH_LATERAL_ACCEL", "path": "Engine", "fmt": { "len": 16, "max": 51.19, "min": -51.2, "div": 640, "sign": true, "unit": "metersPerSecondSquared" }, "name": "Vehicle lateral acceleration"}
   ]},
@@ -541,11 +541,11 @@
   "signals": [
     {"id": "X3_HEATING_V_BEFORE_CAT_2", "path": "Engine", "fmt": { "len": 16, "max": 319, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Heating voltage before the catalyst, wide-range lambda probe, bank 2, ADC"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A13"}, "freq": 1, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A13"}, "freq": 1, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016] },
   "signals": [
     {"id": "X3_LAMBDA_PROBE_V_AFTER", "path": "Transmission", "fmt": { "len": 16, "max": 318, "min": -1, "mul": 5, "div": 1024, "add": -1, "unit": "volts" }, "name": "Lambda probe voltage after the catalytic converter"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4A1B"}, "freq": 1, "filter": { "from": 2011, "to": 2017 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A1B"}, "freq": 1, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2016 },
   "signals": [
     {"id": "X3_ELEC_FUEL_PMP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Electric fuel pump"}
   ]},
@@ -565,7 +565,7 @@
   "signals": [
     {"id": "X3_REV_LIMIT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "Rev limiter"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A30"}, "freq": 1, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4A30"}, "freq": 1, "filter": { "from": 2011, "to": 2017 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016] },
   "signals": [
     {"id": "X3_UNEVEN_RUNNING_CYL_1", "path": "Engine", "fmt": { "len": 16, "max": 206, "min": -207, "mul": 207, "div": 32768, "sign": true, "unit": "scalar" }, "name": "Uneven running cylinder 1"}
   ]},
