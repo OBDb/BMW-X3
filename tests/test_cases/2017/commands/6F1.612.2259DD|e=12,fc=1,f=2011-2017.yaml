@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259DD|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_ENG_RUN_TIME_CNT: 169.6
+  response: 612F1056259DD06A0

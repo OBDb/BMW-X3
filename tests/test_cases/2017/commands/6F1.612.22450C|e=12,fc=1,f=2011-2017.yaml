@@ -1,0 +1,5 @@
+command_id: 6F1.612.22450C|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_CRANK_ADPT_INT_TAKES: 1
+  response: 612F10462450C01
