@@ -1,0 +1,5 @@
+command_id: 6F1.612.22582D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_CORR_WIDE_RANGE_V: -0.00391
+  response: 612F10562582DFFF8

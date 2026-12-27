@@ -1,5 +1,8 @@
 command_id: 6F1.612.224A37|e=12,fc=1,f=2011-2017
 test_cases:
 - expected_values:
+    X3_NORM_REFERENCE_LEVEL_1: 4.2627
+  response: 612F105624A370369
+- expected_values:
     X3_NORM_REFERENCE_LEVEL_1: 7.06543
   response: 612F105624A3705A7

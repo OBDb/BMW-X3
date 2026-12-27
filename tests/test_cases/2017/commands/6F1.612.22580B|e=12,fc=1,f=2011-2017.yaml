@@ -1,0 +1,5 @@
+command_id: 6F1.612.22580B|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_INT_MAP: 100.16016
+  response: 612F10562580B6429

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587D|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_STAT_ZEROING_SENS: 0
+  response: 612F10462587D00
