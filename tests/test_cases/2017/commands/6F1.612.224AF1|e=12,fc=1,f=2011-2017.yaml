@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AF1|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_EOT_80_DEGREES_110: 64.20441
+  response: 612F105624AF1A45D

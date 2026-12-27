@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258EF|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_FILTERED_RAIL_P_ACT: 86.945
+  response: 612F1056258EF43ED

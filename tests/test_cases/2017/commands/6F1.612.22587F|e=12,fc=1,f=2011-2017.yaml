@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587F|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_DUTY_ELEC_FAN: 0
+  response: 612F10462587F00

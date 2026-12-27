@@ -1,0 +1,5 @@
+command_id: 6F1.612.2259FC|e=12,fc=1,f=2011-
+test_cases:
+- expected_values:
+    X3_IGN_ANG_OUTPUT: -4.5
+  response: 612F1046259FCFA

@@ -1,0 +1,5 @@
+command_id: 6F1.612.22583E|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_THROTTLE_VLV_ANG_TGT_REL: 6.13403
+  response: 612F10562583E0FB4

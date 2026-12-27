@@ -1,0 +1,5 @@
+command_id: 6F1.612.225815|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_BAT_V: 12.3402
+  response: 612F10462581583

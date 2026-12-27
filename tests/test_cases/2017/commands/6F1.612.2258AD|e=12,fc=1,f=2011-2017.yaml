@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258AD|e=12,fc=1,f=2011-2017
+test_cases:
+- expected_values:
+    X3_OXYGEN_STORAGE_CAP: 20
+  response: 612F1056258AD00C8
