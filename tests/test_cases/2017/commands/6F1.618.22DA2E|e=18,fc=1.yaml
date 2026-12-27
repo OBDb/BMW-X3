@@ -18,4 +18,7 @@ test_cases:
   response: 618F10562DA2E0007
 - expected_values:
     X3_GEAR_SHIFT: PARK
+  response: 618F10562DA2E0008
+- expected_values:
+    X3_GEAR_SHIFT: PARK
   response: 618F10562DA2E000A
